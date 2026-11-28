@@ -1,0 +1,66 @@
+# DG7 — Digital Society and Artificial Intelligence (AI)
+
+**Program:** 50th SSEAYP (2027) — Discussion Group 7  
+**Members (Indonesia PDT):** Muhammad Haerul (Sulawesi Barat), Awrel Chendion Harianja (Kepulauan Riau)  
+**Facilitator:** Mr. Roy Joseph Roberto  
+
+This workspace is organized as an offline-ready library for Pre-Departure Training (PDT) and onboard SSEAYP 2027 sessions.
+
+---
+
+## Folder Structure
+
+| Folder | Purpose |
+| :--- | :--- |
+| `01 Official Documents/` | Official SSEAYP 2027 DG7 information paper and PDT session slides |
+| `02 Pre-Assignments/` | Official onboard facilitator pre-assignment instructions and drafts (Due: 18 Dec 2026) |
+| `03 PDT Tasks/` | Pre-Departure Training assignments (`Task 1` through `Task 4`) |
+| `04 Research/` | Academic papers (`Papers/`), dual-layer summary decks (`Summaries/`), and review notes (`Notes/`) |
+| `05 Data/` | Statistics, datasets, and empirical data (BPS, Komdigi, ILO, OECD, UNESCO, etc.) |
+| `06 Policies and References/` | National AI strategies, regulations, government reports, and reference documents |
+
+---
+
+## File Index
+
+### `01 Official Documents/`
+- `DG7 - Group Theme Information Paper.pdf` — Group theme objectives, competencies, and onboard session schedule (8–23 Jan 2027).
+- `SSEAYP 2027 - PDT DG Session 1 Overview.pdf` — PDT DG Session 1/4 slides (process, timeline, preparation checklist, offline library guide).
+
+### `02 Pre-Assignments/` *(Due: 18 Dec 2026, 11:59 PM)*
+- `00 - DG7 Pre-Assignment Instructions.pdf` — Official instructions for Mission 1 & Mission 2.
+- `Mission 1 - Video Essay (AI Boon or Bane).docx` — Draft for 2-minute selfie video essay (`#50SSEAYPDG7AI`).
+- `Mission 2 - Written Essay (Spot the Bot).docx` — Draft for 200–300 word written essay on two real-world AI applications.
+
+### `03 PDT Tasks/`
+- **`Task 1 - Individual Case Brief/`** *(Deadline: 8 Nov 2026)*
+  - `Task 1 - Case Brief - Awrel Chendion.pdf` — *AI Disrupt The Job Market*.
+  - `Task 1 - Case Brief - Muhammad Haerul.pdf` — *Bridging Generations Through Technology: AI-Powered Digital Learning Ecosystems for Mandar & Bugis Languages (West Sulawesi)*.
+- **`Task 2 - Group Issue Analysis/`** *(Deadline: 18 Nov 2026)*
+  - `00 - Task 2 Assignment Brief.jpg` — Official Task 2 prompt (*The Digital Divide and the Future of Work*).
+  - `Task 2 - Group Issue Analysis - DG7.pdf` — Group submission (*The Youth AI Readiness Gap*).
+  - `Task 2 - Review Task 1 - Awrel Chendion.pdf` — Review of Task 1 cases.
+  - `Task 2 - Review Task 1 - Muhammad Haerul.pdf` — Review of Task 1 cases.
+- **`Task 3 - DG Result Outline/`** *(Deadline: 29 Nov 2026)*
+  - `00 - Task 3 Assignment Brief.png` — Official Task 3 prompt (*Developing the Digital Society and AI Discussion Group Result*).
+- **`Task 4 - Final PPA Presentation/`** *(Deadline: 12 Dec 2026)*
+  - *(Ready for final PPA presentation slides and speaking notes.)*
+
+### `04 Research/`
+- **`Papers/`**
+  - `01 - Habuka & Socol de la Osa (2025) - G7 Hiroshima AI Process.pdf`
+  - `02 - Johnson (2023) - Caught in Quicksand (Regulatory Sandboxes).pdf`
+  - `03 - Du & Daniel (2024) - AI Chatbots for EFL Speaking Practice.pdf`
+- **`Summaries/`** *(Numbered to match `Papers/`)*
+  - `01 - Summary - G7 Hiroshima AI Process (Habuka & Socol de la Osa, 2025).pdf`
+  - `02 - Summary - Regulatory Sandboxes (Johnson, 2023).pdf`
+- **`Notes/`**
+  - `Article Review - Personalized AI Tutors (Wharton).docx`
+
+---
+
+## Naming Convention (Readable Title Case)
+- **Folders:** `NN Folder Name` (numbered for workflow order).
+- **Briefs & Instructions:** Prefix with `00 - ` so they always sort to the top of their folder.
+- **Tasks:** `Task N - Document Type - Owner or Group.ext`
+- **Research Papers & Summaries:** Matching numeric prefixes (`01 - `, `02 - `, `03 - `) with `Author (Year) - Short Title.pdf`.
