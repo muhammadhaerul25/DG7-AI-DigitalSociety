@@ -17,15 +17,18 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 | `03 PDT Tasks/` | Pre-Departure Training assignments (`Task 1` through `Task 4`) |
 | `04 Research/` | Academic papers (`Papers/`), dual-layer summary decks (`Summaries/`), and review notes (`Notes/`) |
 | `05 Data/` | Statistics, datasets, and empirical data (BPS, Komdigi, ILO, OECD, UNESCO, etc.) |
-| `06 Policies and References/` | National AI strategies, regulations, government reports, and reference documents |
+| `06 Policies/` | National AI strategies, laws, and government regulations |
+| `07 References/` | Additional reports, guidelines, and reference materials |
 
 ---
 
 ## File Index
 
 ### `01 Official Documents/`
-- `DG7 - Group Theme Information Paper.pdf` — Group theme objectives, competencies, and onboard session schedule (8–23 Jan 2027).
-- `SSEAYP 2027 - PDT DG Session 1 Overview.pdf` — PDT DG Session 1/4 slides (process, timeline, preparation checklist, offline library guide).
+- **`PDT/`**
+  - `SSEAYP 2027 - PDT DG Session 1 Overview.pdf` — PDT DG Session 1/4 slides (process, timeline, preparation checklist, offline library guide).
+- **`SSEAYP/`**
+  - `DG7 - Group Theme Information Paper.pdf` — Official 50th SSEAYP 2027 group theme objectives, competencies, and onboard session schedule (8–23 Jan 2027).
 
 ### `02 Pre-Assignments/` *(Due: 18 Dec 2026, 11:59 PM)*
 - `00 - DG7 Pre-Assignment Instructions.pdf` — Official instructions for Mission 1 & Mission 2.
