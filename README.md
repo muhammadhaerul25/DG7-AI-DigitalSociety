@@ -55,6 +55,7 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `Presentation - Paper 1 Review (HAIP & HCOC 2.0).pptx` & `.pdf` — 3-slide (no cover) review of Habuka & Socol de la Osa (2025) with Slide 3 connected directly to finalized Task 3 (`18–30`).
   - `Presentation - Paper 2 Review (Regulatory Sandboxes).pptx` & `.pdf` — 3-slide (no cover) review of Walter G. Johnson (2023) with Slide 3 connected directly to finalized Task 3 (`18–30`).
   - `Presentation - Paper Review & PPA Relevance (HAIP & Sandboxes).pdf` — Legacy 6-slide mentoring presentation reviewing Habuka & Socol de la Osa (2025) and Johnson (2023) with earlier PPA framing.
+  - `Guide - Task 3 Comprehensive Explanation.md` — Plain-English companion study guide explaining both the written Task 3 outline and the 5-slide presentation deck, metrics, terms, and Q&A.
   - `Notes - Task 3 Critical Analysis & Review.md` — Guideline audit, evidence check, and mentor review notes.
 - **`Task 4 - Final PPA Presentation/`** *(Deadline: 12 Dec 2026)*
   - *(Ready for final PPA presentation slides and speaking notes.)*
