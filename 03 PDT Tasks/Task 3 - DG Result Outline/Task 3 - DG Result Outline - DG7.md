@@ -2,11 +2,11 @@
 
 **DG:** 7 (Digital Society and Artificial Intelligence)  
 **Name:**
-1. Awrel Chendion Harianja - (Kepulauan Riau)
-2. Muhammad Haerul - (Sulawesi Barat)
+1. Muhammad Haerul - (Sulawesi Barat)
+2. Awrel Chendion Harianja - (Kepulauan Riau)
 
 **Closing the Youth AI Readiness Gap**  
-*From Basic Access to Critical, Equitable AI Adoption Across Higher Education and Early-Career Employment*
+*Building Responsible, Inclusive, and Human-Centered AI Adoption for the Future of Learning and Work*
 
 ---
 
