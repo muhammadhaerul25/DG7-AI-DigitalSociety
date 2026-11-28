@@ -14,7 +14,7 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 | :--- | :--- |
 | `01 Official Documents/` | Official SSEAYP 2027 DG7 information paper and PDT session slides |
 | `02 Pre-Assignments/` | Official onboard facilitator pre-assignment instructions and drafts (Due: 18 Dec 2026) |
-| `03 PDT Tasks/` | Pre-Departure Training assignments (`Task 1` through `Task 4`) |
+| `03 PDT Tasks/` | Pre-Departure Training assignments (`Task 1`–`Task 4` and `PPA Reading Assignment`) |
 | `04 Research/` | Academic papers (`Papers/`), dual-layer summary decks (`Summaries/`), and review notes (`Notes/`) |
 | `05 Data/` | Statistics, datasets, and empirical data (BPS, Komdigi, ILO, OECD, UNESCO, etc.) |
 | `06 Policies/` | National AI strategies, laws, and government regulations |
@@ -37,6 +37,7 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 
 ### `03 PDT Tasks/`
 - **`Task 1 - Individual Case Brief/`** *(Deadline: 8 Nov 2026)*
+  - `00 - Task 1 Assignment Brief.png` — Official Task 1 prompt (*Digital Life in My Community*).
   - `Task 1 - Case Brief - Awrel Chendion.pdf` — *AI Disrupt The Job Market*.
   - `Task 1 - Case Brief - Muhammad Haerul.pdf` — *Bridging Generations Through Technology: AI-Powered Digital Learning Ecosystems for Mandar & Bugis Languages (West Sulawesi)*.
 - **`Task 2 - Group Issue Analysis/`** *(Deadline: 18 Nov 2026)*
@@ -48,6 +49,8 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `00 - Task 3 Assignment Brief.png` — Official Task 3 prompt (*Developing the Digital Society and AI Discussion Group Result*).
 - **`Task 4 - Final PPA Presentation/`** *(Deadline: 12 Dec 2026)*
   - *(Ready for final PPA presentation slides and speaking notes.)*
+- **`PPA Reading Assignment/`** *(Deadline: 12 Dec 2026, 6PM WIB)*
+  - `00 - PPA Reading Assignment Brief.png` — Pre-Departure Reading Assignment by DG (*Post Program Activity (PPA)* — SMART & MAPIS framework; PDF max 2 pages each in EN & ID).
 
 ### `04 Research/`
 - **`Papers/`**
