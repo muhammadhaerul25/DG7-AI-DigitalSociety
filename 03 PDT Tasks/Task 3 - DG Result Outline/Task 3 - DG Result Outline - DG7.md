@@ -6,7 +6,7 @@
 2. Awrel Chendion Harianja - (Kepulauan Riau)
 
 **Closing the Youth AI Readiness Gap**  
-*Building Responsible, Inclusive, and Human-Centered AI Adoption for the Future of Learning and Work*
+*Building Critical, Equitable, and Human-Centered AI Adoption for the Future of Learning and Work*
 
 ---
 
