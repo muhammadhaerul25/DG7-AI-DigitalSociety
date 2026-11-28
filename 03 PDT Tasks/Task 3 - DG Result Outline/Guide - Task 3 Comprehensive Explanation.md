@@ -87,14 +87,13 @@ All three actions are **realistic, low-cost, and institutional/peer-driven** (no
    - **Safeguards:** Plain-language open access (no paywalls), clear **informed consent**, and strict data minimization/anonymization (*UU No. 27/2022*; *SE Menkominfo 9/2023*) so low-income users never sacrifice privacy just because they use free tools.
 
 ### Section D — All 18 References Grouped by Role
-Instead of memorizing 18 citations one by one, group them into **4 easy buckets**:
-- **AI Adoption & Economic Evidence (5 sources):** `Anthropic (2025, 2026a, 2026b)`, `Brynjolfsson et al. (2025)`, `UNESCO-UNEVOC (2025)`.
-- **Labor Market & National Readiness Data (4 sources):** `ILO (2026)`, `OECD (2025)`, `PwC Indonesia (2026)`, `Komdigi (2025)`.
-- **Laws, Ethics & Governance Frameworks (5 sources):** `Republik Indonesia (2022) [UU PDP 27/2022]`, `Kominfo (2023) [SE 9/2023]`, `ASEAN (2025) [Expanded GenAI Guide]`, `Habuka & Socol de la Osa (2025) [HAIP/Japan Guidelines]`. *(Wait: that's 4 laws/governance + `UNESCO 2024a/2024b` = 6 frameworks, plus 3 ASEAN programs!)* Let's list the exact breakdown of all 18 sources in Section D:
-  - **Empirical AI & Workforce Data (9):** Anthropic (2025, 2026a, 2026b), Brynjolfsson et al. (2025), ILO (2026), Komdigi (2025), OECD (2025), PwC Indonesia (2026), UNESCO-UNEVOC (2025).
-  - **Laws, Policy Guidelines & Governance (4):** ASEAN (2025), Habuka & Socol de la Osa (2025), Kominfo (2023), Republik Indonesia (2022).
-  - **Education & Youth Training Programs/Frameworks (5):** ASEAN Foundation (`AI Teach for ASEAN`, `AI Ready ASEAN`, `ASEAN Ahead`), UNESCO (`2024a Teachers`, `2024b Students`).
-  *(9 + 4 + 5 = **18 exact references**!)*
+Instead of memorizing 18 citations one by one, group them into **3 easy buckets**:
+
+1. **Empirical AI & Workforce Data (9 sources):** `Anthropic (2025, 2026a, 2026b)`, `Brynjolfsson et al. (2025)`, `ILO (2026)`, `Komdigi (2025)`, `OECD (2025)`, `PwC Indonesia (2026)`, `UNESCO-UNEVOC (2025)`.
+2. **Laws, Policy Guidelines & Governance (4 sources):** `ASEAN (2025)` (*Expanded GenAI Guide*), `Habuka & Socol de la Osa (2025)` (*HAIP & Japan Business Guidelines*), `Kominfo (2023)` (*SE Menkominfo 9/2023*), `Republik Indonesia (2022)` (*UU PDP 27/2022*).
+3. **Education & Youth Training Programs/Frameworks (5 sources):** `ASEAN Foundation` (*AI Teach for ASEAN*, *AI Ready ASEAN*, *ASEAN Ahead*) and `UNESCO` (*2024a Teachers*, *2024b Students*).
+
+*(9 + 4 + 5 = **18 exact references** matching every in-text citation 1-to-1.)*
 
 ---
 
