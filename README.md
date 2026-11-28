@@ -47,6 +47,10 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `Task 2 - Review Task 1 - Muhammad Haerul.pdf` — Review of Task 1 cases.
 - **`Task 3 - DG Result Outline/`** *(Deadline: 29 Nov 2026)*
   - `00 - Task 3 Assignment Brief.png` — Official Task 3 prompt (*Developing the Digital Society and AI Discussion Group Result*).
+  - `Task 3 - DG Result Outline - DG7.pdf` — Group result outline (*Closing the Youth AI Readiness Gap*; PDF export).
+  - `Task 3 - DG Result Outline - DG7.docx` — Editable Word version of the Task 3 result outline.
+  - `Task 3 - DG Result Outline - DG7.md` — Markdown source of the Task 3 result outline.
+  - `Notes - Task 3 Critical Analysis & Review.md` — Guideline audit, evidence check, and mentor review notes.
 - **`Task 4 - Final PPA Presentation/`** *(Deadline: 12 Dec 2026)*
   - *(Ready for final PPA presentation slides and speaking notes.)*
 - **`PPA Reading Assignment/`** *(Deadline: 12 Dec 2026, 6PM WIB)*
