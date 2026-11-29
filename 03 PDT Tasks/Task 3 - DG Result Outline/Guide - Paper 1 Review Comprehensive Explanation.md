@@ -10,110 +10,148 @@
 
 ## 1. The Big Picture: What This Paper Is Really About
 
-If someone asks you to explain Habuka & Socol de la Osa (2025) in **30 seconds**, here is the plain-English summary:
+If someone asks you to explain Habuka & Socol de la Osa (2025) in **30 seconds**, here is the plain-English core story:
 
-> *"Countries around the world regulate AI very differently—Europe passes strict AI laws, while Japan, the UK, and the US prefer flexible, risk-based business guidelines. In December 2023, the G7 launched the **Hiroshima AI Process (HAIP)** as a 'shared bridge' ('universal adapter') so these different systems can still work together around common safety baselines. However, the authors argue that HAIP's current rules are still too broad and voluntary—and they left out everyday end users from the developer code. So the paper proposes six concrete upgrades toward **'HCOC 2.0'** and highlights four areas still missing, which directly shape how we designed Task 3 for youth aged 18–30."*
+> *"Countries around the world regulate AI very differently—Europe passes strict AI laws, China sets tight generative AI rules, while Japan, the UK, and the US prefer flexible business and risk-management guidelines. In December 2023, the G7 launched the **Hiroshima AI Process (HAIP)** as a 'shared bridge' ('universal adapter') so these different systems can still connect around common safety standards. However, the authors argue that HAIP's current rules are still too broad and voluntary—and critically, the developer code left out rules for everyday end users. So the paper proposes six concrete upgrades toward **'HCOC 2.0'** and flags four blind spots still missing, which directly shape how we designed Task 3 for youth aged 18–30."*
 
-### Why This Paper Matters for SSEAYP DG 7 (ASEAN & Japan)
-1. **Written by Tokyo-Based Scholars Highlighting Japan's Approach:** Hiroki Habuka and David U. Socol de la Osa analyze how Japan hosted the 2023 G7 Hiroshima Summit and embedded G7 principles directly into Japan's *AI Guidelines for Business* while reviewing over `10,000` outdated analog rules.
-2. **Relevant Beyond the G7:** Although G7 nations (excluding the EU) represent roughly `26.4%` of global GDP and expanded via a **49-member Friends Group** (May 2024), the paper warns that G7 norms risk looking like an exclusive "wealthy democratic club" unless countries like ASEAN members can adapt them practically without high compliance barriers.
-3. **Connects Directly to Task 3:** The paper's gaps—especially dropping rules for end users (`HIGP #12`), calling for workplace/explanation protections, and warning against elite barriers—map 1-to-1 to our three Task 3 recommendations (`Rec 1`, `Rec 2`, `Rec 3`).
+### Why This Paper Matters Especially for SSEAYP DG 7 (ASEAN & Japan)
+1. **Spotlight on Japan's Real-World Governance Strategy:** Written by Tokyo-based legal and policy scholars Hiroki Habuka and David U. Socol de la Osa, the paper examines how Japan used its 2023 G7 Hiroshima presidency to turn international AI talks into practical business rules—embedding G7 principles directly into Japan's *AI Guidelines for Business* while reviewing over **10,000** older analog regulations.
+2. **Global Relevance—and the Global South Warning:** G7 countries (excluding the EU) represent roughly **26.4%** of global GDP and widened their reach in May 2024 through a **49-member Friends Group** connecting UN, OECD, AI Safety Summits, and the Council of Europe. Yet the authors issue a crucial warning: if G7 standards require expensive setups or exclude developing economies from decision-making, HAIP risks looking like an exclusive *"wealthy democratic club"* rather than a truly global norm.
+3. **Direct Continuity With Task 3:** The paper's exact blind spots—dropping end-user behavior (`HIGP #12`), needing workplace/explanation rights (`HCOC 2.0`), and bridging Global South legitimacy—map 1-to-1 to our three Task 3 policy actions (`Rec 1`, `Rec 2`, `Rec 3`).
 
 ---
 
-## 2. Deep-Dive Into the Paper's Core Concepts
+## 2. Deep-Dive Into Every Part of Paper 1
 
-### Part A — Three Waves of Global AI Governance
-To understand why HAIP exists, the authors trace how AI governance changed over five years:
-1. **Wave 1: Soft Ethics (`2019–2021`):** International groups (OECD, UNESCO, EU ethics experts) agreed on broad values—fairness, transparency, safety—but had **no strict legal force** or day-to-day checklist for companies.
-2. **Wave 2: Practical Management Standards (`2023–2024`):** Technical frameworks turned ethics into internal company checklists: the **US NIST AI Risk Management Framework (AI RMF)**, **ISO/IEC 42001**, **Japan's AI Guidelines for Business**, and the **Council of Europe Framework Convention (HUDERAF)**.
-3. **Wave 3: Strict National Laws (`Post-2023`):** Major economies moved toward binding statutes: the **EU AI Act**, **Canada's AIDA (Bill C-27)**, **105+ US legislative bills**, **China's Generative AI Measures**, and **Japan's LDP Basic Law** discussions.
+### Part A — Three Waves of Global AI Governance (`2019 → Post-2023`)
+The authors explain that AI regulation did not happen overnight; it evolved across three distinct waves:
 
-### Part B — What HAIP Built (December 2023) & The Crucial Omission
-The December 2023 HAIP package consists of **four main outputs**:
-1. **OECD Baseline Report:** An international state-of-play assessment tracking risks and policies around advanced AI.
-2. **HIGP — Hiroshima Process International Guiding Principles (`12 Principles`):** High-level norms intended for **all AI lifecycle actors** (developers, companies deploying AI, governments, and **end users**).
-3. **HCOC — Hiroshima Process International Code of Conduct (`11 Practices`):** A practical voluntary pledge specifically for organizations developing advanced AI systems.  
-   - **Critical catch spotted by the authors:** When moving from 12 `HIGP` principles to 11 `HCOC` developer practices, **G7 dropped `HIGP #12`—the principle covering responsible end-user behavior!** *(This becomes Bridge 1 to our Task 3 focus on student end-user habits.)*
-4. **Project Cooperation:** Joint technical pilots on **AI watermarking/provenance** (content labeling) and the **2024 OECD HAIP Reporting Framework** to track whether companies actually follow the code.
+| Governance Wave | Timeframe | Key Examples | Strengths & Limits in Plain English |
+| :--- | :--- | :--- | :--- |
+| **Wave 1: Soft Ethics** | `2019–2021` | OECD AI Principles, UNESCO Ethics Recommendation, EU High-Level Expert Ethics Guidelines | Built early global agreement around values (*fairness, transparency, safety*), **but** offered zero binding enforcement or step-by-step checklists for AI companies. |
+| **Wave 2: Practical Mgmt Standards** | `2023–2024` | **US NIST AI RMF**, **ISO/IEC 42001**, **Japan *AI Guidelines for Business***, Council of Europe **HUDERAF** | Translated moral ethics into **internal risk-management processes** that engineers and corporate boards can actually measure and audit. |
+| **Wave 3: Strict National Laws** | `Post-2023` | **EU AI Act**, **Canada AIDA (Bill C-27)**, **105+ US bills**, **China GenAI Measures**, **Japan LDP Basic Law** | Added legal penalties and statutory duties—**but** created the risk of fragmented, incompatible rulebooks across borders. |
 
-Inside the 11 HCOC practices, the authors organize them into **3 Focus Areas**:
-- **Safety & Security (`#1, 2, 5, 6, 7, 11`):** Testing models before launch (*red-teaming*), monitoring after release, securing model weights against theft, labeling AI outputs (*watermarking*), and protecting privacy and intellectual property (IP).
-- **Open Sharing (`#3, 4`):** Publishing clear public transparency disclosures and sharing serious AI incident alerts across borders.
-- **Public Good (`#8, 9, 10`):** Protecting democratic integrity, advancing the UN Sustainable Development Goals (SDGs), and adopting common technical standards.
+**Why Wave 2 + Wave 3 Needed HAIP:** Because Europe wrote strict statutory laws while Japan and the US leaned on agile frameworks, global AI companies and smaller countries risked getting caught between clashing compliance systems. HAIP was built to bridge Wave 2 and Wave 3.
+
+---
+
+### Part B — What HAIP Built (December 2023) & The Missing End-User Principle
+The December 2023 Hiroshima AI Process package consists of **four linked outputs**:
+1. **OECD Baseline Report:** An international evidence overview tracking frontier AI capabilities, risks, and national policies.
+2. **HIGP — Hiroshima Process International Guiding Principles (`12 Principles`):** Broad rules meant for **everyone across the AI lifecycle**—model builders, corporate deployers, governments, and **everyday end users**.
+3. **HCOC — Hiroshima Process International Code of Conduct (`11 Practices`):** A voluntary operational checklist targeted specifically at organizations developing advanced AI systems.  
+   - **Why the Drop from `12` to `11` Matters So Much:** When G7 converted the 12 HIGP principles into the 11 HCOC developer practices, **they dropped `HIGP #12`—the principle covering responsible end-user behavior!**  
+   - *Real-life implication:* The code asks AI companies to watermark outputs and publish transparency reports, **but** gives campuses, students, and everyday workers zero shared guidance on how *users* should verify outputs, spot bias, or protect sensitive personal data.
+4. **Project Cooperation:** Joint technical pilots on **AI watermarking/content provenance** and the **2024 OECD HAIP Reporting Framework** (piloted to check whether companies actually report compliance with the 11 HCOC practices).
+
+Inside `HCOC`, the authors group its **11 Practices into 3 Focus Areas**:
+- **1. Safety & Security (`Practices #1, 2, 5, 6, 7, 11`):** Testing models for flaws before launch (*red-teaming*), monitoring risks after public release, locking down proprietary model weights against theft, labeling AI outputs (*watermarking*), and safeguarding personal privacy and intellectual property (`IP`).
+- **2. Open Sharing (`Practices #3, 4`):** Publishing clear public transparency disclosures and sharing serious AI incident alerts across countries.
+- **3. Public Good (`Practices #8, 9, 10`):** Protecting democratic integrity against disinformation, advancing UN Sustainable Development Goals (`SDGs`), and building shared technical standards.
+
+---
 
 ### Part C — HAIP as a "Shared Bridge" ("Universal Adapter")
-Instead of forcing every country to sign one identical AI treaty (which is politically impossible), HAIP lets two different camps synchronize:
-- **Strict-Law Camp (EU & Canada):** The **EU AI Act (Article 56)** uses *Codes of Practice* to turn general GPAI obligations into concrete, auditable compliance steps aligned with HAIP. **Canada (Bill C-27 / AIDA)** similarly connects voluntary codes to statutory thresholds.
-- **Flexible Sectoral Camp (Japan, UK & US):** **Japan** avoids a rigid one-size-fits-all ban—instead reviewing `10,000+` analog statutes and embedding `HIGP/HCOC` directly into its business-friendly *AI Guidelines for Business*. Meanwhile, the **UK AI Safety Institute (AISI)** and **US NIST AI 600-1** (GenAI risk profile) align safety testing tools cleanly with HCOC.
+Instead of forcing every government to adopt an identical domestic law (which fails politically), HAIP operates as a **Universal Compliance Adapter** between two major regulatory philosophies:
 
-### Part D — Upgrading from HAIP 1.0 to "HCOC 2.0" (6 Practical Upgrades)
-The authors argue that voluntary goodwill is too vague. To turn HCOC into trustworthy governance ("HCOC 2.0"), they propose **six upgrades**:
-1. **Clear Definitions & Cutoffs:** Agree objectively on what counts as *"advanced AI"* using computing size (**FLOPs**) and training data limits—building on the **EU–US Trade and Technology Council (TTC)** glossary (`65` terms), ISO, and OECD.
-2. **List Big Risks Clearly (Systemic Risk Catalog):** Establish tiered safeguards covering misinformation/hallucinations, deepfakes, copyright/IP breaches, algorithmic bias, **labor-market shocks**, and environmental impact.
-3. **Use Proven Technical Standards:** Anchor corporate safety claims in **ISO/IEC 42001**, **ISO/IEC 27001**, NIST frameworks, and privacy-preserving content-provenance labels/watermarks.
-4. **Standard Public Reports:** Require uniform public disclosures (modeled on the **UK Algorithmic Transparency Recording Standard [ATRS]** and the **2024 OECD HAIP Reporting Framework**) so companies cannot cherry-pick what to reveal.
-5. **Share Major AI Failures Across Borders:** Build standardized early-warning incident-reporting templates so a serious flaw spotted in one country protects users globally.
-6. **Protect Everyday Rights:** Add actionable safeguards for free expression, **the right to an explanation** when AI affects someone's life or career, oversight for high-risk systems, and inclusive access.
+- **Strict-Law Camp (`EU & Canada`):**  
+  Under the **EU AI Act (Article 56)**, voluntary *Codes of Practice* help translate broad statutory duties for General-Purpose AI (`GPAI`) models into concrete, auditable compliance steps—and those EU codes draw directly from HAIP. **Canada (Bill C-27 / AIDA)** similarly connects voluntary codes of conduct into binding statutory thresholds.
+- **Flexible Sectoral Camp (`Japan, UK & US`):**  
+  Rather than freezing innovation with rigid blanket statutes, **Japan** systematically reviewed **10,000+ analog-era regulations** and embedded `HIGP` and `HCOC` directly into its agile *AI Guidelines for Business*. Meanwhile, the **UK AI Safety Institute (AISI)** and **US NIST AI 600-1** (the Generative AI risk profile) align model evaluation and testing protocols cleanly with HAIP.
 
-### Part E — 4 Areas Still Missing & 3 Open Debates
-Even with "HCOC 2.0", the paper warns that four important areas remain largely outside HCOC's scope:
-1. **Government Use of AI:** Binding due-process safeguards when **public agencies** (not just private companies) deploy AI on citizens.
-2. **Continuous Lifecycle Safety Checks:** Pre-market and post-market certification plus iterative audits (referencing the **UK Information Commissioner's Office [ICO]** model).
-3. **Help for Harmed People (Victim Redress):** Accessible compensation and legal **burden shifting** so ordinary citizens harmed by complex AI do not have to prove technical failures alone.
-4. **Shared Responsibility Across the Value Chain:** Clear accountability split fairly across AI makers (*developers*), businesses using AI (*deployers*), and **end users**.
+---
 
-Finally, the authors note **three unresolved debates**:
-- *Strict Laws vs. Flexible Rules* (legal certainty vs. fast adaptation)
-- *Wealthy G7 "Democratic Club" vs. Global South Legitimacy* (how developing economies get equal voice and feasible adoption)
-- *Private Company Pledges vs. Government Accountability*
+### Part D — Upgrading HAIP 1.0 to "HCOC 2.0" (6 Practical Upgrades)
+The authors argue that broad voluntary principles leave companies too much room to do the bare minimum. To turn HAIP into verifiable governance (**"HCOC 2.0"**), they propose **six concrete upgrades** grouped across three functions:
+
+| Group | Upgrade | What It Means in Plain English | Real-World Model Cited |
+| :--- | :--- | :--- | :--- |
+| **Clarity & Risks (`Blue`)** | **1. Clear Definitions & Cutoffs** | Stop leaving *"advanced AI"* vague; set objective compute (**FLOPs**) and training-data cutoffs so firms know which models trigger strict duties. | **EU–US TTC (`65` terms)**, **ISO**, **OECD** |
+| **Clarity & Risks (`Blue`)** | **2. List Big Risks Clearly** | Build a tiered catalog of real harms: false facts (*hallucinations*), deepfakes, copyright breaches, algorithmic bias, **labor-market shocks**, and climate/energy costs. | Multi-tier risk mapping |
+| **Standards & Reports (`Green`)** | **3. Proven Tech Standards** | Tie safety promises to auditable engineering standards and privacy-preserving content labels/watermarks. | **ISO/IEC 42001 & 27001**, **US NIST** |
+| **Standards & Reports (`Green`)** | **4. Standard Public Reports** | Require companies to fill out uniform public disclosures instead of cherry-picking PR highlights. | **UK ATRS** + **2024 OECD HAIP Reporting** |
+| **Alerts & Rights (`Amber/Red`)** | **5. Share Major Failures** | Create cross-border incident-reporting templates and early-warning alerts when severe AI errors occur. | Cross-border alert templates |
+| **Alerts & Rights (`Amber/Red`)** | **6. Protect Everyday Rights** | Turn abstract ethics into enforceable user safeguards: free speech, **the right to an explanation**, oversight in high-risk uses, and inclusive design. | Human-rights & democratic safeguards |
+
+---
+
+### Part E — 4 Areas Still Missing Beyond HCOC & 3 Open Debates
+Even if *"HCOC 2.0"* succeeds, Habuka & Socol de la Osa warn that **four vital areas sit outside developer-focused voluntary codes**:
+1. **Government Use of AI (`Public-Sector Due Process`):** Binding legal checks when public agencies themselves—not just tech companies—deploy AI in welfare, policing, courts, or public hiring.
+2. **Continuous Lifecycle Safety Checks (`Full-Lifecycle Audits`):** Independent certification *before* market release paired with recurring audits *after* deployment (modeled on the **UK Information Commissioner's Office [ICO]** approach).
+3. **Help for Harmed People (`Victim Redress & Burden Shifting`):** Today, an ordinary worker or citizen harmed by an opaque AI decision cannot easily prove how a proprietary model failed. Legal rules need accessible complaint channels and **burden shifting** toward companies deploying high-risk AI.
+4. **Shared Responsibility Across the Value Chain:** Accountability cannot sit solely on frontier labs; duties must be shared clearly across **makers (*developers*)**, **institutions using AI (*deployers*)**, and **end users**.
+
+Finally, the paper highlights **three open political tensions** that remain unresolved:
+- **Strict Laws vs. Flexible Norms:** Binding statutes bring predictability, whereas voluntary norms adapt faster to fast-moving models.
+- **Wealthy G7 "Democratic Club" vs. Global South Legitimacy:** Will non-G7 economies adopt HAIP norms as partners, or resist them as rules drafted without their voice?
+- **Private Corporate Pledges vs. Government Duty:** Self-regulation by major tech firms cannot replace democratic public accountability.
 
 ---
 
 ## 3. Slide-by-Slide Presentation Walkthrough (`01 / 03` – `03 / 03`)
 
-Notice there is **no cover slide** (`3 slides total`): Slide 1 jumps straight into content with a compact header pill and footer naming both presenters (`Muhammad Haerul` & `Awrel Chendion Harianja`).
+Both paper review decks start directly with **Slide 1 (no cover slide)** for a focused **~3.5 to 4-minute presentation**. Both presenters (`Muhammad Haerul` & `Awrel Chendion Harianja`) are credited in the footer.
 
-### Slide `01 / 03` — *Global AI Rules & How They Connect*
-- **What is on the slide:** Three Bento columns: (1) *Three Waves of AI Rules* + G7 weight (`~26.4%` GDP, `49` Friends Group nations); (2) *4 Main Outputs & Developer Code* (highlighting dropped `HIGP #12`) + *3 Focus Areas of HCOC*; (3) A visual **"Shared Bridge (`Universal Adapter`)" diagram** connecting `Strict Laws (EU • Canada)` `⇄` `Flexible Rules (Japan • UK • US)`.
-- **How to explain it (`~1:15`):**  
-  *"Habuka and Socol de la Osa (2025) trace how AI governance evolved across three waves—from soft ethics principles in 2019 to technical standards and binding laws today. In December 2023, the G7 launched the Hiroshima AI Process (HAIP), backed by 26.4% of global GDP and a 49-country Friends Group. Its core package includes 12 broad principles (HIGP) and an 11-practice developer code (HCOC)—notably dropping Principle #12 on end-user behavior. As shown in the diagram on the right, HAIP works as a shared bridge connecting Europe's strict EU AI Act with flexible approaches in Japan, the UK, and the US."*
+### Slide `01 / 03` — *G7 Hiroshima AI Process (HAIP): Global AI Rules & How They Connect* (`~1:15`)
+- **Visual Layout:** Three vertical Bento columns:
+  - *Left (`Blue`):* **Three Waves of AI Rules** + **Why G7 Matters (`~26.4%` GDP, `49` Friends Group)**.
+  - *Middle (`Yellow`):* **4 Parts of the HAIP Package** (red callout on dropped `#12 end users`) + **3 Focus Areas of HCOC**.
+  - *Right (`Green`):* Visual **"Shared Bridge (`Universal Adapter`)" diagram** connecting `Strict Laws (EU • Canada)` `⇄` `Flexible Rules (Japan • UK • US)` + bullet cards below.
+- **Suggested Spoken Script:**  
+  *"Our first paper by Habuka and Socol de la Osa (2025) analyzes the G7 Hiroshima AI Process, or HAIP. As shown on the left, global AI governance moved across three waves: soft ethics principles in 2019, technical management standards in 2023, and strict national laws today. In December 2023, the G7—representing 26.4% of global GDP and later joined by a 49-nation Friends Group—launched four core outputs: an OECD baseline report, 12 Guiding Principles for all actors, an 11-practice Code of Conduct for developers, and joint watermarking and reporting projects. Notice one critical catch: the developer code dropped Principle #12 on end users. On the right, HAIP works like a universal adapter—connecting strict European codes under EU AI Act Article 56 with Japan's agile AI Guidelines for Business and US/UK testing frameworks."*
 
-### Slide `02 / 03` — *Next Steps ('HCOC 2.0'): 6 Practical Upgrades & 4 Missing Areas*
-- **What is on the slide:** Left grid groups **6 Upgrades for HCOC 2.0** by color (`Blue` = definitions & risks; `Green` = ISO/NIST standards & UK/OECD reports; `Amber/Red` = cross-border failure alerts & user explanation rights). Right column lists **4 Areas Still Missing** (*Government AI*, *Ongoing Checks*, *Victim Help*, *Shared Responsibility*) plus the **3 Open Debates** box.
-- **How to explain it (`~1:15`):**  
-  *"The authors show why voluntary G7 pledges are still too vague. To move toward HCOC 2.0, we need clear computing and data cutoffs, a concrete risk list covering job shocks and deepfakes, proven ISO/NIST standards, uniform OECD and UK-style public reports, cross-border failure alerts, and concrete user protections like the right to an explanation. Yet four major blind spots remain outside HCOC today: rules for governments using AI, continuous lifecycle checks, fair help for harmed individuals, and shared responsibility across makers, firms, and users."*
+### Slide `02 / 03` — *Next Steps ('HCOC 2.0'): 6 Practical Upgrades & 4 Missing Areas* (`~1:15`)
+- **Visual Layout:** Left 2x3 grid shows **6 Upgrades for HCOC 2.0** grouped by color (`Blue` = definitions & risks; `Green` = ISO/NIST standards & OECD/UK reports; `Amber/Red` = failure sharing & rights). Right column stacks **4 Areas Still Missing** and **3 Open Debates**.
+- **Suggested Spoken Script:**  
+  *"While HAIP built political consensus, the authors warn that high-level voluntary pledges remain too vague. Their roadmap toward 'HCOC 2.0' proposes six concrete upgrades: setting objective FLOPs and data cutoffs; mapping systemic risks including job shocks and deepfakes; anchoring safety in ISO and NIST standards; using uniform UK ATRS and OECD public reports; sharing serious incident alerts across borders; and establishing everyday safeguards like the right to an explanation. Yet even under HCOC 2.0, four areas remain blind spots on the right: government use of AI, continuous pre- and post-launch audits, fair remedies for victims, and shared responsibility across makers, firms, and end users."*
 
-### Slide `03 / 03` — *How Paper 1 Shapes Task 3: Closing the Youth AI Readiness Gap*
-- **What is on the slide:** A clear **left-to-right cause-and-effect table** (`1. What Paper 1 Says → 2. What We See in Youth [Task 3] → 3. What Task 3 Does`) linking all three rows straight to our finalized Task 3 scope (`ages 18–30`, where basic AI access already exists):
-  - **Row 1 (`Blue`, Education):** Paper 1 shows end users (`HIGP #12`) were left out → `62%` of youth use AI yet only `30%` are trained (`UNESCO-UNEVOC 2025`; Indonesia leads coursework use, `Anthropic 2026a`) → **Rec 1:** Teach *Co-Thinker* habits & `UU PDP 27/2022` student data privacy.
-  - **Row 2 (`Red`, Early Career):** *"HCOC 2.0"* adds labor-shock safety, explanation rights & Japan's agile workplace model → `20%` of work AI hits routine outputs (`Anthropic 2025`), `22.9%` ASEAN job exposure (`ILO 2026`), `-13%` US `22–25` jobs (`Brynjolfsson 2025`) → **Rec 2:** Enforce fair workplace norms (`SE Menkominfo 9/2023`, `ASEAN AI Guide 2025`) & human-checked hiring (`ASEAN Ahead`).
-  - **Row 3 (`Green`, Equity):** Paper 1 warns G7 norms act like an exclusive club if they require expensive setups → Digital access (`53.06`) beats empowerment (`34.32`, `Komdigi 2025`) and only `16%` use AI daily (`PwC 2026`) → **Rec 3:** Free guides usable on any free AI across regional & vocational schools (`AI Ready / AI Teach for ASEAN`).
-- **How to explain it (`~1:15`):**  
-  *"Slide 3 turns Paper 1 directly into our Task 3 plan for ages 18 to 30. First, because G7's code dropped end-user principles while 62% of youth use AI without formal training, Recommendation 1 builds Co-Thinker homework habits and privacy protection under UU PDP 27/2022. Second, HCOC 2.0's right to explanation and Japan's agile business guidelines inspire Recommendation 2 to protect exposed junior workers through human-checked hiring and transparent MSME rules. Third, answering Paper 1's warning about an exclusive rich-country divide, Recommendation 3 shares free, open guides beyond elite metro campuses."*
-
----
-
-## 4. Plain-English Glossary for Paper 1
-
-- **HAIP (Hiroshima AI Process):** G7's international initiative launched in 2023 to align AI safety rules globally.
-- **HIGP (12 Principles) vs. HCOC (11 Practices):** `HIGP` covers *all* AI actors including end users (`#12`); `HCOC` covers only advanced AI *developers*—dropping `#12`.
-- **FLOPs (Floating-Point Operations):** A standard measure of how much computing power was used to train an AI model; used as an objective cutoff for "advanced AI."
-- **Red-Teaming:** Deliberately testing an AI model before launch to uncover safety flaws, bias, or harmful outputs.
-- **Watermarking / Provenance:** Technical labels or signatures embedded in AI-generated text, images, or audio so people know it came from AI.
-- **Right to Explanation:** A user or job applicant's right to know *why* an AI system made a decision that affected them.
-- **Burden Shifting (Victim Redress):** Adjusting legal rules so harmed citizens do not have to reverse-engineer an AI company's secret code to get compensation.
-- **UK ATRS / UK ICO:** UK government transparency report template (*Algorithmic Transparency Recording Standard*) and UK data regulator (*Information Commissioner's Office*) cited as practical models.
+### Slide `03 / 03` — *How Paper 1 Shapes Task 3: Closing the Youth AI Readiness Gap* (`~1:15`)
+- **Visual Layout:** A clean **left-to-right cause-and-effect map** (`1. What Paper 1 Says → 2. What We See in Youth [Task 3] → 3. What Task 3 Does`) built around our Task 3 scope (`ages 18–30` across higher education and early-career work, where basic AI tools already exist):
+  - **Row 1 (`Blue`, Education):** Dropped end-user principle (`HIGP #12`) → `62%` youth use AI vs. `30%` trained (`UNESCO-UNEVOC 2025`; Indonesia leads coursework use, `Anthropic 2026a`) → **Rec 1:** Teach *Co-Thinker* assignment checks + UNESCO AI skills + `UU PDP 27/2022` student data privacy.
+  - **Row 2 (`Red`, Early Career):** *HCOC 2.0* labor-shock protection, explanation rights & Japan's agile workplace rules → `20%` work AI targets routine outputs (`Anthropic 2025/2026b`), `22.9%` ASEAN job exposure (`ILO 2026`), `-13%` US `22–25` exposed roles (`Brynjolfsson 2025`) → **Rec 2:** Transparent MSME rules (`SE Menkominfo 9/2023`, `ASEAN AI Guide 2025`) & human-checked hiring (`ASEAN Ahead`).
+  - **Row 3 (`Green`, Equity):** Paper 1 warns G7 norms act like an exclusive club if they require costly setups → Digital access (`53.06`) beats empowerment (`34.32`, `Komdigi 2025`) and only `16%` use AI daily (`PwC 2026`) → **Rec 3:** Free guides usable on any free AI across regional & vocational schools (`AI Ready / AI Teach for ASEAN`).
+- **Suggested Spoken Script:**  
+  *"Slide 3 connects Paper 1 directly to our finalized Task 3 outline for youth aged 18 to 30. First, because G7's developer code dropped end-user principles while 62% of youth use AI without training, Recommendation 1 builds Co-Thinker homework habits and student privacy rules under UU PDP 27/2022. Second, HCOC 2.0's right to explanation and Japan's agile business guidelines guide Recommendation 2—protecting exposed junior workers through human-checked hiring and transparent workplace norms. Third, solving Paper 1's concern over an exclusive club divide, Recommendation 3 delivers free, tool-agnostic training guides beyond elite metro campuses."*
 
 ---
 
-## 5. Anticipated Paper 1 Q&A
+## 4. Direct Bridge Between Paper 1 and Task 3 (Summary Table)
 
-1. **"Why did HCOC drop Principle #12 on end users—and why does that matter for youth?"**  
-   *Answer:* HCOC focused narrowly on big frontier AI developers (`11 practices`). Yet as our Task 3 data shows (`UNESCO-UNEVOC, 2025`), `62%` of youth already use AI in real settings while only `30%` are trained. Leaving end users out creates a literacy and privacy blind spot on campuses—which Task 3 Recommendation 1 directly fixes.
-2. **"How does HAIP help countries like Indonesia or ASEAN members that aren't in the G7?"**  
-   *Answer:* HAIP doesn't replace national laws; it acts as a shared reference checklist (`Friends Group` has 49 countries) that aligns with Indonesia's *SE Menkominfo 9/2023* and the *Expanded ASEAN Guide (2025)*. However, as Paper 1 warns, Global South countries need affordable, practical ways to adopt these rules without costly compliance barriers—exactly why our Task 3 Recommendation 3 focuses on free-tier access.
-3. **"What is the main difference between Europe's approach and Japan's approach in this paper?"**  
-   *Answer:* The EU uses strict statutory law (*EU AI Act*, Article 56 binding Codes of Practice), whereas Japan updates over `10,000` existing analog laws and embeds G7 guidelines into flexible business guidance (*AI Guidelines for Business*). HAIP translates between both models.
-4. **"Can voluntary corporate pledges actually protect junior workers from AI job shocks?"**  
-   *Answer:* Not on their own—and the authors say so explicitly. That is why *"HCOC 2.0"* adds labor-shock risk tracking, explanation rights, lifecycle checks, and victim redress, and why our Task 3 Recommendation 2 backs up guidelines with human-in-the-loop hiring and data privacy under `UU PDP 27/2022`.
+| Paper 1 Concept | What Task 3 Empirical Data Shows | How Task 3 Operationalizes It |
+| :--- | :--- | :--- |
+| **Dropped End-User Principle (`HIGP #12`)** | `62%` youth use AI, `30%` trained (*UNESCO-UNEVOC, 2025*); ID leads coursework share (*Anthropic, 2026a*) | **Rec 1:** Student *Co-Thinker* study circles (`UNESCO 2024b`), lecturer judgment grading (`2024a`), `UU PDP 27/2022` |
+| **Japan Agile Rules + Right to Explanation (`HCOC 2.0`)** | `20%` work AI = docs/reports; `-13%` US `22–25`; `22.9%` ASEAN (`3.3%` top tier) | **Rec 2:** Human-in-the-loop hiring + MSME augmentation (`SE 9/2023`, *ASEAN Guide 2025*, *ASEAN Ahead*) |
+| **Global South Legitimacy vs. "Rich Club"** | IMDI `53.06` infra vs. `34.32` empowerment; `69%` trial vs. `16%` daily (`96%` gain) | **Rec 3:** Free-tier, plain-language readiness guides beyond urban elite campuses (*AI Ready / Teach for ASEAN*) |
+
+---
+
+## 5. Plain-English Glossary for Paper 1
+
+- **HAIP (Hiroshima AI Process):** G7's international AI governance package launched in December 2023 to harmonize global AI safety baselines.
+- **HIGP vs. HCOC:** `HIGP` = 12 *Guiding Principles* for all AI lifecycle actors (including users); `HCOC` = 11 *Code of Conduct* practices strictly for advanced AI developers (leaving out `#12`).
+- **Universal Adapter (Interoperability):** A shared translation baseline allowing strict statutory regimes (EU/Canada) and flexible sectoral regimes (Japan/UK/US) to align without merging into one global law.
+- **FLOPs (Floating-Point Operations):** Total computing math operations used to train a model; proposed as an objective cutoff defining *"advanced AI."*
+- **Red-Teaming:** Stress-testing an AI model before release to trigger bugs, harmful outputs, security holes, or bias.
+- **Watermarking / Provenance:** Technical tags or metadata showing whether content was created or edited by AI.
+- **Right to Explanation:** A person's right to receive a clear, understandable reason when an AI system makes a consequential decision (e.g., job screening or loan/credit denial).
+- **Burden Shifting (Victim Redress):** Legal reform reducing the technical proof burden on ordinary victims harmed by opaque AI systems.
+- **UK ATRS / UK ICO:** UK's standardized public transparency template (*Algorithmic Transparency Recording Standard*) and national data protection authority (*Information Commissioner's Office*).
+
+---
+
+## 6. Extended Paper 1 Q&A (6 Ready Answers)
+
+1. **"Why did HCOC drop Principle #12 on end users—and why is that such a big deal for Task 3?"**  
+   *Answer:* HCOC targeted frontier AI labs (`11 developer practices`). Leaving out `#12` assumes safe models automatically produce safe usage. Our Task 3 data disproves that: `62%` of youth already use AI while `70%` lack formal training (*UNESCO-UNEVOC, 2025*), so campuses must train *users* directly (`Rec 1`).
+2. **"How does HAIP stay relevant to non-G7 nations like Indonesia or ASEAN states?"**  
+   *Answer:* Through the 49-nation *Friends Group* and alignment with existing national/regional rules like *SE Menkominfo 9/2023* and the *Expanded ASEAN Guide (2025)*. Still, Paper 1 warns HAIP loses legitimacy if compliance favors only wealthy tech hubs—which is why Task 3 `Rec 3` keeps readiness zero-paywall.
+3. **"What makes Japan's AI approach in this paper different from Europe's?"**  
+   *Answer:* The EU enforces hard statutory duties via the *EU AI Act* (including Article 56 GPAI Codes of Practice). Japan reviewed `10,000+` analog laws and embedded G7 principles into agile *AI Guidelines for Business*—balancing innovation with accountability.
+4. **"What is the real difference between HCOC 1.0 and the authors' proposed 'HCOC 2.0'?"**  
+   *Answer:* HCOC 1.0 relies on broad voluntary promises. HCOC 2.0 adds measurable thresholds (`FLOPs`), a systemic risk catalog, ISO/NIST technical anchors, uniform UK/OECD report templates, cross-border incident sharing, and concrete user rights like right to explanation.
+5. **"Are voluntary guidelines enough to stop unfair AI hiring or junior displacement?"**  
+   *Answer:* No—Habuka & Socol de la Osa explicitly flag victim redress, continuous audits, and shared value-chain liability as gaps outside voluntary pledges. That is why Task 3 pairs guidelines with binding domestic privacy protection (`UU PDP No. 27/2022`) and human-in-the-loop hiring reviews (`Rec 2`).
+6. **"Why didn't G7 just write one binding global AI law instead of HAIP?"**  
+   *Answer:* Major powers disagree deeply over hard vs. agile regulation. A shared "universal adapter" builds practical interoperability right now without waiting years for an unlikely global treaty.
