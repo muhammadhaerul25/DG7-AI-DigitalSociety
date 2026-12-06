@@ -1,0 +1,3226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aksara Muda: Mandar Edition &#8212; Proposal PPA SSEAYP 2027 | Muhammad Haerul</title>
+<meta name="description" content="Proposal Post Program Activity: Aksara Muda: Mandar Edition &#8212; Pemberdayaan Generasi Muda melalui Bahasa, Budaya, Teknologi, dan Ekspresi Digital. Polewali Mandar, SSEAYP 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   DESIGN TOKENS
+   ============================================ */
+:root {
+  /* Colors — Google I/O inspired */
+  --blue: #4285F4;
+  --red: #EA4335;
+  --yellow: #FBBC04;
+  --green: #34A853;
+  --purple: #A142F4;
+  --magenta: #F538A0;
+  --teal: #00BCD4;
+  --orange: #FF6D00;
+
+  --blue-light: #D2E3FC;
+  --red-light: #FCE8E6;
+  --yellow-light: #FEF7E0;
+  --green-light: #CEEAD6;
+  --purple-light: #E8D0FE;
+  --magenta-light: #FDE7F3;
+
+  --charcoal: #202124;
+  --dark-gray: #3C4043;
+  --medium-gray: #5F6368;
+  --light-gray: #DADCE0;
+  --lighter-gray: #E8EAED;
+  --off-white: #F8F9FA;
+  --white: #FFFFFF;
+
+  /* Typography */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+}
+
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 10px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: var(--charcoal);
+  background: #E8EAED;
+  padding: 40px 0 60px 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+/* ============================================
+   PAGE CONTAINER & SHEET ELEVATION
+   ============================================ */
+.page-container {
+  width: 210mm;
+  margin: 0 auto;
+  background: transparent;
+  counter-reset: a4sheet;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  box-sizing: border-box;
+  padding: 14mm 15mm 16mm 15mm;
+  position: relative;
+  background: var(--white);
+  margin: 0 auto 40px auto;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10), 0 1px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #D2D6DC;
+  border-radius: 2px;
+  counter-increment: a4sheet;
+}
+
+/* Screen Page Boundary Indicator Tag */
+.page::before {
+  content: "LEMBAR A4 " counter(a4sheet) " • BATAS HALAMAN";
+  position: absolute;
+  top: -24px;
+  right: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #6B7280;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.page.cover-page::before {
+  content: "SAMPUL DEPAN • HALAMAN 1 (A4)";
+}
+
+.page-break {
+  page-break-after: always;
+  break-after: page;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@page {
+  size: 210mm 297mm;
+  margin: 0;
+}
+
+@media print {
+  html {
+    font-size: 10px;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    background: white !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .page-container {
+    width: 210mm !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+  .page {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    max-height: none !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    page-break-after: always;
+    break-after: page;
+    overflow: visible !important;
+  }
+  .page::before {
+    display: none !important;
+  }
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+  .no-print, .screen-toolbar {
+    display: none !important;
+  }
+  .avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
+/* ============================================
+   TYPOGRAPHY SYSTEM
+   ============================================ */
+.section-number {
+  font-size: 7.2rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: var(--charcoal);
+}
+
+.section-number.accent-blue { color: var(--blue); }
+.section-number.accent-red { color: var(--red); }
+.section-number.accent-green { color: var(--green); }
+.section-number.accent-purple { color: var(--purple); }
+.section-number.accent-yellow { color: var(--yellow); }
+.section-number.accent-magenta { color: var(--magenta); }
+
+h1 {
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: var(--charcoal);
+}
+
+h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+  color: var(--charcoal);
+}
+
+h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--charcoal);
+}
+
+h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--dark-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.body-text {
+  font-size: 1.4rem;
+  line-height: 1.75;
+  color: var(--dark-gray);
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.body-text-sm {
+  font-size: 1.2rem;
+  line-height: 1.65;
+  color: var(--medium-gray);
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--medium-gray);
+}
+
+.label-sm {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--medium-gray);
+}
+
+/* ============================================
+   FIGURE & TABLE CAPTIONS
+   ============================================ */
+.fig-caption, .tbl-caption {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--medium-gray);
+  text-align: center;
+  margin-top: 6px;
+  margin-bottom: 4px;
+  line-height: 1.4;
+  font-style: italic;
+}
+.fig-caption strong, .tbl-caption strong {
+  color: var(--dark-gray);
+  font-style: normal;
+}
+.tbl-caption {
+  text-align: left;
+  margin-bottom: 6px;
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+/* ============================================
+   TABLE OF CONTENTS (DAFTAR ISI)
+   ============================================ */
+.toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.toc-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--lighter-gray);
+}
+
+.toc-item:last-child {
+  border-bottom: none;
+}
+
+.toc-item.toc-level-1 {
+  padding: 5px 0 3px 0;
+  border-bottom: 2px solid var(--light-gray);
+  margin-top: 3px;
+}
+
+.toc-title {
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.toc-item.toc-level-1 .toc-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.toc-item.toc-level-2 .toc-title {
+  padding-left: 16px;
+  color: var(--dark-gray);
+}
+
+.toc-leader {
+  flex: 1;
+  height: 1px;
+  border-bottom: 2px dotted var(--light-gray);
+  margin: 0 8px;
+  position: relative;
+  top: -4px;
+}
+
+.toc-item.toc-level-1 .toc-leader {
+  border-bottom: 2px solid var(--light-gray);
+}
+
+.toc-page {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  flex-shrink: 0;
+  min-width: 24px;
+  text-align: right;
+}
+
+.toc-item.toc-level-1 .toc-page {
+  font-size: 1.2rem;
+}
+
+/* ============================================
+   COVER PAGE
+   ============================================ */
+.cover-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 297mm;
+  padding: 20mm 18mm;
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.cover-page .cover-geo,
+.cover-page .geo-rect-1,
+.cover-page .geo-rect-2 {
+  display: none;
+}
+
+.cover-content {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+}
+
+.cover-label {
+  display: inline-block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--medium-gray);
+  padding-bottom: var(--space-xl);
+  border-bottom: none;
+}
+
+.cover-color-bar {
+  display: flex;
+  gap: 4px;
+  margin-bottom: var(--space-xl);
+}
+.cover-color-bar span {
+  width: 32px;
+  height: 5px;
+  border-radius: var(--radius-full);
+}
+
+.cover-title {
+  font-size: 4.4rem;
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -1.2px;
+  color: var(--charcoal);
+  margin-bottom: var(--space-lg);
+}
+
+.cover-subtitle {
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--medium-gray);
+  margin-bottom: var(--space-3xl);
+  max-width: 420px;
+}
+
+.cover-name {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: var(--space-sm);
+}
+
+.cover-meta {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--medium-gray);
+  line-height: 1.7;
+}
+
+.cover-bottom-bar {
+  position: absolute;
+  bottom: 20mm;
+  left: 18mm;
+  right: 18mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 1;
+}
+
+.cover-year {
+  font-size: 6rem;
+  font-weight: 900;
+  color: var(--lighter-gray);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.cover-dots {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.cover-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* ============================================
+   SECTION DIVIDER
+   ============================================ */
+.section-divider {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 297mm;
+  padding: 20mm 18mm;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-divider .divider-geo {
+  display: none;
+}
+
+.divider-content {
+  position: relative;
+  z-index: 1;
+}
+
+.divider-desc {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--medium-gray);
+  max-width: 440px;
+  margin-top: var(--space-lg);
+}
+
+/* ============================================
+   CONTENT SECTION
+   ============================================ */
+.content-section {
+  padding: 12mm 0;
+}
+
+.section-header {
+  margin-bottom: var(--space-2xl);
+}
+
+.section-header .section-number {
+  margin-bottom: var(--space-sm);
+}
+
+.subsection {
+  margin-top: var(--space-2xl);
+}
+
+.subsection-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 2px solid var(--lighter-gray);
+}
+
+.subsection-number {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--charcoal);
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   BADGE
+   ============================================ */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  line-height: 1;
+}
+
+.badge-culture {
+  background: var(--purple-light);
+  color: #7B1FA2;
+}
+
+.badge-capacity {
+  background: var(--blue-light);
+  color: #1565C0;
+}
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.badge-culture .badge-dot { background: #7B1FA2; }
+.badge-capacity .badge-dot { background: #1565C0; }
+
+/* ============================================
+   INFO CARDS / GRID
+   ============================================ */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+
+.info-card {
+  background: var(--off-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.info-card .info-label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--medium-gray);
+  margin-bottom: var(--space-xs);
+}
+
+.info-card .info-value {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  line-height: 1.5;
+}
+
+.info-card-full {
+  grid-column: 1 / -1;
+}
+
+.info-card.accent-left {
+  border-left: 4px solid var(--blue);
+}
+
+/* ============================================
+   METRIC CARDS
+   ============================================ */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+
+.metric-card {
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+
+.metric-card.mc-blue::before { background: var(--blue); }
+.metric-card.mc-red::before { background: var(--red); }
+.metric-card.mc-green::before { background: var(--green); }
+.metric-card.mc-yellow::before { background: var(--yellow); }
+.metric-card.mc-purple::before { background: var(--purple); }
+.metric-card.mc-magenta::before { background: var(--magenta); }
+
+.metric-number {
+  font-size: 3.6rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--charcoal);
+  margin-bottom: var(--space-sm);
+}
+
+.metric-label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--medium-gray);
+}
+
+/* ============================================
+   HORIZONTAL FLOW CHAIN (Multipihak)
+   ============================================ */
+.flow-h {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 4px 0 8px 0;
+}
+
+.flow-step-h {
+  background: var(--blue-light);
+  color: var(--blue);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  letter-spacing: 0.3px;
+  flex-shrink: 0;
+}
+
+.flow-step-h.fh-green  { background: var(--green-light);   color: #1B5E20; }
+.flow-step-h.fh-yellow { background: var(--yellow-light);  color: #F57F17; }
+.flow-step-h.fh-purple { background: var(--purple-light);  color: #6A1B9A; }
+.flow-step-h.fh-red    { background: var(--red-light);     color: #B71C1C; }
+.flow-step-h.fh-teal   { background: #E0F7FA;              color: #00695C; }
+.flow-step-h.fh-orange { background: #FFF3E0;              color: #E65100; }
+
+.flow-arr {
+  font-size: 1.1rem;
+  color: var(--medium-gray);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   DOCUMENTARY PHOTO BOX
+   ============================================ */
+.doc-photo-box {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--lighter-gray);
+  margin: var(--space-md) 0;
+  background: var(--off-white);
+}
+
+.doc-photo-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.doc-photo-caption {
+  padding: 6px 12px;
+  font-size: 1rem;
+  color: var(--medium-gray);
+  line-height: 1.4;
+  font-style: italic;
+  border-top: 1px solid var(--lighter-gray);
+}
+
+/* ============================================
+   EVIDENCE FEATURE BOX
+   ============================================ */
+.evidence-feature {
+  background: var(--green-light);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+  margin: var(--space-md) 0;
+  border-left: 4px solid var(--green);
+}
+
+.evidence-feature.ef-blue   { background: var(--blue-light);   border-left-color: var(--blue); }
+.evidence-feature.ef-green  { background: var(--green-light);  border-left-color: var(--green); }
+.evidence-feature.ef-yellow { background: var(--yellow-light); border-left-color: var(--yellow); }
+.evidence-feature.ef-purple { background: var(--purple-light); border-left-color: var(--purple); }
+
+.evidence-feature-label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--dark-gray);
+  margin-bottom: var(--space-sm);
+}
+
+/* ============================================
+   EVIDENCE TAG
+   ============================================ */
+.evidence-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background: var(--lighter-gray);
+  color: var(--dark-gray);
+  letter-spacing: 0.3px;
+}
+
+.evidence-tag.et-foto { background: #E3F2FD; color: #1565C0; }
+.evidence-tag.et-sosmed { background: #FCE4EC; color: #C62828; }
+.evidence-tag.et-media { background: #FFF3E0; color: #E65100; }
+.evidence-tag.et-dokumen { background: #E8F5E9; color: #2E7D32; }
+.evidence-tag.et-analytics { background: #F3E5F5; color: #6A1B9A; }
+
+.evidence-tag-icon {
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   TIMELINE
+   ============================================ */
+.timeline {
+  position: relative;
+  padding-left: 36px;
+  margin: var(--space-lg) 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--light-gray);
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: var(--space-lg);
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -36px;
+  top: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 3px solid var(--blue);
+  z-index: 1;
+}
+
+.timeline-dot.td-active {
+  background: var(--blue);
+}
+
+.timeline-dot.td-green { border-color: var(--green); }
+.timeline-dot.td-green.td-active { background: var(--green); }
+.timeline-dot.td-purple { border-color: var(--purple); }
+.timeline-dot.td-purple.td-active { background: var(--purple); }
+.timeline-dot.td-red { border-color: var(--red); }
+.timeline-dot.td-red.td-active { background: var(--red); }
+
+.timeline-phase {
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--charcoal);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-desc {
+  font-size: 1.3rem;
+  color: var(--dark-gray);
+  line-height: 1.6;
+}
+
+/* ============================================
+   PHOTO GRID & PLACEHOLDER
+   ============================================ */
+.photo-grid {
+  display: grid;
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+
+.photo-grid.pg-1-2 {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto;
+}
+.photo-grid.pg-1-2 .photo-main {
+  grid-column: 1 / -1;
+}
+.photo-grid.pg-1-2 .photo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.photo-grid.pg-2col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.photo-grid.pg-3col {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.photo-item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+}
+
+.photo-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-placeholder {
+  background: var(--off-white);
+  border: 2px dashed var(--light-gray);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl) var(--space-lg);
+  text-align: center;
+  min-height: 180px;
+}
+
+.photo-placeholder.ph-large {
+  min-height: 260px;
+}
+
+.photo-placeholder-icon {
+  font-size: 3.2rem;
+  margin-bottom: var(--space-sm);
+  opacity: 0.35;
+}
+
+.photo-placeholder-code {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--dark-gray);
+  margin-bottom: var(--space-xs);
+}
+
+.photo-placeholder-text {
+  font-size: 1.15rem;
+  color: var(--medium-gray);
+}
+
+.photo-caption {
+  margin-top: var(--space-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.photo-caption .evidence-tag {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.photo-caption-text {
+  font-size: 1.15rem;
+  color: var(--medium-gray);
+  line-height: 1.5;
+}
+
+/* ============================================
+   BLOCK SECTIONS WITHIN ACTIVITY
+   ============================================ */
+.activity-block {
+  margin-top: var(--space-2xl);
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.activity-block-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.block-letter, .block-num {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--white);
+  background: var(--charcoal);
+  min-width: 30px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+}
+
+.block-letter.bl-blue, .block-num.bn-blue { background: var(--blue); }
+.block-letter.bl-red, .block-num.bn-red { background: var(--red); }
+.block-letter.bl-green, .block-num.bn-green { background: var(--green); }
+.block-letter.bl-purple, .block-num.bn-purple { background: var(--purple); }
+.block-letter.bl-yellow, .block-num.bn-yellow { background: #F9A825; }
+
+.block-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   ROLE HIGHLIGHT BOX
+   ============================================ */
+.role-box {
+  background: linear-gradient(135deg, #EDE7F6 0%, #E8EAF6 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-xl);
+  margin: var(--space-lg) 0;
+  border-left: 5px solid var(--purple);
+}
+
+.role-box h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--purple);
+  margin-bottom: var(--space-md);
+}
+
+.role-item {
+  margin-bottom: var(--space-md);
+}
+
+.role-item:last-child {
+  margin-bottom: 0;
+}
+
+.role-item-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #6A1B9A;
+  margin-bottom: 2px;
+}
+
+.role-item-value {
+  font-size: 1.35rem;
+  color: var(--dark-gray);
+  line-height: 1.6;
+}
+
+/* ============================================
+   BENEFIT BOX
+   ============================================ */
+.benefit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+
+.benefit-card {
+  background: var(--off-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  border-top: 3px solid var(--green);
+}
+
+.benefit-card.bc-community { border-top-color: var(--blue); }
+.benefit-card.bc-institution { border-top-color: var(--yellow); }
+.benefit-card.bc-full { grid-column: 1 / -1; }
+
+.benefit-card h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--charcoal);
+  margin-bottom: var(--space-sm);
+}
+
+/* ============================================
+   SOCIAL MEDIA / MEDIA COVERAGE EVIDENCE
+   ============================================ */
+.evidence-block {
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin: var(--space-lg) 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.evidence-block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.evidence-block-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--charcoal);
+}
+
+.evidence-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm) var(--space-lg);
+  margin-bottom: var(--space-md);
+}
+
+.evidence-detail-item .ed-label {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--medium-gray);
+}
+
+.evidence-detail-item .ed-value {
+  font-size: 1.3rem;
+  color: var(--dark-gray);
+}
+
+/* ============================================
+   IMPACT FLOW
+   ============================================ */
+.impact-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: var(--space-xl) 0;
+  align-items: center;
+}
+
+.impact-flow-step {
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg) var(--space-xl);
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+}
+
+.impact-flow-step h4 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--space-xs);
+}
+
+.impact-flow-step.ifs-input { border-left: 4px solid var(--blue); }
+.impact-flow-step.ifs-input h4 { color: var(--blue); }
+.impact-flow-step.ifs-activity { border-left: 4px solid var(--green); }
+.impact-flow-step.ifs-activity h4 { color: var(--green); }
+.impact-flow-step.ifs-output { border-left: 4px solid var(--yellow); }
+.impact-flow-step.ifs-output h4 { color: #F9A825; }
+.impact-flow-step.ifs-outcome { border-left: 4px solid var(--purple); }
+.impact-flow-step.ifs-outcome h4 { color: var(--purple); }
+
+.impact-flow-arrow {
+  font-size: 2rem;
+  color: var(--light-gray);
+  padding: var(--space-sm) 0;
+}
+
+/* ============================================
+   SUSTAINABILITY FLOW
+   ============================================ */
+.sustainability-flow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin: var(--space-xl) 0;
+}
+
+.sust-card {
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  text-align: center;
+  position: relative;
+}
+
+.sust-card-number {
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--lighter-gray);
+  margin-bottom: var(--space-xs);
+}
+
+.sust-card h4 {
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   TABLE
+   ============================================ */
+.evidence-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-lg) 0;
+  font-size: 1.25rem;
+}
+
+.evidence-table thead th {
+  background: var(--charcoal);
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.evidence-table thead th:first-child {
+  border-radius: var(--radius-sm) 0 0 0;
+}
+.evidence-table thead th:last-child {
+  border-radius: 0 var(--radius-sm) 0 0;
+}
+
+.evidence-table tbody td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--lighter-gray);
+  vertical-align: top;
+}
+
+.evidence-table tbody tr:nth-child(even) {
+  background: var(--off-white);
+}
+
+.evidence-table tbody tr:last-child td:first-child {
+  border-radius: 0 0 0 var(--radius-sm);
+}
+.evidence-table tbody tr:last-child td:last-child {
+  border-radius: 0 0 var(--radius-sm) 0;
+}
+
+/* ============================================
+   NUMBERED LIST CARDS
+   ============================================ */
+.numbered-list {
+  list-style: none;
+  margin: var(--space-md) 0;
+  counter-reset: num-list;
+}
+
+.numbered-list li {
+  counter-increment: num-list;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--lighter-gray);
+}
+
+.numbered-list li:last-child {
+  border-bottom: none;
+}
+
+.numbered-list li::before {
+  content: counter(num-list, decimal-leading-zero);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--blue);
+  flex-shrink: 0;
+  width: 28px;
+}
+
+.daftar-pustaka-list li::before {
+  font-size: 1.15rem !important;
+  width: 26px !important;
+}
+
+
+/* ============================================
+   FOCUS TAG LIST
+   ============================================ */
+.focus-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin: var(--space-md) 0;
+}
+
+.focus-tag {
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: var(--off-white);
+  color: var(--dark-gray);
+  border: 1px solid var(--lighter-gray);
+}
+
+/* ============================================
+   PLACEHOLDER DATA MARKER
+   ============================================ */
+.data-placeholder {
+  color: var(--red);
+  font-style: italic;
+  font-weight: 500;
+  font-size: inherit;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.page-footer {
+  position: absolute;
+  bottom: 8mm;
+  left: 15mm;
+  right: 15mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 0.95rem;
+  color: var(--medium-gray);
+  letter-spacing: 0.3px;
+}
+
+.page-footer-left {
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+}
+
+.page-footer-right {
+  font-weight: 600;
+}
+
+/* ============================================
+   UTILITY
+   ============================================ */
+.mt-sm { margin-top: var(--space-sm); }
+.mt-md { margin-top: var(--space-md); }
+.mt-lg { margin-top: var(--space-lg); }
+.mt-xl { margin-top: var(--space-xl); }
+.mt-2xl { margin-top: var(--space-2xl); }
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xl { margin-bottom: var(--space-xl); }
+
+.text-center { text-align: center; }
+.text-muted { color: var(--medium-gray); }
+
+.divider-line {
+  height: 2px;
+  background: var(--lighter-gray);
+  border: none;
+  margin: var(--space-xl) 0;
+}
+
+.divider-line-accent {
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--purple), var(--magenta));
+  border: none;
+  border-radius: var(--radius-full);
+  margin: var(--space-xl) 0;
+}
+
+.color-dots {
+  display: flex;
+  gap: 6px;
+}
+.color-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.avoid-break {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* ============================================
+   PROFILE CARD
+   ============================================ */
+.profile-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+.profile-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.profile-field {
+  background: var(--off-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.profile-field.pf-full {
+  grid-column: 1 / -1;
+}
+
+.profile-field .pf-label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--medium-gray);
+  margin-bottom: 2px;
+}
+
+.profile-field .pf-value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.profile-field .pf-value.pf-name {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+/* ============================================
+   CONTRIBUTION AREA CARD
+   ============================================ */
+.contrib-area-card {
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin: var(--space-lg) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.contrib-area-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 5px;
+}
+
+.contrib-area-card.cac-purple::before { background: var(--purple); }
+.contrib-area-card.cac-red::before { background: var(--red); }
+.contrib-area-card.cac-blue::before { background: var(--blue); }
+
+.contrib-area-card .cac-number {
+  font-size: 3.6rem;
+  font-weight: 900;
+  color: var(--lighter-gray);
+  line-height: 1;
+  margin-bottom: var(--space-sm);
+}
+
+.contrib-area-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: var(--space-xs);
+}
+
+.contrib-area-card .cac-subtitle {
+  font-size: 1.3rem;
+  color: var(--medium-gray);
+  font-weight: 400;
+  margin-bottom: var(--space-md);
+}
+
+/* ============================================
+   ACTIVITY HEADER
+   ============================================ */
+.activity-container {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: 3px solid var(--lighter-gray);
+}
+
+.activity-code {
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1px;
+  margin-bottom: var(--space-sm);
+}
+
+.activity-code.ac-purple { color: var(--purple); }
+.activity-code.ac-blue { color: var(--blue); }
+.activity-code.ac-green { color: var(--green); }
+.activity-code.ac-red { color: var(--red); }
+
+.activity-name {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--charcoal);
+  margin-bottom: var(--space-sm);
+}
+
+.activity-tagline {
+  font-size: 1.4rem;
+  color: var(--medium-gray);
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.activity-quick-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.quick-info-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 5px 14px;
+  border-radius: var(--radius-full);
+  background: var(--off-white);
+  color: var(--dark-gray);
+}
+
+.quick-info-pill .qi-icon {
+  font-size: 1.2rem;
+}
+
+/* ============================================
+   CHART / VISUAL
+   ============================================ */
+.chart-container {
+  background: var(--off-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin: var(--space-lg) 0;
+}
+
+.chart-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: var(--space-xs);
+}
+
+.chart-meta {
+  font-size: 1rem;
+  color: var(--medium-gray);
+  margin-bottom: var(--space-lg);
+}
+
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.bar-item {
+  display: grid;
+  grid-template-columns: 120px 1fr 60px;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.bar-label {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--dark-gray);
+  text-align: right;
+}
+
+.bar-track {
+  height: 28px;
+  background: var(--lighter-gray);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  min-width: 20px;
+}
+
+.bar-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--charcoal);
+}
+
+/* ============================================
+   STATUS INDICATOR
+   ============================================ */
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.status-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.status-indicator.si-active { background: var(--green); }
+.status-indicator.si-planned { background: var(--yellow); }
+.status-indicator.si-pending { background: var(--light-gray); }
+
+.status-text {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--dark-gray);
+}
+
+.status-badge {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.status-badge.sb-active { background: var(--green-light); color: #1B5E20; }
+.status-badge.sb-planned { background: var(--yellow-light); color: #E65100; }
+
+/* ============================================
+   RESPONSIVE (SCREEN)
+   ============================================ */
+@media screen and (max-width: 800px) {
+  .page-container { width: 100%; }
+  .page { width: 100%; min-height: auto; padding: 24px 16px 32px; }
+  .cover-page { min-height: 100vh; padding: 32px 20px; }
+  .section-divider { min-height: 80vh; padding: 32px 20px; }
+  .cover-title { font-size: 3.2rem; }
+  .section-number { font-size: 5rem; }
+  .activity-code { font-size: 3.6rem; }
+  h1 { font-size: 2.8rem; }
+  h2 { font-size: 2.2rem; }
+  .info-grid { grid-template-columns: 1fr; }
+  .profile-fields { grid-template-columns: 1fr; }
+  .metrics-row { grid-template-columns: 1fr 1fr; }
+  .benefit-grid { grid-template-columns: 1fr; }
+  .sustainability-flow { grid-template-columns: 1fr; }
+  .evidence-detail-grid { grid-template-columns: 1fr; }
+  .bar-item { grid-template-columns: 80px 1fr 50px; }
+  .page-footer { display: none; }
+}
+
+/* ========== PPA Unified Design System & Typography Scale ========== */
+/* 1. Global CSS Variable Harmonization */
+:root {
+  --orange: #F57C00;
+  --teal: #00BCD4;
+  --space-xs: 3px !important;
+  --space-sm: 6px !important;
+  --space-md: 12px !important;
+  --space-lg: 16px !important;
+  --space-xl: 22px !important;
+  --space-2xl: 32px !important;
+}
+
+/* 2. Unified Section Numbers & Dividers */
+.section-number {
+  font-size: 3.8rem !important;
+  line-height: 1 !important;
+  margin-bottom: 4px !important;
+  font-weight: 900 !important;
+}
+.section-divider .section-number {
+  font-size: 7.5rem !important;
+  line-height: 1 !important;
+  margin-bottom: var(--space-md) !important;
+}
+.section-header { margin-bottom: 10px !important; }
+.section-number.accent-teal { color: var(--teal) !important; }
+.section-number.accent-orange { color: var(--orange) !important; }
+
+/* 3. Unified Headings */
+h1 { font-size: 2.8rem !important; font-weight: 800 !important; color: var(--charcoal) !important; }
+h2 { font-size: 2.1rem !important; font-weight: 700 !important; color: var(--charcoal) !important; line-height: 1.25 !important; margin-bottom: 6px !important; }
+h3 { font-size: 1.5rem !important; font-weight: 700 !important; color: var(--charcoal) !important; margin-bottom: 4px !important; }
+h4 { font-size: 1.15rem !important; font-weight: 700 !important; color: var(--charcoal) !important; margin-bottom: 3px !important; }
+
+/* 4. Unified Body & Secondary Text */
+.body-text {
+  font-size: 1.25rem !important;
+  line-height: 1.55 !important;
+  color: var(--dark-gray) !important;
+}
+.body-text-sm {
+  font-size: 1.08rem !important;
+  line-height: 1.45 !important;
+  color: var(--dark-gray) !important;
+}
+
+/* 5. Unified Cards, Borders & Radii */
+.benefit-card {
+  border-radius: var(--radius-sm) !important;
+  background: var(--white) !important;
+  border: 1px solid var(--light-gray) !important;
+  border-top: 4px solid var(--blue) !important;
+  padding: 12px 14px;
+}
+.benefit-card.bc-blue { border-top-color: var(--blue) !important; }
+.benefit-card.bc-green { border-top-color: var(--green) !important; }
+.benefit-card.bc-yellow { border-top-color: var(--yellow) !important; }
+.benefit-card.bc-red { border-top-color: var(--red) !important; }
+.benefit-card.bc-purple { border-top-color: var(--purple) !important; }
+.benefit-card.bc-teal { border-top-color: var(--teal) !important; }
+.benefit-card.bc-orange { border-top-color: var(--orange) !important; }
+.benefit-card.bc-full { grid-column: 1 / -1 !important; }
+
+.benefit-card h4 { font-size: 1.18rem !important; font-weight: 700 !important; margin-bottom: 5px !important; }
+.benefit-card p { font-size: 1.08rem !important; line-height: 1.55 !important; color: var(--dark-gray) !important; }
+
+.info-card {
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--light-gray) !important;
+  border-left: 4px solid var(--blue) !important;
+  background: var(--white) !important;
+  padding: 10px 14px;
+}
+.info-card.al-blue { border-left-color: var(--blue) !important; }
+.info-card.al-green { border-left-color: var(--green) !important; }
+.info-card.al-purple { border-left-color: var(--purple) !important; }
+.info-card.al-red { border-left-color: var(--red) !important; }
+.info-card.al-yellow { border-left-color: var(--yellow) !important; }
+.info-card.al-teal { border-left-color: var(--teal) !important; }
+
+.info-label {
+  font-size: 0.92rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.6px !important;
+  color: var(--medium-gray) !important;
+  margin-bottom: 4px !important;
+}
+.info-card p {
+  font-size: 1.05rem !important;
+  line-height: 1.45 !important;
+  color: var(--dark-gray) !important;
+}
+
+.role-box {
+  border-radius: var(--radius-sm) !important;
+  border-left-width: 4px !important;
+  padding: 10px 14px !important;
+}
+.role-box.rb-blue { background: linear-gradient(135deg,#E3F2FD,#E8F4FD) !important; border-left-color: var(--blue) !important; }
+.role-box.rb-green { background: linear-gradient(135deg,#E8F5E9,#E0F2F1) !important; border-left-color: var(--green) !important; }
+.role-box.rb-yellow { background: linear-gradient(135deg,#FFF8E1,#FFF3E0) !important; border-left-color: var(--yellow) !important; }
+.role-box.rb-blue h3 { color: var(--blue) !important; margin-bottom: 3px !important; }
+.role-box.rb-green h3 { color: var(--green) !important; margin-bottom: 3px !important; }
+.role-box.rb-yellow h3 { color: var(--orange) !important; margin-bottom: 3px !important; }
+.role-box p { font-size: 1.12rem !important; line-height: 1.5 !important; }
+.rb-blue .role-item-label { color: var(--blue) !important; }
+.rb-green .role-item-label { color: var(--green) !important; }
+.rb-yellow .role-item-label { color: var(--orange) !important; }
+
+/* 6. Standardized Quotes & Callouts */
+.highlight-quote {
+  background: var(--off-white) !important;
+  border-left: 4px solid var(--blue) !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 8px 12px !important;
+}
+
+/* 7. Tables & Flow Metrics */
+table.evidence-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+}
+table.evidence-table th {
+  background: var(--charcoal) !important;
+  color: var(--white) !important;
+  font-weight: 700 !important;
+  padding: 5px 8px !important;
+  font-size: 1rem !important;
+}
+table.evidence-table td {
+  padding: 4px 8px !important;
+  font-size: 1.02rem !important;
+  line-height: 1.35 !important;
+  border-bottom: 1px solid var(--light-gray) !important;
+}
+.divider-line { margin: 10px 0 !important; }
+.metrics-row { gap: 10px !important; margin-bottom: 10px !important; }
+.metric-card { padding: 8px 12px !important; }
+.activity-block { padding: 8px 12px !important; margin-bottom: 8px !important; }
+.activity-block h3 { margin-bottom: 3px !important; }
+.activity-block p { font-size: 1.05rem !important; line-height: 1.42 !important; }
+.numbered-list li { margin-bottom: 4px !important; }
+.sust-card p, .benefit-card p { text-align: left !important; }
+
+.lampiran-box .lamp-label { font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: .8px; color: var(--dark-gray); }
+.lampiran-box .lamp-hint { font-size: 1rem; color: var(--medium-gray); }
+.gantt-ck { text-align: center; color: var(--green); font-weight: 900; font-size: 1.1rem; }
+.gantt-sep td { background: var(--charcoal) !important; color: var(--white); font-weight: 700; font-size: 0.95rem; text-transform: uppercase; letter-spacing: .5px; padding: 4px 10px !important; }
+.two-col-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--space-xl); }
+.timeline-dot.td-yellow { border-color: var(--yellow); }
+.timeline-dot.td-yellow.td-active { background: var(--yellow); }
+.timeline-dot.td-teal { border-color: var(--teal); }
+.timeline-dot.td-teal.td-active { background: var(--teal); }
+.timeline-dot.td-orange { border-color: var(--orange); }
+.timeline-dot.td-orange.td-active { background: var(--orange); }
+.timeline-dot.td-purple { border-color: var(--purple); }
+.timeline-dot.td-purple.td-active { background: var(--purple); }
+.timeline-date { font-size: 0.95rem; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: var(--medium-gray); margin-bottom: 2px; }
+.page-running-head { font-size: 0.95rem; font-weight: 600; letter-spacing: .1em; color: var(--medium-gray); text-transform: uppercase; margin-bottom: var(--space-md); }
+
+</style>
+</head>
+<body>
+<div class="page-container">
+<div class="page cover-page page-break">
+  <div class="cover-content">
+    <div class="cover-color-bar">
+      <span style="background:var(--blue);"></span>
+      <span style="background:var(--red);"></span>
+      <span style="background:var(--yellow);"></span>
+      <span style="background:var(--green);"></span>
+      <span style="background:var(--purple);"></span>
+    </div>
+    <p class="cover-label">Proposal &middot; Post Program Activity &middot; PPAN 2026 / SSEAYP 2027</p>
+    <h1 class="cover-title" style="font-size:3.2rem;line-height:1.2;margin-bottom:var(--space-md);white-space:nowrap;">Aksara Muda: <span style="color:var(--medium-gray);font-weight:700;">Mandar Edition</span></h1>
+    <p class="cover-subtitle" style="max-width:500px;margin-top:var(--space-md);">Pemberdayaan Generasi Muda melalui Bahasa, Budaya, Teknologi, dan Ekspresi Digital</p>
+    <p style="font-size:1.4rem;font-weight:500;color:var(--medium-gray);margin-bottom:var(--space-2xl);font-style:italic;">Connecting Youth, Language, Culture, and Technology</p>
+    <div class="focus-tags" style="margin-bottom:var(--space-2xl);">
+      <span class="focus-tag" style="background:var(--blue-light);color:var(--blue);border:none;font-weight:700;">Quality Education</span>
+      <span class="focus-tag" style="background:var(--purple-light);color:var(--purple);border:none;font-weight:700;">Digital Society &amp; AI</span>
+      <span class="focus-tag" style="background:var(--green-light);color:var(--green);border:none;font-weight:700;">Youth Empowerment</span>
+    </div>
+    <p style="font-size:1.1rem;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;color:var(--medium-gray);margin-bottom:4px;">Disusun oleh</p>
+    <p class="cover-name">Muhammad Haerul</p>
+    <p class="cover-meta">Provinsi Sulawesi Barat<br>PPA SSEAYP 2027</p>
+  </div>
+  <div class="cover-bottom-bar">
+    <div class="cover-year">2026</div>
+    <div class="cover-dots">
+      <span style="background:var(--blue);"></span>
+      <span style="background:var(--red);"></span>
+      <span style="background:var(--yellow);"></span>
+      <span style="background:var(--green);"></span>
+    </div>
+  </div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:var(--space-sm);">
+      <h2>Daftar Isi</h2>
+    </div>
+
+    <div class="toc-list" style="margin-top:8px;">
+    <!-- BAB 1 -->
+    <div class="toc-item toc-level-1">
+      <span class="toc-title" style="color:var(--blue);">BAB 1 &mdash; PENDAHULUAN</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page" style="color:var(--blue);">3</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">1.1 Latar Belakang Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">4</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">1.2 Tujuan Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">7</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">1.3 Manfaat Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">8</span>
+    </div>
+
+    <!-- BAB 2 -->
+    <div class="toc-item toc-level-1" style="margin-top:6px;">
+      <span class="toc-title" style="color:var(--green);">BAB 2 &mdash; PEMBAHASAN</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page" style="color:var(--green);">9</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.1 Nama dan Konsep Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">10</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.2 Prinsip Utama Aksara Muda</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">10</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.3 Pihak yang Terlibat dalam Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">11</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.4 Sasaran, Waktu, dan Tempat Pelaksanaan</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">12</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.5 Kemitraan Multipihak &amp; Keterkaitan SSEAYP</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">12</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.6 Tahapan Pelaksanaan Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">13</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.7 Metode Pembelajaran dan Pendampingan</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">14</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.8 Target, Output, dan Indikator Keberhasilan</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">14</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.9 Timeline Kegiatan</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">15</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.10 Rencana Anggaran Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">16</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.11 Monitoring dan Evaluasi</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">17</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.12 Hambatan, Risiko, dan Strategi Mitigasi</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">17</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">2.13 Keberlanjutan dan Replikasi Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">18</span>
+    </div>
+
+    <!-- BAB 3 -->
+    <div class="toc-item toc-level-1" style="margin-top:6px;">
+      <span class="toc-title" style="color:var(--purple);">BAB 3 &mdash; PENUTUP</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page" style="color:var(--purple);">19</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">3.1 Kesimpulan</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">20</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">3.2 Rekomendasi</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">20</span>
+    </div>
+
+    <!-- DAFTAR PUSTAKA -->
+    <div class="toc-item toc-level-1" style="margin-top:6px;">
+      <span class="toc-title" style="color:var(--teal);">DAFTAR PUSTAKA</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page" style="color:var(--teal);">21</span>
+    </div>
+
+    <!-- LAMPIRAN -->
+    <div class="toc-item toc-level-1" style="margin-top:6px;">
+      <span class="toc-title" style="color:var(--red);">LAMPIRAN</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page" style="color:var(--red);">22</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">Lampiran 1: Rancangan Alur Program</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">22</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">Lampiran 2: Contoh Bentuk Karya Peserta (Gambar &amp; Video)</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">23</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">Lampiran 3: Rubrik Penilaian dan Kurasi Karya</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">24</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">Lampiran 4: Prinsip Penggunaan Teknologi dan AI Beretika</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">25</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">Lampiran 5: Kerangka Logika Program (Logframe)</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">26</span>
+    </div>
+    <div class="toc-item toc-level-2">
+      <span class="toc-title">Lampiran 6: Rekomendasi Mitra Pendukung</span>
+      <span class="toc-leader"></span>
+      <span class="toc-page">27</span>
+    </div>
+  </div>
+  </div>
+
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">2</div></div>
+</div>
+<div class="page section-divider page-break">
+  <div class="divider-content">
+    <div class="cover-color-bar">
+      <span style="background:var(--blue);"></span><span style="background:var(--red);"></span><span style="background:var(--yellow);"></span><span style="background:var(--green);"></span><span style="background:var(--purple);"></span>
+    </div>
+    <div class="section-number accent-blue" style="font-size:9rem;">1</div>
+    <h2 style="font-size:3.6rem;margin-top:var(--space-md);">Pendahuluan</h2>
+    <p class="divider-desc">Latar belakang, tujuan, dan manfaat program Aksara Muda: Mandar Edition sebagai proposal pascaprogram SSEAYP 2027 yang berkontribusi terhadap pembangunan daerah Kabupaten Polewali Mandar.</p>
+
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">3</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:14px;">
+      <div class="section-number accent-blue" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">1.1</div>
+      <h2>Latar Belakang Program</h2>
+    </div>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.68;margin-bottom:12px;">Bahasa dan budaya merupakan bagian penting dari identitas sebuah masyarakat. Melalui bahasa, generasi muda tidak hanya belajar berkomunikasi, tetapi juga mengenal cara masyarakat memahami lingkungan, hubungan sosial, nilai, sejarah, dan kehidupan sehari-hari.</p>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.68;margin-bottom:12px;">Di tengah perkembangan teknologi digital yang semakin cepat, cara generasi muda belajar, berkomunikasi, dan mengekspresikan dirinya juga mengalami perubahan. Informasi budaya yang dahulu banyak diperoleh melalui interaksi langsung dengan keluarga dan masyarakat kini semakin banyak ditemukan melalui ruang digital. Perubahan tersebut menghadirkan peluang sekaligus tantangan.</p>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.68;margin-bottom:12px;">Teknologi dapat membantu generasi muda menemukan informasi, mempelajari sesuatu secara mandiri, membuat karya, dan menjangkau audiens yang lebih luas. Namun, apabila ruang digital tidak diisi dengan pengetahuan dan ekspresi yang dekat dengan kehidupan mereka, generasi muda dapat semakin jauh dari konteks lokal yang membentuk identitas mereka.</p>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.68;margin-bottom:16px;">Hal ini menjadi penting bagi bahasa daerah dan budaya lokal. Bahasa dan budaya tidak cukup hanya didokumentasikan. Agar tetap hidup, keduanya perlu terus digunakan, dipelajari, dipahami, dan diekspresikan oleh generasi berikutnya dalam konteks kehidupan mereka.</p>
+    <div class="role-box rb-blue" style="padding:20px 24px;margin:18px 0;">
+      <h3 style="font-size:1.32rem;margin-bottom:8px;font-weight:700;">Potensi Budaya Polewali Mandar</h3>
+      <p class="body-text" style="font-size:1.14rem;line-height:1.65;margin:0;">Kabupaten Polewali Mandar memiliki kekayaan budaya dan bahasa yang dapat menjadi sumber pembelajaran bagi generasi muda. Bahasa Mandar, tradisi, cerita, nilai, lingkungan, dan kehidupan masyarakat setempat menyediakan banyak hal yang dapat dieksplorasi dan diterjemahkan menjadi karya kreatif. Namun, generasi muda membutuhkan ruang yang memungkinkan mereka untuk mengenal kekayaan tersebut dengan cara yang relevan dengan kehidupan mereka.</p>
+    </div>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.68;margin-bottom:12px;">Pengalaman penulis di bidang teknologi, pendidikan, pemerintahan, dan pengembangan Aksarahub.id memberikan pemahaman bahwa sebuah solusi tidak cukup hanya dapat bekerja secara teknis. Sebuah solusi perlu sesuai dengan kebutuhan manusia, lingkungan, dan konteks tempat solusi tersebut digunakan. Pengalaman tersebut juga memperlihatkan bahwa teknologi dapat menjadi alat yang kuat untuk membantu masyarakat, tetapi teknologi tidak seharusnya menggantikan manusia, budaya, atau proses pembelajaran.</p>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.68;margin:0;">Pemikiran tersebut menjadi dasar pengembangan <strong>Aksara Muda: Mandar Edition</strong> &mdash; program pemberdayaan dan inkubasi generasi muda yang mempertemukan bahasa, budaya, pendidikan, teknologi, dan kreativitas.</p>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">4</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="subsection-header" style="margin-top:0;margin-bottom:6px;">
+      <div class="subsection-number" style="background:var(--blue);width:auto;min-width:36px;padding:0 8px;font-size:1.15rem;border-radius:4px;">1.1.1</div>
+      <h3>Keterkaitan dengan Topic Discussion SSEAYP 2027</h3>
+    </div>
+    <p class="body-text" style="font-size:0.92rem;line-height:1.45;margin-bottom:6px;">Konsep Aksara Muda sejalan dengan dua <em>Topic Discussion</em> SSEAYP, yaitu <strong>Quality Education</strong> serta <strong>Digital Society and AI</strong>:</p>
+    <div class="benefit-grid" style="margin:6px 0;gap:10px;">
+      <div class="benefit-card bc-blue" style="padding:10px 14px;">
+        <h4 style="font-size:1rem;margin-bottom:4px;">Quality Education</h4>
+        <p class="body-text-sm" style="font-size:0.83rem;line-height:1.42;">Aksara Muda mendorong pembelajaran kontekstual di mana siswa belajar melalui identitas dan lingkungan mereka sendiri, menjadikan bahasa dan budaya lokal sebagai sumber daya kreatif penciptaan karya.</p>
+      </div>
+      <div class="benefit-card bc-purple" style="padding:10px 14px;">
+        <h4 style="font-size:1rem;margin-bottom:4px;">Digital Society and AI</h4>
+        <p class="body-text-sm" style="font-size:0.83rem;line-height:1.42;">Mendorong generasi muda menjadi produsen konten beretika, memanfaatkan AI dan teknologi digital secara kritis sebagai alat amplifikasi ide tanpa mengorbankan kedalaman nilai budaya lokal.</p>
+      </div>
+    </div>
+    <div class="highlight-quote" style="margin:8px 0 16px 0;padding:10px 16px;font-size:0.95rem;line-height:1.5;">
+      &ldquo;Aksara Muda mempertemukan kesiapan generasi muda di era masyarakat digital dengan keterhubungan erat terhadap identitas, bahasa, dan komunitas lokalnya.&rdquo;
+    </div>
+    <div class="subsection-header" style="margin-top:20px;margin-bottom:8px;">
+      <div class="subsection-number" style="background:var(--blue);width:auto;min-width:36px;padding:0 8px;font-size:1.15rem;border-radius:4px;">1.1.2</div>
+      <h3>Program Aksara Muda: Mandar Edition</h3>
+    </div>
+    <p class="body-text" style="font-size:0.95rem;line-height:1.5;margin-bottom:10px;">Program inkubasi dan pemberdayaan generasi muda bagi sekitar <strong>100 siswa SMA/SMK di Polewali Mandar</strong> selama <strong>3 bulan (Maret&ndash;Mei 2027)</strong> untuk mengubah dan mengekspresikan kekayaan budaya lokal ke dalam media digital kontemporer melalui alur: <strong>Learn &rarr; Explore &rarr; Create &rarr; Share</strong>.</p>
+    
+    <!-- PLATFORM SHOWCASE (FULL UNCROPPED IMAGE) -->
+    <div class="doc-photo-box" style="max-width:88%;margin:0 auto;">
+      <img src="images/a1_platform_website.png" alt="Platform Aksarahub.id" style="width:100%;height:auto;display:block;">
+      <span class="fig-caption"><strong>Gambar 1.</strong> Tampilan platform Aksarahub.id — ekosistem budaya digital untuk pembelajaran dan pelestarian aksara &amp; bahasa daerah.</span>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">5</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="subsection-header" style="margin-top:0;">
+      <div class="subsection-number" style="background:var(--blue);width:auto;min-width:36px;padding:0 8px;font-size:1.15rem;border-radius:4px;">1.1.3</div>
+      <h3>Keterkaitan dengan Kebijakan &amp; Renstra Pembangunan Daerah</h3>
+    </div>
+    <p class="body-text">Program Aksara Muda: Mandar Edition diselaraskan langsung dengan dokumen perencanaan pembangunan resmi Kabupaten Polewali Mandar, khususnya <strong>Rencana Pembangunan Daerah (RPD) Kabupaten Polewali Mandar 2024–2026</strong> dan dokumen <strong>Pokok Pikiran Kebudayaan Daerah (PPKD) Kabupaten Polewali Mandar</strong> (mandat UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan):</p>
+    <div class="evidence-table" style="width:100%;border-collapse:collapse;margin:18px 0;font-size:1.15rem;">
+      <span class="tbl-caption" style="font-size:1.05rem;margin-bottom:8px;display:block;"><strong>Tabel 1.</strong> Keterkaitan Program Aksara Muda dengan Dokumen Kebijakan &amp; Renstra OPD Kabupaten Polewali Mandar.</span>
+      <table class="evidence-table" style="font-size:1.06rem;line-height:1.55;">
+        <thead>
+          <tr><th style="width:38%;padding:10px 14px;">Dokumen &amp; Renstra OPD</th><th style="padding:10px 14px;">Keterkaitan dan Kontribusi Riil Program Aksara Muda</th></tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding:10px 14px;"><strong>PPKD Kabupaten Polewali Mandar</strong><br><span style="font-size:0.96rem;color:var(--medium-gray);">Objek Pemajuan Kebudayaan (OPK)</span></td><td style="padding:10px 14px;">Mendukung pemajuan <em>Tradisi Lisan (Kalindaqdaq)</em>, <em>Manuskrip/Aksara Lontara Mandar</em>, dan <em>Bahasa Mandar</em> melalui penciptaan konten digital generasi muda.</td></tr>
+          <tr><td style="padding:10px 14px;"><strong>Renstra Disdikbud Sulbar &amp; Kurikulum Merdeka (P5)</strong><br><span style="font-size:0.96rem;color:var(--medium-gray);">Kearifan Lokal &amp; Rekayasa Teknologi</span></td><td style="padding:10px 14px;">Menyediakan model Project-Based Learning yang terintegrasi langsung dengan <strong>Projek Penguatan Profil Pelajar Pancasila (P5)</strong> serta muatan lokal SMA/SMK di bawah Cabang Dinas Pendidikan Wilayah I Pemprov Sulbar.</td></tr>
+          <tr><td style="padding:10px 14px;"><strong>Renstra Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar</strong><br><span style="font-size:0.96rem;color:var(--medium-gray);">Literasi Digital &amp; Transformasi Komunikasi Publik</span></td><td style="padding:10px 14px;">Mencetak 100 kreator konten muda yang cakap secara digital dan etis; menghasilkan konten budaya daerah yang layak tayang di kanal komunikasi publik resmi Kabupaten Polewali Mandar.</td></tr>
+          <tr><td style="padding:10px 14px;"><strong>Prioritas Kepemudaan Daerah</strong><br><span style="font-size:0.96rem;color:var(--medium-gray);">Pemberdayaan &amp; Ekonomi Kreatif</span></td><td style="padding:10px 14px;">Menginkubasi 100 talenta muda sebagai kreator konten budaya, membuka portofolio untuk wirausaha kreatif berbasis kearifan lokal.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="subsection-header" style="margin-top:28px;margin-bottom:12px;">
+      <div class="subsection-number" style="background:var(--blue);width:auto;min-width:36px;padding:0 8px;font-size:1.15rem;border-radius:4px;">1.1.4</div>
+      <h3>Dampak Positif: Multiplier Effect terhadap Pembangunan Daerah</h3>
+    </div>
+    <p class="body-text" style="font-size:1.15rem;line-height:1.65;margin-bottom:14px;">Program dirancang menghasilkan dampak berganda (multiplier effect) terukur bagi daerah:</p>
+    <div class="sustainability-flow" style="gap:16px;">
+      <div class="sust-card" style="padding:20px 22px;">
+        <div class="sust-card-number" style="color:var(--blue);font-size:2rem;margin-bottom:6px;">01</div>
+        <h4 style="color:var(--blue);font-size:1.28rem;margin-bottom:8px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg> Pendidikan</h4>
+        <p class="body-text-sm" style="font-size:1.08rem;line-height:1.6;margin:0;">Model pembelajaran kontekstual berbasis budaya yang siap diadopsi sekolah dan diintegrasikan ke kurikulum muatan lokal.</p>
+      </div>
+      <div class="sust-card" style="padding:20px 22px;">
+        <div class="sust-card-number" style="color:var(--green);font-size:2rem;margin-bottom:6px;">02</div>
+        <h4 style="color:var(--green);font-size:1.28rem;margin-bottom:8px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><circle cx="13.5" cy="6.5" r=".5" fill="var(--green)"/><circle cx="17.5" cy="10.5" r=".5" fill="var(--green)"/><circle cx="8.5" cy="7.5" r=".5" fill="var(--green)"/><circle cx="6.5" cy="12.5" r=".5" fill="var(--green)"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.563-2.512 5.563-5.563C22 6.5 17.5 2 12 2z"/></svg> Sosial Budaya</h4>
+        <p class="body-text-sm" style="font-size:1.08rem;line-height:1.6;margin:0;">Revitalisasi Bahasa Mandar lintas generasi, menghubungkan siswa SMA/SMK dengan penutur asli dan budayawan lokal.</p>
+      </div>
+      <div class="sust-card" style="padding:20px 22px;">
+        <div class="sust-card-number" style="color:var(--purple);font-size:2rem;margin-bottom:6px;">03</div>
+        <h4 style="color:var(--purple);font-size:1.28rem;margin-bottom:8px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><rect width="18" height="12" x="3" y="4" rx="2"/><path d="M20 20h20"/></svg> Ekonomi Kreatif</h4>
+        <p class="body-text-sm" style="font-size:1.08rem;line-height:1.6;margin:0;">Peningkatan portofolio kreatif-digital siswa sebagai fondasi rintisan industri kreatif dan digital cultural entrepreneurship di Polman.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">6</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-blue" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">1.2</div>
+      <h2>Tujuan Program</h2>
+    </div>
+    <div class="subsection avoid-break">
+      <div class="subsection-header">
+        <div class="subsection-number" style="background:var(--blue);width:auto;min-width:36px;padding:0 8px;font-size:1.15rem;border-radius:4px;">1.2.1</div>
+        <h3>Tujuan Umum</h3>
+      </div>
+      <div class="role-box rb-blue">
+        <p class="body-text">Membangun ruang pembelajaran dan pemberdayaan bagi generasi muda Kabupaten Polewali Mandar agar mampu <strong>mengenal, mengeksplorasi, dan mengekspresikan</strong> bahasa serta budaya lokal melalui pemanfaatan teknologi digital secara kreatif, kritis, dan bertanggung jawab.</p>
+      </div>
+    </div>
+    <div class="subsection avoid-break">
+      <div class="subsection-header">
+        <div class="subsection-number" style="background:var(--blue);width:auto;min-width:36px;padding:0 8px;font-size:1.15rem;border-radius:4px;">1.2.2</div>
+        <h3>Tujuan Khusus</h3>
+      </div>
+      <ul class="numbered-list nl-green" style="margin-top:6px;">
+        <li style="margin-bottom:4px;"><span class="body-text">Meningkatkan minat dan kebanggaan siswa SMA/SMK terhadap Bahasa Mandar dan nilai luhur kearifan lokal.</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Memfasilitasi interaksi langsung antara generasi muda dan penutur asli/budayawan dalam riset tradisi lisan.</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Memperdalam pemahaman siswa tentang keterkaitan erat bahasa daerah, identitas diri, dan memori kolektif.</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Membekali siswa dengan kompetensi riset budaya, literasi narasi (storytelling), dan produksi konten kreatif.</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Memfasilitasi penciptaan karya digital terkurasi dalam kategori Gambar (infografis) dan Video (dokumenter mikro).</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Menanamkan etika digital, hak cipta, serta pemanfaatan kecerdasan buatan (AI) secara kritis dan beretika.</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Membangun sinergi multipihak antara sekolah, komunitas pemuda, budayawan, pemda, dan platform Aksarahub.id.</span></li>
+        <li style="margin-bottom:4px;"><span class="body-text">Menghasilkan model inkubasi pelestarian budaya yang teruji dan siap direplikasi untuk daerah lainnya.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">7</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-blue" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">1.3</div>
+      <h2>Manfaat Program</h2>
+    </div>
+    <p class="body-text" style="font-size:1.15rem;line-height:1.65;margin-bottom:var(--space-md);">Program <strong>Aksara Muda: Mandar Edition</strong> memberikan dampak transformatif dan nilai tambah yang terukur bagi seluruh pemangku kepentingan dalam ekosistem kebudayaan dan pendidikan daerah:</p>
+    <div class="benefit-grid" style="gap:18px;margin-top:16px;">
+      <div class="benefit-card bc-blue" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Generasi Muda</h4>
+        <p style="font-size:1.12rem;line-height:1.62;margin:0;">Peserta memperoleh pengalaman belajar kontekstual yang memadukan bahasa daerah, budaya lokal, dan teknologi digital. Peserta bertransformasi dari konsumen konten menjadi kreator karya yang memiliki kebanggaan identitas.</p>
+      </div>
+      <div class="benefit-card bc-green" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><path d="M14 22v-4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M18 22V5l-6-3-6 3v17"/><path d="M4 10h4"/><path d="M4 14h4"/><path d="M16 10h4"/><path d="M16 14h4"/><path d="M2 22h20"/></svg> Sekolah</h4>
+        <p style="font-size:1.12rem;line-height:1.62;margin:0;">Sekolah memperoleh alternatif model pembelajaran aktif yang memperkuat literasi digital, komunikasi, dan pelestarian muatan lokal budaya Mandar bagi peserta didik.</p>
+      </div>
+      <div class="benefit-card bc-yellow" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><circle cx="13.5" cy="6.5" r=".5" fill="var(--orange)"/><circle cx="17.5" cy="10.5" r=".5" fill="var(--orange)"/><circle cx="8.5" cy="7.5" r=".5" fill="var(--orange)"/><circle cx="6.5" cy="12.5" r=".5" fill="var(--orange)"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.563-2.512 5.563-5.563C22 6.5 17.5 2 12 2z"/></svg> Pelaku Budaya</h4>
+        <p style="font-size:1.12rem;line-height:1.62;margin:0;">Budayawan dan penutur asli memperoleh ruang regenerasi pengetahuan kepada generasi muda, menerjemahkan kearifan lisan ke dalam format ekspresi digital modern.</p>
+      </div>
+      <div class="benefit-card bc-purple" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Masyarakat</h4>
+        <p style="font-size:1.12rem;line-height:1.62;margin:0;">Masyarakat memperoleh arsip dokumentasi dan karya digital yang memperkenalkan kekayaan Bahasa dan Budaya Mandar secara luas dan mudah diakses melalui platform terbuka.</p>
+      </div>
+      <div class="benefit-card bc-red" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><line x1="2" y1="22" x2="22" y2="22"/><line x1="12" y1="2" x2="12" y2="6"/><path d="M4 22V11"/><path d="M20 22V11"/><path d="M8 22V11"/><path d="M16 22V11"/><path d="m2 11 10-7 10 7"/></svg> Pemerintah Daerah</h4>
+        <p style="font-size:1.12rem;line-height:1.62;margin:0;">Mendukung ketercapaian target Pokok Pikiran Kebudayaan Daerah (PPKD) dan RPD Polman dalam indeks pemajuan kebudayaan dan literasi digital daerah melalui sinergi multipihak.</p>
+      </div>
+      <div class="benefit-card" style="padding:20px 22px;border-top-color:var(--charcoal);">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--charcoal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><path d="m11 17 2 2a1 1 0 0 0 1.4 0l4.6-4.6a2 2 0 0 0 0-2.8l-1.4-1.4a2 2 0 0 0-2.8 0l-.8.8"/><path d="m18 10 1.4-1.4a2 2 0 0 0 0-2.8l-2.2-2.2a2 2 0 0 0-2.8 0L9.8 8.2"/><path d="M7 11 3.4 14.6a2 2 0 0 0 0 2.8l2.2 2.2a2 2 0 0 0 2.8 0L13 15"/></svg> Mitra Kolaborasi</h4>
+        <p style="font-size:1.12rem;line-height:1.62;margin:0;">Mitra memperoleh sarana berdampak langsung dalam penguatan kapasitas kepemudaan, inovasi edukasi, dan pelestarian keanekaragaman bahasa daerah nusantara.</p>
+      </div>
+    </div>
+    <div class="info-card al-blue" style="margin-top:22px;padding:18px 22px;">
+      <div class="info-label" style="color:var(--blue);font-size:1.05rem;margin-bottom:5px;">Sinergi Nilai Tambah Multipihak (Collective Impact)</div>
+      <p style="font-size:1.1rem;line-height:1.62;color:var(--dark-gray);margin:0;">Manfaat program dirancang saling menguatkan: antusiasme berkarya generasi muda menyuplai konten pelestarian bagi sekolah dan masyarakat, sekaligus memperkuat capaian indeks literasi dan pemajuan kebudayaan daerah secara terpadu.</p>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">8</div></div>
+</div>
+<div class="page section-divider page-break">
+  <div class="divider-content">
+    <div class="cover-color-bar">
+      <span style="background:var(--blue);"></span><span style="background:var(--red);"></span><span style="background:var(--yellow);"></span><span style="background:var(--green);"></span><span style="background:var(--purple);"></span>
+    </div>
+    <div class="section-number accent-green" style="font-size:9rem;">2</div>
+    <h2 style="font-size:3.6rem;margin-top:var(--space-md);">Pembahasan</h2>
+    <p class="divider-desc">Lingkup kegiatan, mekanisme pelaksanaan, anggaran, monitoring, keberlanjutan, dan seluruh aspek teknis program Aksara Muda: Mandar Edition.</p>
+
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">9</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.1</div>
+      <h2>Nama dan Konsep Program</h2>
+    </div>
+    <div class="info-grid" style="gap:16px;margin-top:14px;">
+      <div class="info-card al-green info-card-full" style="padding:18px 22px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:4px;">Nama Program</div>
+        <div class="info-value" style="font-size:2.2rem;font-weight:900;letter-spacing:0.5px;color:var(--charcoal);">AKSARA MUDA: MANDAR EDITION</div>
+      </div>
+      <div class="info-card" style="padding:16px 20px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:4px;">Tagline</div>
+        <div class="info-value" style="font-size:1.2rem;font-weight:600;font-style:italic;color:var(--dark-gray);">Connecting Youth, Language, Culture, and Technology</div>
+      </div>
+      <div class="info-card" style="padding:16px 20px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:4px;">Bentuk Program</div>
+        <div class="info-value" style="font-size:1.25rem;font-weight:700;color:var(--charcoal);">Inkubasi &amp; Pemberdayaan Generasi Muda</div>
+      </div>
+      <div class="info-card" style="padding:16px 20px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:4px;">Jumlah Peserta Sasaran</div>
+        <div class="info-value" style="font-size:1.25rem;font-weight:700;color:var(--charcoal);">&plusmn;100 Siswa SMA/SMK</div>
+      </div>
+      <div class="info-card" style="padding:16px 20px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:4px;">Lokasi Pelaksanaan</div>
+        <div class="info-value" style="font-size:1.25rem;font-weight:700;color:var(--charcoal);">Kabupaten Polewali Mandar</div>
+      </div>
+    </div>
+    <p class="body-text" style="font-size:1.18rem;line-height:1.7;margin:22px 0;">Program menggunakan pendekatan integratif <strong>Learn &rarr; Explore &rarr; Create &rarr; Share</strong>. Peserta terlebih dahulu mempelajari bahasa dan budaya lokal, kemudian mengeksplorasi lingkungan sekitarnya, mengembangkan konsep kreatif, memproduksi karya digital beretika, memperoleh pendampingan berkala, dan pada tahap akhir membagikan karya kepada publik luas.</p>
+    <hr class="divider-line" style="margin:26px 0;">
+    <div class="section-header" style="margin-top:20px;margin-bottom:16px;">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.2</div>
+      <h2>Prinsip Utama Aksara Muda</h2>
+    </div>
+    <div class="benefit-grid" style="gap:18px;">
+      <div class="benefit-card bc-blue" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;">1. Youth-Led Agency</h4>
+        <p style="font-size:1.12rem;line-height:1.65;margin:0;">Menempatkan generasi muda sebagai subjek aktif, produsen pengetahuan, dan inovator budaya yang memimpin narasi identitas daerahnya secara mandiri.</p>
+      </div>
+      <div class="benefit-card bc-green" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;">2. Berakar Kearifan Lokal</h4>
+        <p style="font-size:1.12rem;line-height:1.65;margin:0;">Berpijak teguh pada falsafah luhur <em>Sipamandar</em>, keaslian dialek, tradisi maritim, dan nilai adat lokal yang diverifikasi bersama para tetua budayawan.</p>
+      </div>
+      <div class="benefit-card bc-yellow" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;">3. Teknologi &amp; AI Beretika</h4>
+        <p style="font-size:1.12rem;line-height:1.65;margin:0;">Memosisikan perangkat digital dan AI generatif sebagai instrumen amplifikasi ide dan kreativitas dengan menjunjung orisinalitas, kejujuran intelektual, dan etika.</p>
+      </div>
+      <div class="benefit-card bc-purple" style="padding:20px 22px;">
+        <h4 style="font-size:1.28rem;margin-bottom:8px;">4. Sinergi &amp; Keberlanjutan</h4>
+        <p style="font-size:1.12rem;line-height:1.65;margin:0;">Membangun kolaborasi ekosistem multipihak dan pengarsipan digital permanen di Galery Aksara agar karya pemuda dapat terus dirujuk lintas generasi.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">10</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:10px;">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:4px;">2.3</div>
+      <h2>Pihak yang Terlibat dalam Program</h2>
+    </div>
+    <p class="body-text" style="font-size:1.12rem;line-height:1.6;margin-bottom:10px;">Aksara Muda dirancang sebagai program multipihak yang mempertemukan ekosistem lengkap untuk mendukung keberhasilan program.</p>
+    <div class="timeline" style="margin:10px 0;">
+      <div class="timeline-item" style="padding-bottom:12px;">
+        <div class="timeline-dot td-active" style="background:var(--blue);border-color:var(--blue);"></div>
+        <div class="timeline-phase" style="font-size:1.05rem;font-weight:700;margin-bottom:3px;">Peserta — &plusmn;100 Siswa SMA/SMK</div>
+        <div class="timeline-desc" style="font-size:0.95rem;line-height:1.45;">Penerima manfaat utama dan pencipta karya digital berbasis budaya Mandar.</div>
+      </div>
+      <div class="timeline-item" style="padding-bottom:12px;">
+        <div class="timeline-dot td-green td-active"></div>
+        <div class="timeline-phase" style="font-size:1.05rem;font-weight:700;margin-bottom:3px;">Sekolah Mitra &amp; Guru Pendamping (P5 / Mulok)</div>
+        <div class="timeline-desc" style="font-size:0.95rem;line-height:1.45;">Menyeleksi peserta, memfasilitasi ruang belajar, dan mengintegrasikan karya siswa ke dalam Projek P5 Kurikulum Merdeka serta MGMP Bahasa Daerah.</div>
+      </div>
+      <div class="timeline-item" style="padding-bottom:12px;">
+        <div class="timeline-dot td-yellow td-active"></div>
+        <div class="timeline-phase" style="font-size:1.05rem;font-weight:700;margin-bottom:3px;">Pelaku Budaya Mandar</div>
+        <div class="timeline-desc" style="font-size:0.95rem;line-height:1.45;">Narasumber kearifan lokal, sastra lisan, tradisi, dan nilai-nilai luhur kebudayaan Mandar.</div>
+      </div>
+      <div class="timeline-item" style="padding-bottom:12px;">
+        <div class="timeline-dot td-red td-active"></div>
+        <div class="timeline-phase" style="font-size:1.05rem;font-weight:700;margin-bottom:3px;">Aksarahub.id (Mitra Platform Digital)</div>
+        <div class="timeline-desc" style="font-size:0.95rem;line-height:1.45;">Penyedia ekosistem digital: platform pembelajaran asynchronous, kurasi karya, Galery Aksara, dan portofolio digital peserta.</div>
+      </div>
+      <div class="timeline-item" style="padding-bottom:12px;">
+        <div class="timeline-dot td-teal td-active"></div>
+        <div class="timeline-phase" style="font-size:1.05rem;font-weight:700;margin-bottom:3px;">Cabang Disdikbud Wilayah I Sulbar &amp; Diskominfo-SP Polman</div>
+        <div class="timeline-desc" style="font-size:0.95rem;line-height:1.45;">Legitimasi izin SMA/SMK, rekognisi asesmen P5 Kurikulum Merdeka, serta fasilitas sarana teknis dan diseminasi publikasi daerah.</div>
+      </div>
+      <div class="timeline-item" style="padding-bottom:0;">
+        <div class="timeline-dot td-purple td-active"></div>
+        <div class="timeline-phase" style="font-size:1.05rem;font-weight:700;margin-bottom:3px;">Komunitas Pemuda &amp; Jejaring Global SSEAYP (Jepang &amp; ASEAN)</div>
+        <div class="timeline-desc" style="font-size:0.95rem;line-height:1.45;">Mendampingi mentoring kreatif serta memfasilitasi sesi dialog dan pameran budaya virtual lintas negara bersama pemuda internasional.</div>
+      </div>
+    </div>
+    <div style="margin-top:10px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:var(--radius-sm);padding:8px 14px;">
+      <div style="font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;color:var(--medium-gray);margin-bottom:6px;">Mitra Utama Pelaksana &amp; Pendukung Program:</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-radius:var(--radius-sm);padding:8px 12px;display:flex;align-items:center;gap:12px;">
+          <div style="width:75px;height:42px;border-radius:6px;background:var(--white);border:1px solid var(--lighter-gray);display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:2px 4px;">
+            <img src="images/logo_aksarahub.png" alt="Aksarahub.id" style="max-width:100%;max-height:100%;object-fit:contain;">
+          </div>
+          <div>
+            <div style="font-size:0.75rem;font-weight:700;color:var(--medium-gray);text-transform:uppercase;">Mitra Platform &amp; Teknologi</div>
+            <div style="font-size:1.1rem;font-weight:800;color:var(--charcoal);">Aksarahub.id</div>
+          </div>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-radius:var(--radius-sm);padding:8px 12px;display:flex;align-items:center;gap:12px;">
+          <div style="width:75px;height:42px;border-radius:6px;background:var(--white);border:1px solid var(--lighter-gray);display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:2px 4px;">
+            <img src="images/logo_kominfo_polman.png" alt="Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar" style="max-width:100%;max-height:100%;object-fit:contain;">
+          </div>
+          <div>
+            <div style="font-size:0.75rem;font-weight:700;color:var(--medium-gray);text-transform:uppercase;">Pemerintah Daerah</div>
+            <div style="font-size:0.85rem;font-weight:800;color:var(--charcoal);line-height:1.25;">Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DOKUMENTASI KEGIATAN MITRA AKSARAHUB (UNCROPPED) -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;align-items:start;">
+      <div class="doc-photo-box" style="margin:0;">
+        <img src="images/event_sman17_goes_to_school.jpg" alt="Aksarahub Goes to School" style="width:100%;height:auto;display:block;">
+        <span class="fig-caption"><strong>Gambar 2.</strong> Sesi interaktif Aksarahub Goes to School di lingkungan pelajar SMA.</span>
+      </div>
+      <div class="doc-photo-box" style="margin:0;">
+        <img src="images/event_museum_la_galigo.png" alt="Kolaborasi Komunitas Budaya" style="width:100%;height:auto;display:block;">
+        <span class="fig-caption"><strong>Gambar 3.</strong> Lokakarya edukasi pelestarian aksara &amp; kearifan lokal bersama generasi muda.</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">11</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:10px;">
+      <div class="section-number accent-green" style="font-size:4.2rem;line-height:1;margin-bottom:4px;">2.4</div>
+      <h2>Sasaran, Waktu, dan Tempat Pelaksanaan</h2>
+    </div>
+    <div class="info-grid" style="margin:10px 0 14px 0;gap:12px;">
+      <div class="info-card al-blue" style="padding:14px 18px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:3px;">Sasaran Peserta</div>
+        <div class="info-value" style="font-size:1.5rem;font-weight:800;color:var(--charcoal);">&plusmn;100 Siswa</div>
+        <div class="info-value" style="font-size:1.02rem;color:var(--medium-gray);">SMA/SMK Kabupaten Polewali Mandar</div>
+      </div>
+      <div class="info-card al-green" style="padding:14px 18px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:3px;">Sekolah Mitra</div>
+        <div class="info-value" style="font-size:1.5rem;font-weight:800;color:var(--charcoal);">4 Sekolah</div>
+        <div class="info-value" style="font-size:1.02rem;color:var(--medium-gray);">Bidang bahasa, seni, teknologi, media</div>
+      </div>
+      <div class="info-card al-blue" style="padding:14px 18px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:3px;">Durasi &amp; Periode Pelaksanaan</div>
+        <div class="info-value" style="font-size:1.5rem;font-weight:800;color:var(--blue);">3 Bulan</div>
+        <div class="info-value" style="font-size:1.02rem;color:var(--medium-gray);">Maret s.d. Mei 2027 (Hybrid Learning)</div>
+      </div>
+      <div class="info-card al-green" style="padding:14px 18px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:3px;">Pola Pembelajaran</div>
+        <div class="info-value" style="font-size:1.2rem;font-weight:700;color:var(--charcoal);">Tatap Muka &bull; Mandiri &bull; Daring</div>
+        <div class="info-value" style="font-size:1rem;color:var(--medium-gray);">Didukung modul interaktif platform Aksarahub.id</div>
+      </div>
+      <div class="info-card al-purple info-card-full" style="padding:14px 18px;">
+        <div class="info-label" style="font-size:0.95rem;margin-bottom:3px;">Tempat Pelaksanaan Utama</div>
+        <div class="info-value" style="font-size:1.15rem;font-weight:700;color:var(--charcoal);">Ruang Pola &bull; Laboratorium Komputer 4 Sekolah Mitra</div>
+      </div>
+    </div>
+    <hr class="divider-line" style="margin:22px 0;">
+    <div class="section-header" style="margin-top:16px;margin-bottom:12px;">
+      <div class="section-number accent-green" style="font-size:4.2rem;line-height:1;margin-bottom:4px;">2.5</div>
+      <h2>Kemitraan Multipihak &amp; Keterkaitan SSEAYP</h2>
+    </div>
+    <p class="body-text" style="font-size:1.14rem;line-height:1.65;margin-bottom:12px;">Aksara Muda dibangun di atas aksi kolektif lintas sektor (<em>collective impact</em>) yang mengintegrasikan 6 aktor kunci ke dalam satu ekosistem pelestarian budaya berkesinambungan:</p>
+    
+    <!-- DIAGRAM FLOW MULTIPIHAK -->
+    <div class="flow-h" style="margin:12px 0 16px 0;">
+      <div class="flow-step-h" style="font-size:0.98rem;padding:8px 12px;font-weight:600;">Siswa</div>
+      <div class="flow-arr">&rarr;</div>
+      <div class="flow-step-h fh-green" style="font-size:0.98rem;padding:8px 12px;font-weight:600;">Sekolah</div>
+      <div class="flow-arr">&rarr;</div>
+      <div class="flow-step-h fh-yellow" style="font-size:0.98rem;padding:8px 12px;font-weight:600;">Pendidik</div>
+      <div class="flow-arr">&rarr;</div>
+      <div class="flow-step-h fh-purple" style="font-size:0.98rem;padding:8px 12px;font-weight:600;">Pelaku Budaya</div>
+      <div class="flow-arr">&rarr;</div>
+      <div class="flow-step-h fh-red" style="font-size:0.98rem;padding:8px 12px;font-weight:600;">Pemerintah</div>
+      <div class="flow-arr">&rarr;</div>
+      <div class="flow-step-h fh-teal" style="font-size:0.98rem;padding:8px 12px;font-weight:600;">Mitra Teknologi</div>
+    </div>
+
+    <!-- ELABORASI PERAN MULTIPIHAK (2 KOLOM) -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px;">
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--blue);border-radius:var(--radius-sm);padding:15px 16px;">
+        <h4 style="font-size:1.15rem;color:var(--blue);margin-bottom:6px;font-weight:700;">1. Pilar Pendidikan &amp; Komunitas Pemuda</h4>
+        <p style="font-size:1.04rem;color:var(--dark-gray);line-height:1.58;margin:0;">
+          <strong>&bull; Siswa (Youth Agency):</strong> Subjek utama pembuat perubahan yang memproduksi karya digital (video/grafis).<br>
+          <strong>&bull; Sekolah &amp; Pendidik:</strong> Memfasilitasi 100 siswa, sarana lab komputer, dan pendampingan kurikulum muatan lokal.
+        </p>
+      </div>
+
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--purple);border-radius:var(--radius-sm);padding:15px 16px;">
+        <h4 style="font-size:1.15rem;color:var(--purple);margin-bottom:6px;font-weight:700;">2. Pilar Kebijakan, Budaya &amp; Teknologi</h4>
+        <p style="font-size:1.04rem;color:var(--dark-gray);line-height:1.58;margin:0;">
+          <strong>&bull; Pelaku Budaya:</strong> Rujukan dialek otentik, falsafah <em>Sipamandar</em>, dan penutur tradisi lisan.<br>
+          <strong>&bull; Cabang Disdikbud Wil. I Sulbar &amp; Pemkab:</strong> Izin operasional SMA/SMK, rekognisi nilai P5, dan venue daerah.<br>
+          <strong>&bull; Aksarahub.id:</strong> Infrastruktur LMS, transliterasi aksara, dan showcase portofolio digital.
+        </p>
+      </div>
+    </div>
+
+    <!-- ELABORASI KETERKAITAN SSEAYP -->
+    <div class="info-card al-green" style="padding:15px 18px;margin-bottom:0;">
+      <div class="info-label" style="color:var(--green);font-size:1.05rem;letter-spacing:0.5px;margin-bottom:6px;">
+        Keterkaitan Strategis dengan Misi SSEAYP (Post-Program Activity)
+      </div>
+      <p style="font-size:1.06rem;color:var(--dark-gray);line-height:1.62;margin:0;">
+        Program ini adalah wujud konkret komitmen <strong>Post-Program Activity (PPA) SSEAYP 2027</strong> yang mentransformasikan diplomasi kepemudaan internasional ke tingkat akar rumput (<em>grassroots impact</em>). Selaras dengan pilar <em>Youth Leadership</em> dan <em>Intercultural Understanding</em>, program ini memadukan kearifan tetua adat dengan kecakapan digital pemuda. Karya digital unggulan peserta dilengkapi takarir dwibahasa (Mandar–Inggris) untuk dipromosikan ke jejaring alumni SSEAYP di 10 negara ASEAN dan Jepang, serta dipresentasikan langsung melalui sesi <em>Virtual Cross-Cultural Showcase</em> bersama delegasi pemuda mancanegara.
+      </p>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">12</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:12px;">
+      <div class="section-number accent-green" style="font-size:4.2rem;line-height:1;margin-bottom:4px;">2.6</div>
+      <h2>Tahapan Pelaksanaan Program</h2>
+    </div>
+    <p class="body-text" style="font-size:1.15rem;line-height:1.65;margin-bottom:16px;">Program dilaksanakan intensif selama 3 (tiga) bulan melalui 4 (empat) tahapan strategis terintegrasi yang memadukan penguatan akar budaya lokal dan penciptaan karya digital berstandar publikasi:</p>
+    
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:14px;">
+      <!-- Phase 1 -->
+      <div class="activity-block avoid-break" style="margin-bottom:0;padding:22px 24px;border-left:4px solid var(--blue);">
+        <div class="activity-block-header" style="margin-bottom:10px;display:flex;align-items:center;gap:12px;">
+          <span class="block-num bn-blue" style="width:34px;height:34px;font-size:1.25rem;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;">1</span>
+          <span class="block-title" style="font-size:1.26rem;font-weight:800;color:var(--charcoal);">MAPPING &amp; COLLABORATION</span>
+        </div>
+        <div style="font-size:1.12rem;line-height:1.65;color:var(--dark-gray);">
+          <p style="margin-bottom:10px;"><strong>Fokus Kegiatan:</strong> Identifikasi 4 sekolah mitra &amp; 100 siswa sasaran, koordinasi guru pendamping, kurasi narasumber budayawan Mandar, penyusunan rubrik asesmen, dan aktivasi sistem LMS Aksarahub.id.</p>
+          <p style="margin:0;color:var(--dark-gray);font-size:1.08rem;line-height:1.55;"><strong>Output:</strong> MOU kemitraan sekolah, instrumen pre-test, dan kesiapan sistem digital.</p>
+        </div>
+      </div>
+
+      <!-- Phase 2 -->
+      <div class="activity-block avoid-break" style="margin-bottom:0;padding:22px 24px;border-left:4px solid var(--green);">
+        <div class="activity-block-header" style="margin-bottom:10px;display:flex;align-items:center;gap:12px;">
+          <span class="block-num bn-green" style="width:34px;height:34px;font-size:1.25rem;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:#fff;font-weight:800;">2</span>
+          <span class="block-title" style="font-size:1.26rem;font-weight:800;color:var(--charcoal);">LEARNING &amp; EXPLORATION</span>
+        </div>
+        <div style="font-size:1.12rem;line-height:1.65;color:var(--dark-gray);">
+          <p style="margin-bottom:10px;"><strong>Fokus Kegiatan:</strong> Kelas Bahasa Mandar (kosakata &amp; ungkapan luhur), Kelas Budaya Mandar (tradisi maritim &amp; kearifan Sipamandar), Workshop Konten Kreatif Digital (storytelling, desain grafis, editing video), &amp; Project Ideation.</p>
+          <p style="margin:0;color:var(--dark-gray);font-size:1.08rem;line-height:1.55;"><strong>Output:</strong> 50 lembar konsep karya peserta (kategori Gambar &amp; Video mikro).</p>
+        </div>
+      </div>
+
+      <!-- Phase 3 -->
+      <div class="activity-block avoid-break" style="margin-bottom:0;padding:22px 24px;border-left:4px solid var(--yellow);">
+        <div class="activity-block-header" style="margin-bottom:10px;display:flex;align-items:center;gap:12px;">
+          <span class="block-num bn-yellow" style="width:34px;height:34px;font-size:1.25rem;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--yellow);color:#fff;font-weight:800;">3</span>
+          <span class="block-title" style="font-size:1.26rem;font-weight:800;color:var(--charcoal);">CREATION &amp; EXPRESSION</span>
+        </div>
+        <div style="font-size:1.12rem;line-height:1.65;color:var(--dark-gray);">
+          <p style="margin-bottom:10px;"><strong>Fokus Kegiatan:</strong> Produksi karya mandiri dan kelompok, didampingi 3 sesi asistensi mentoring berkala (akurasi fakta budaya, etika AI &amp; hak cipta, tata visual). Mentor memberi feedback terstruktur hingga karya siap kurasi.</p>
+          <p style="margin:0;color:var(--dark-gray);font-size:1.08rem;line-height:1.55;"><strong>Output:</strong> &ge;50 karya digital terkurasi bermutu tinggi sesuai standar rubrik.</p>
+        </div>
+      </div>
+
+      <!-- Phase 4 -->
+      <div class="activity-block avoid-break" style="margin-bottom:0;padding:22px 24px;border-left:4px solid var(--purple);">
+        <div class="activity-block-header" style="margin-bottom:10px;display:flex;align-items:center;gap:12px;">
+          <span class="block-num bn-purple" style="width:34px;height:34px;font-size:1.25rem;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--purple);color:#fff;font-weight:800;">4</span>
+          <span class="block-title" style="font-size:1.26rem;font-weight:800;color:var(--charcoal);">PUBLICATION &amp; SUSTAINABILITY</span>
+        </div>
+        <div style="font-size:1.12rem;line-height:1.65;color:var(--dark-gray);">
+          <p style="margin-bottom:10px;"><strong>Fokus Kegiatan:</strong> Publikasi di Galeri Aksarahub.id, puncak <em>Showcase &amp; Awarding Day</em> di Ruang Pola, sesi temu virtual <em>Global Youth Cultural Exchange</em> bersama jejaring SSEAYP Jepang &amp; ASEAN, serta inisiasi Komunitas Alumni.</p>
+          <p style="margin:0;color:var(--dark-gray);font-size:1.08rem;line-height:1.55;"><strong>Output:</strong> Repositori open-access, showcase global, rekognisi P5 sekolah, &amp; jejaring alumni.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-card al-green" style="margin-top:26px;padding:20px 24px;">
+      <div class="info-label" style="color:var(--green);font-size:1.1rem;margin-bottom:6px;">Prinsip Siklus Pedagogis Berkelanjutan</div>
+      <p style="font-size:1.12rem;line-height:1.65;margin:0;">Keempat tahapan dirancang melingkar (siklikal): karya yang dipublikasikan pada Tahap 4 langsung menjadi materi rujukan dan inspirasi eksplorasi budaya bagi kelompok peserta pada angkatan pembinaan berikutnya, sehingga melahirkan siklus regenerasi literasi yang mandiri dan berkesinambungan.</p>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">13</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.7</div>
+      <h2>Metode Pembelajaran dan Pendampingan</h2>
+    </div>
+    <div class="benefit-grid" style="gap:16px;margin-top:14px;">
+      <div class="benefit-card bc-blue" style="padding:18px 20px;">
+        <h4 style="font-size:1.24rem;margin-bottom:6px;">1. Face-to-Face Learning</h4>
+        <p style="font-size:1.1rem;line-height:1.6;margin:0;">Kelas utama, workshop interaktif, diskusi budaya, mentoring tatap muka, presentasi berkala, dan showcase fisik.</p>
+      </div>
+      <div class="benefit-card bc-green" style="padding:18px 20px;">
+        <h4 style="font-size:1.24rem;margin-bottom:6px;">2. Asynchronous Learning</h4>
+        <p style="font-size:1.1rem;line-height:1.6;margin:0;">Aksarahub.id digunakan untuk akses modul materi, penugasan mandiri, dokumentasi proses belajar, dan portofolio digital peserta.</p>
+      </div>
+      <div class="benefit-card bc-yellow" style="padding:18px 20px;">
+        <h4 style="font-size:1.24rem;margin-bottom:6px;">3. Project-Based Learning</h4>
+        <p style="font-size:1.1rem;line-height:1.6;margin:0;">Peserta belajar berbasis projek nyata. Setiap siswa diarahkan menciptakan karya orisinal bertema kearifan lokal Mandar pilihan mereka.</p>
+      </div>
+      <div class="benefit-card bc-purple" style="padding:18px 20px;">
+        <h4 style="font-size:1.24rem;margin-bottom:6px;">4. Mentoring &amp; Peer Learning</h4>
+        <p style="font-size:1.1rem;line-height:1.6;margin:0;">Pendampingan intensif dari mentor praktisi dan budayawan, diperkaya ruang umpan balik antarsesama peserta (peer-to-peer review).</p>
+      </div>
+    </div>
+    <hr class="divider-line" style="margin:26px 0;">
+    <div class="section-header" style="margin-top:18px;margin-bottom:14px;">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.8</div>
+      <h2>Target, Output, dan Indikator Keberhasilan</h2>
+    </div>
+    <div class="metrics-row" style="gap:14px;margin-bottom:16px;">
+      <div class="metric-card mc-blue" style="padding:15px 16px;"><div class="metric-number" style="font-size:2.2rem;">&plusmn;100</div><div class="metric-label" style="font-size:1rem;">Siswa SMA/SMK</div></div>
+      <div class="metric-card mc-green" style="padding:15px 16px;"><div class="metric-number" style="font-size:2.2rem;">4</div><div class="metric-label" style="font-size:1rem;">Sekolah Mitra</div></div>
+      <div class="metric-card mc-yellow" style="padding:15px 16px;"><div class="metric-number" style="font-size:2.2rem;">50+</div><div class="metric-label" style="font-size:1rem;">Karya Digital</div></div>
+      <div class="metric-card mc-purple" style="padding:15px 16px;"><div class="metric-number" style="font-size:2.2rem;">&ge;80%</div><div class="metric-label" style="font-size:1rem;">Selesaikan Proses</div></div>
+    </div>
+    <span class="tbl-caption" style="font-size:1.05rem;margin-bottom:8px;display:block;"><strong>Tabel 2.</strong> Indikator Kinerja dan Target Luaran Program Aksara Muda: Mandar Edition.</span>
+    <table class="evidence-table" style="font-size:1.06rem;line-height:1.55;margin-top:4px;">
+      <thead><tr><th style="padding:10px 14px;">Indikator Kinerja &amp; Luaran Kualitatif</th><th style="text-align:right;padding:10px 14px;">Target &amp; Tolok Ukur</th></tr></thead>
+      <tbody>
+        <tr><td style="padding:9px 14px;">Peningkatan Pemahaman Budaya &amp; Bahasa Mandar</td><td style="text-align:right;padding:9px 14px;">Peningkatan skor evaluasi pre/post-test &ge;75%</td></tr>
+        <tr><td style="padding:9px 14px;">Diversifikasi Kategori Output Kreatif</td><td style="text-align:right;padding:9px 14px;">Kategori Gambar (visual) &amp; Kategori Video (audiovisual)</td></tr>
+        <tr><td style="padding:9px 14px;">Kepatuhan Prinsip Etika AI &amp; Orisinalitas</td><td style="text-align:right;padding:9px 14px;">100% karya menyertakan deklarasi alat &amp; verifikasi</td></tr>
+        <tr><td style="padding:9px 14px;">Puncak Showcase &amp; Global Exchange Daring</td><td style="text-align:right;padding:9px 14px;">1 pameran fisik &amp; 1 sesi dialog SSEAYP internasional</td></tr>
+        <tr><td style="padding:9px 14px;">Integrasi Rekognisi Projek P5 Kurikulum Merdeka</td><td style="text-align:right;padding:9px 14px;">100% peserta terakreditasi dalam penilaian portofolio sekolah</td></tr>
+        <tr><td style="padding:9px 14px;">Digitalisasi Portofolio Permanen</td><td style="text-align:right;padding:9px 14px;">100% karya terkurasi tayang di Galery Aksara</td></tr>
+        <tr><td style="padding:9px 14px;">Tingkat Kepuasan Peserta &amp; Mitra Pendidik</td><td style="text-align:right;padding:9px 14px;">Skor kepuasan pelatihan &ge;85% (sangat baik)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">14</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.9</div>
+      <h2>Timeline Kegiatan</h2>
+    </div>
+    <p class="body-text" style="margin-bottom:var(--space-sm);">Matriks jadwal dan tahapan kegiatan program selama <strong>3 (tiga) bulan (Maret, April, dan Mei 2027)</strong> yang terbagi ke dalam 4 tahapan strategis:</p>
+    <span class="tbl-caption"><strong>Tabel 3.</strong> Matriks Timeline Kegiatan Program &mdash; Maret, April, dan Mei 2027.</span>
+    <table class="evidence-table">
+      <thead>
+        <tr>
+          <th style="width:55%;">Kegiatan</th>
+          <th style="text-align:center;width:15%;">MAR</th>
+          <th style="text-align:center;width:15%;">APR</th>
+          <th style="text-align:center;width:15%;">MEI</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="gantt-sep"><td colspan="4">TAHAP 1: MAPPING &amp; COLLABORATION</td></tr>
+        <tr><td>Koordinasi dan pemetaan</td><td class="gantt-ck">&#10003;</td><td></td><td></td></tr>
+        <tr><td>Pengembangan kurikulum</td><td class="gantt-ck">&#10003;</td><td></td><td></td></tr>
+        <tr><td>Persiapan platform Aksarahub.id</td><td class="gantt-ck">&#10003;</td><td></td><td></td></tr>
+        <tr><td>Rekrutmen peserta</td><td class="gantt-ck">&#10003;</td><td></td><td></td></tr>
+        <tr class="gantt-sep"><td colspan="4">TAHAP 2: LEARNING &amp; EXPLORATION</td></tr>
+        <tr><td>Kelas Dasar Bahasa Mandar</td><td></td><td class="gantt-ck">&#10003;</td><td></td></tr>
+        <tr><td>Kelas Dasar Budaya Mandar</td><td></td><td class="gantt-ck">&#10003;</td><td></td></tr>
+        <tr><td>Kelas Konten Kreatif</td><td></td><td class="gantt-ck">&#10003;</td><td></td></tr>
+        <tr><td>Project Ideation</td><td></td><td class="gantt-ck">&#10003;</td><td></td></tr>
+        <tr class="gantt-sep"><td colspan="4">TAHAP 3: CREATION &amp; EXPRESSION</td></tr>
+        <tr><td>Workshop Karya Digital Berbasis Budaya</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Creation &amp; Mentoring I</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Creation &amp; Mentoring II</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Creation &amp; Mentoring III</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr class="gantt-sep"><td colspan="4">TAHAP 4: PUBLICATION &amp; SUSTAINABILITY</td></tr>
+        <tr><td>Final Review &amp; Submission Portofolio P5</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Digital Exhibition &amp; Galeri Aksarahub</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Aksara Muda Showcase &amp; Awarding Day</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Virtual Global Showcase (Jejaring SSEAYP)</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+        <tr><td>Evaluasi program, rekognisi &amp; laporan akhir</td><td></td><td></td><td class="gantt-ck">&#10003;</td></tr>
+      </tbody>
+    </table>
+    <div class="evidence-feature ef-green mt-md">
+      <div class="evidence-feature-label">Sinkronisasi Pelaksanaan Melalui Aksarahub.id</div>
+      <p class="body-text-sm">Seluruh tahapan kegiatan terintegrasi langsung dengan platform <strong>Aksarahub.id</strong> sebagai pusat materi belajar, kurasi karya siswa, serta ruang pemantauan kemajuan belajar berkala (asynchronous learning). Sesi tatap muka pada setiap tahapan difasilitasi di Ruang Pola dan sekolah mitra.</p>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">15</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-green" style="font-size:3.8rem;line-height:1;margin-bottom:4px;">2.10</div>
+      <h2>Rencana Anggaran Program</h2>
+    </div>
+    <p class="body-text-sm" style="margin-bottom:6px;">Rencana anggaran disusun secara efisien berdasarkan prioritas kebutuhan operasional dan dapat disesuaikan dengan dukungan mitra:</p>
+    <span class="tbl-caption"><strong>Tabel 4.</strong> Rencana Anggaran Program Aksara Muda: Mandar Edition.</span>
+    <table class="evidence-table" style="font-size:0.98rem;line-height:1.4;margin-bottom:10px;">
+      <thead>
+        <tr>
+          <th style="width:5%;padding:6px 6px;text-align:center;">No.</th>
+          <th style="padding:6px 10px;">Komponen Kebutuhan &amp; Spesifikasi Rinci</th>
+          <th style="width:10%;text-align:center;padding:6px 6px;">Volume</th>
+          <th style="width:12%;text-align:center;padding:6px 6px;">Satuan</th>
+          <th style="width:18%;text-align:right;padding:6px 10px;">Biaya Satuan</th>
+          <th style="width:18%;text-align:right;padding:6px 10px;">Total Estimasi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">1</td>
+          <td style="padding:5px 10px;"><strong>Modul Panduan Riset Budaya &amp; Lembar Kerja Siswa</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">Cetak B5, 24 halaman, jilid spiral untuk kelompok kerja @ 2 siswa</span></td>
+          <td style="text-align:center;padding:5px 6px;">50</td>
+          <td style="text-align:center;padding:5px 6px;">Paket</td>
+          <td style="text-align:right;padding:5px 10px;">Rp12.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp600.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">2</td>
+          <td style="padding:5px 10px;"><strong>ATK &amp; ID Card Tanda Pengenal Peserta Lanyard</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">ID card art paper + tali lanyard dan alat tulis pencatatan lapangan</span></td>
+          <td style="text-align:center;padding:5px 6px;">100</td>
+          <td style="text-align:center;padding:5px 6px;">Paket</td>
+          <td style="text-align:right;padding:5px 10px;">Rp4.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp400.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">3</td>
+          <td style="padding:5px 10px;"><strong>Konsumsi Ringan (Snack Box) Sesi Pelatihan Tatap Muka</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">Snack box kue tradisional &amp; air mineral (100 siswa + 10 pendamping/panitia)</span></td>
+          <td style="text-align:center;padding:5px 6px;">110</td>
+          <td style="text-align:center;padding:5px 6px;">Kotak</td>
+          <td style="text-align:right;padding:5px 10px;">Rp10.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp1.100.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">4</td>
+          <td style="padding:5px 10px;"><strong>Konsumsi Ringan (Snack Box) Sesi Puncak Showcase Budaya</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">Snack box sesi presentasi karya, tamu undangan &amp; pihak sekolah mitra</span></td>
+          <td style="text-align:center;padding:5px 6px;">110</td>
+          <td style="text-align:center;padding:5px 6px;">Kotak</td>
+          <td style="text-align:right;padding:5px 10px;">Rp10.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp1.100.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">5</td>
+          <td style="padding:5px 10px;"><strong>Honorarium Transport Narasumber Tokoh Budayawan Mandar</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">Honor pemateri kearifan lokal &amp; penutur asli tradisi lisan (2 narasumber)</span></td>
+          <td style="text-align:center;padding:5px 6px;">2</td>
+          <td style="text-align:center;padding:5px 6px;">Orang</td>
+          <td style="text-align:right;padding:5px 10px;">Rp400.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp800.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">6</td>
+          <td style="padding:5px 10px;"><strong>Cetak Display Fisik Poster Karya Budaya Terpilih</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">Cetak poster infografis &amp; foto cerita ukuran A3+ Art Carton untuk pameran</span></td>
+          <td style="text-align:center;padding:5px 6px;">20</td>
+          <td style="text-align:center;padding:5px 6px;">Lembar</td>
+          <td style="text-align:right;padding:5px 10px;">Rp20.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp400.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">7</td>
+          <td style="padding:5px 10px;"><strong>Hadiah Apresiasi Karya Terbaik (Kategori Gambar &amp; Video)</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">Dana pembinaan &amp; piagam berbingkai untuk Juara 1 &amp; 2 dua kategori</span></td>
+          <td style="text-align:center;padding:5px 6px;">4</td>
+          <td style="text-align:center;padding:5px 6px;">Karya</td>
+          <td style="text-align:right;padding:5px 10px;">Rp100.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp400.000</td>
+        </tr>
+        <tr>
+          <td style="text-align:center;padding:5px 6px;">8</td>
+          <td style="padding:5px 10px;"><strong>Cetak Piagam Sertifikat Peserta &amp; Jilid Laporan Akhir Fisik</strong><br><span style="font-size:0.92rem;color:var(--dark-gray);display:inline-block;margin-top:2px;">100 lbr piagam peserta berhologram + penggandaan &amp; jilid hardcover laporan</span></td>
+          <td style="text-align:center;padding:5px 6px;">1</td>
+          <td style="text-align:center;padding:5px 6px;">Paket</td>
+          <td style="text-align:right;padding:5px 10px;">Rp200.000</td>
+          <td style="text-align:right;font-weight:600;padding:5px 10px;">Rp200.000</td>
+        </tr>
+        <tr style="font-weight:700;background:var(--charcoal);color:var(--white);">
+          <td colspan="5" style="color:var(--white);font-weight:700;text-transform:uppercase;letter-spacing:0.5px;padding:8px 10px;">TOTAL KEBUTUHAN ANGGARAN DANA</td>
+          <td style="text-align:right;color:var(--white);font-weight:700;font-size:1.15rem;padding:8px 10px;">Rp5.000.000</td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="background:var(--off-white);border-left:3px solid var(--blue);border-radius:4px;padding:8px 12px;margin-bottom:10px;font-size:0.95rem;line-height:1.5;color:var(--dark-gray);">
+      <strong>Catatan Fasilitas In-Kind (Bebas Biaya):</strong> Ruang pertemuan (Ruang Pola), server hosting LMS (Aksarahub.id), dan publikasi kanal resmi daerah didukung penuh secara in-kind oleh mitra resmi tanpa membebani kas program.
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+      <div class="info-card al-green" style="padding:10px 14px;">
+        <div class="info-label" style="color:var(--green);font-size:0.92rem;margin-bottom:3px;">Efisiensi &amp; Nilai Tambah Ekonomi</div>
+        <p style="font-size:0.98rem;line-height:1.45;margin:0;">Alokasi efisien Rp50.000/siswa membuka potensi ekonomi kreatif melalui portofolio digital yang dapat dikembangkan untuk peluang masa depan, didukung nilai fasilitas in-kind mitra &gt;Rp15.000.000.</p>
+      </div>
+      <div class="info-card al-blue" style="padding:10px 14px;">
+        <div class="info-label" style="color:var(--blue);font-size:0.92rem;margin-bottom:3px;">Dampak Sosial &amp; Intergenerasi</div>
+        <p style="font-size:0.98rem;line-height:1.45;margin:0;">Mempererat dialog lintas generasi siswa dengan budayawan sepuh, menumbuhkan kesadaran kolektif pemuda atas warisan luhur Mandar, dan membangun jejaring duta budaya lintas sekolah.</p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">16</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.11</div>
+      <h2>Monitoring dan Evaluasi</h2>
+    </div>
+    <div class="benefit-grid" style="gap:16px;margin-top:12px;">
+      <div class="benefit-card bc-blue" style="padding:16px 18px;"><h4 style="font-size:1.22rem;margin-bottom:6px;">Pre-Program Assessment</h4><p class="body-text-sm" style="font-size:1.06rem;line-height:1.55;">Instrumen awal: ketertarikan thd. Bahasa Mandar, pengetahuan budaya, pengalaman konten, penggunaan teknologi &amp; AI, persepsi budaya lokal.</p></div>
+      <div class="benefit-card bc-green" style="padding:16px 18px;"><h4 style="font-size:1.22rem;margin-bottom:6px;">Process Monitoring</h4><p class="body-text-sm" style="font-size:1.06rem;line-height:1.55;">Pemantauan: kehadiran, partisipasi, penyelesaian tugas, perkembangan ide, proses karya, aktivitas platform digital.</p></div>
+      <div class="benefit-card bc-yellow" style="padding:16px 18px;"><h4 style="font-size:1.22rem;margin-bottom:6px;">Mentoring Review</h4><p class="body-text-sm" style="font-size:1.06rem;line-height:1.55;">Feedback karya per aspek: relevansi budaya, kejelasan pesan, kreativitas, kualitas penyampaian, penggunaan teknologi, etika &amp; tanggung jawab.</p></div>
+      <div class="benefit-card bc-purple" style="padding:16px 18px;"><h4 style="font-size:1.22rem;margin-bottom:6px;">Final Evaluation</h4><p class="body-text-sm" style="font-size:1.06rem;line-height:1.55;">Perkembangan pengetahuan &amp; keterampilan, jumlah &amp; kualitas karya, pengalaman peserta, efektivitas metode, potensi keberlanjutan.</p></div>
+    </div>
+    <hr class="divider-line" style="margin:24px 0;">
+    <div class="section-header" style="margin-top:18px;margin-bottom:12px;">
+      <div class="section-number accent-green" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">2.12</div>
+      <h2>Hambatan, Risiko, dan Strategi Mitigasi</h2>
+    </div>
+    <span class="tbl-caption" style="font-size:1.05rem;margin-bottom:8px;display:block;"><strong>Tabel 5.</strong> Hambatan, Risiko, dan Strategi Mitigasi Pelaksanaan Program.</span>
+    <table class="evidence-table" style="font-size:1.02rem;line-height:1.5;">
+      <thead><tr><th style="padding:8px 12px;">Risiko Potensial</th><th style="padding:8px 12px;">Strategi Mitigasi Terukur</th></tr></thead>
+      <tbody>
+        <tr><td style="padding:7px 12px;"><strong>Konsistensi kehadiran rendah</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Siswa memiliki aktivitas akademik lain</span></td><td style="padding:7px 12px;">Kombinasi tatap muka + LMS Aksarahub.id serta integrasi portofolio ke Projek P5 Kurikulum Merdeka bersama Cabang Disdikbud Wilayah I Sulbar, sehingga diakui sebagai jam belajar resmi sekolah.</td></tr>
+        <tr><td style="padding:7px 12px;"><strong>Perbedaan kemampuan peserta</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Bahasa, budaya, teknologi, kreativitas</span></td><td style="padding:7px 12px;">Materi dimulai dari tingkat dasar, menggunakan mentoring dan peer learning yang adaptif.</td></tr>
+        <tr><td style="padding:7px 12px;"><strong>Peserta sulit menentukan ide</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Belum terbiasa mengubah pengetahuan jadi konten</span></td><td style="padding:7px 12px;">Sesi Project Ideation dengan pertanyaan pemantik dan contoh karya konkret.</td></tr>
+        <tr><td style="padding:7px 12px;"><strong>Kualitas karya tidak merata</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Kemampuan teknis berbeda-beda</span></td><td style="padding:7px 12px;">Workshop dasar + tiga tahap mentoring agar peserta dapat memperbaiki karya secara bertahap.</td></tr>
+        <tr><td style="padding:7px 12px;"><strong>Kesalahan informasi budaya</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Konten dapat menyederhanakan budaya secara tidak tepat</span></td><td style="padding:7px 12px;">Pelibatan pendidik dan pelaku budaya dalam proses review, perhatian khusus pada konteks dan akurasi.</td></tr>
+        <tr><td style="padding:7px 12px;"><strong>Penggunaan AI tidak bertanggung jawab</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Konten tanpa verifikasi konteks budaya</span></td><td style="padding:7px 12px;">Peserta diberikan pemahaman bahwa AI adalah alat bantu, bukan sumber kebenaran otomatis. Informasi perlu diperiksa dan disesuaikan konteks.</td></tr>
+        <tr><td style="padding:7px 12px;"><strong>Program berhenti setelah Showcase</strong><br><span style="font-size:0.95rem;color:var(--medium-gray);">Aktivitas tidak berlanjut</span></td><td style="padding:7px 12px;">Karya tersimpan di Aksarahub.id, peserta terhubung via jejaring alumni, model kegiatan dapat dikembangkan kembali oleh sekolah/komunitas.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">17</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:10px;">
+      <div class="section-number accent-green" style="font-size:4.2rem;line-height:1;margin-bottom:4px;">2.13</div>
+      <h2>Keberlanjutan dan Replikasi Program</h2>
+    </div>
+    <p class="body-text" style="font-size:1.15rem;line-height:1.65;margin-bottom:14px;">Aksara Muda tidak dirancang sebagai inisiatif seremonial sesaat. Keberlanjutan dan perluasan dampak dibangun melalui 4 (empat) pilar strategis yang saling memperkuat:</p>
+    
+    <div class="sustainability-flow" style="display:grid;grid-template-columns:repeat(3, 1fr);gap:16px;margin-bottom:22px;">
+      <div class="sust-card" style="padding:22px 20px;">
+        <div class="sust-card-number" style="color:var(--blue);font-size:2.2rem;font-weight:800;margin-bottom:6px;">01</div>
+        <h4 style="color:var(--blue);font-size:1.3rem;margin-bottom:8px;font-weight:700;">Digital Archive</h4>
+        <p class="body-text-sm" style="font-size:1.08rem;line-height:1.6;margin:0;color:var(--dark-gray);">Karya peserta tersimpan permanen dan open-access di Galeri Aksarahub.id sebagai rujukan materi edukasi budaya publik.</p>
+      </div>
+      <div class="sust-card" style="padding:22px 20px;">
+        <div class="sust-card-number" style="color:var(--green);font-size:2.2rem;font-weight:800;margin-bottom:6px;">02</div>
+        <h4 style="color:var(--green);font-size:1.3rem;margin-bottom:8px;font-weight:700;">Youth Network</h4>
+        <p class="body-text-sm" style="font-size:1.08rem;line-height:1.6;margin:0;color:var(--dark-gray);">Membentuk Ikatan Alumni Aksara Muda sebagai duta literasi aktif yang menggerakkan proyek kolaborasi budaya berkelanjutan.</p>
+      </div>
+      <div class="sust-card" style="padding:22px 20px;">
+        <div class="sust-card-number" style="color:var(--orange);font-size:2.2rem;font-weight:800;margin-bottom:6px;">03</div>
+        <h4 style="color:var(--orange);font-size:1.3rem;margin-bottom:8px;font-weight:700;">School Program</h4>
+        <p class="body-text-sm" style="font-size:1.08rem;line-height:1.6;margin:0;color:var(--dark-gray);">Sekolah mitra mengintegrasikan modul Aksara Muda ke dalam ekstrakurikuler jurnalistik, mading sekolah, dan projek P5.</p>
+      </div>
+    </div>
+
+    <div class="role-box rb-green" style="padding:22px 24px;margin-bottom:22px;">
+      <h3 style="font-size:1.32rem;margin-bottom:8px;font-weight:700;color:var(--green);">04. Replikasi Model Pembelajaran</h3>
+      <p class="body-text" style="font-size:1.12rem;line-height:1.65;margin:0;">Model <strong>Learn &rarr; Explore &rarr; Create &rarr; Share</strong> didesain modular sehingga dapat diadaptasi ke konteks bahasa dan budaya daerah lain di Sulawesi Barat maupun Nusantara melalui kemitraan komunitas lokal dan platform teknologi yang adaptif.</p>
+    </div>
+
+    <div style="background:var(--off-white);border-radius:8px;padding:20px 22px;border:1px solid var(--light-gray);">
+      <div class="info-label" style="color:var(--charcoal);font-size:1.08rem;font-weight:700;letter-spacing:0.8px;margin-bottom:14px;text-align:center;">ROADMAP PENGEMBANGAN DAN DAMPAK PROGRAM (2027&ndash;2030)</div>
+      <div style="display:grid;grid-template-columns:repeat(4, 1fr);gap:14px;">
+        <div style="background:#fff;border-radius:6px;padding:16px 12px;border-top:3px solid var(--blue);text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+          <div style="font-size:0.98rem;font-weight:800;color:var(--blue);margin-bottom:6px;">FASE 1 (2027)</div>
+          <div style="font-size:1.12rem;font-weight:700;color:var(--charcoal);margin-bottom:6px;">Polman Pilot</div>
+          <div style="font-size:0.96rem;color:var(--dark-gray);line-height:1.46;">Inkubasi 100 siswa di 4 SMA/SMK Polewali Mandar</div>
+        </div>
+        <div style="background:#fff;border-radius:6px;padding:16px 12px;border-top:3px solid var(--green);text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+          <div style="font-size:0.98rem;font-weight:800;color:var(--green);margin-bottom:6px;">FASE 2 (2028)</div>
+          <div style="font-size:1.12rem;font-weight:700;color:var(--charcoal);margin-bottom:6px;">Ekspansi Sulbar</div>
+          <div style="font-size:0.96rem;color:var(--dark-gray);line-height:1.46;">Perluasan ke 6 kabupaten se-Sulawesi Barat</div>
+        </div>
+        <div style="background:#fff;border-radius:6px;padding:16px 12px;border-top:3px solid var(--orange);text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+          <div style="font-size:0.98rem;font-weight:800;color:var(--orange);margin-bottom:6px;">FASE 3 (2029)</div>
+          <div style="font-size:1.12rem;font-weight:700;color:var(--charcoal);margin-bottom:6px;">Replikasi Regional</div>
+          <div style="font-size:0.96rem;color:var(--dark-gray);line-height:1.46;">Adaptasi ke bahasa daerah lain di Pulau Sulawesi</div>
+        </div>
+        <div style="background:#fff;border-radius:6px;padding:16px 12px;border-top:3px solid var(--purple);text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+          <div style="font-size:0.98rem;font-weight:800;color:var(--purple);margin-bottom:6px;">FASE 4 (2030)</div>
+          <div style="font-size:1.12rem;font-weight:700;color:var(--charcoal);margin-bottom:6px;">Ekosistem Digital</div>
+          <div style="font-size:0.96rem;color:var(--dark-gray);line-height:1.46;">Jejaring nasional pelestarian budaya berbasis pemuda</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">18</div></div>
+</div>
+<div class="page section-divider page-break">
+  <div class="divider-content">
+    <div class="cover-color-bar">
+      <span style="background:var(--blue);"></span><span style="background:var(--red);"></span><span style="background:var(--yellow);"></span><span style="background:var(--green);"></span><span style="background:var(--purple);"></span>
+    </div>
+    <div class="section-number accent-purple" style="font-size:9rem;">3</div>
+    <h2 style="font-size:3.6rem;margin-top:var(--space-md);">Penutup</h2>
+    <p class="divider-desc">Kesimpulan dari seluruh rancangan program Aksara Muda: Mandar Edition beserta rekomendasi untuk memastikan keberlanjutan dan dampak yang optimal.</p>
+
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">19</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:12px;">
+      <div class="section-number accent-purple" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">3.1</div>
+      <h2>Kesimpulan</h2>
+    </div>
+    <p class="body-text" style="font-size:1.25rem;line-height:1.65;margin-bottom:12px;">Aksara Muda: Mandar Edition berangkat dari kebutuhan mendesak untuk menghadirkan ruang belajar yang lebih dekat dengan denyut kehidupan generasi muda. Di tengah pesatnya perkembangan teknologi digital dan kecerdasan buatan (AI), generasi muda membutuhkan kapasitas adaptasi yang kokoh tanpa tercerabut dari akar lingkungan sosial dan identitas kultural daerahnya.</p>
+    <p class="body-text" style="font-size:1.25rem;line-height:1.65;margin-bottom:14px;">Melalui inisiatif ini, peserta tidak hanya diperkenalkan kembali kepada bahasa dan tradisi lisan leluhur mereka, melainkan diberi mandat dan kedaulatan untuk mengeksplorasi, menginterpretasikan ulang, serta mengekspresikannya melalui media digital modern. Program ini memadukan literasi budaya, kecakapan teknologi, dan etika intelektual melalui pendekatan terpadu <strong>Learn &rarr; Explore &rarr; Create &rarr; Share.</strong></p>
+    <div class="highlight-quote" style="padding:16px 22px;font-size:1.22rem;line-height:1.65;margin:16px 0;">
+      Aksara Muda mendorong generasi muda untuk tidak hanya bertanya: <em>"Bagaimana teknologi dapat digunakan?"</em> &mdash; tetapi juga: <em>"Untuk siapa teknologi digunakan, dalam konteks apa, dan bagaimana inovasi digital dapat membantu kita tetap terhubung secara bermakna dengan komunitas kita?"</em>
+    </div>
+    <p class="body-text" style="font-size:1.25rem;line-height:1.65;margin-top:12px;">Pada akhirnya, generasi muda diharapkan tidak lagi sekadar menjadi konsumen teknologi yang pasif, melainkan bertransformasi menjadi kreator berdaya yang membawakan narasi, bahasa, dan keluhuran budaya Mandar ke gelanggang digital nasional hingga internasional.</p>
+    <hr class="divider-line" style="margin:18px 0;">
+    <div class="section-header" style="margin-top:14px;margin-bottom:10px;">
+      <div class="section-number accent-purple" style="font-size:4.5rem;line-height:1;margin-bottom:6px;">3.2</div>
+      <h2>Rekomendasi</h2>
+    </div>
+    <ul class="numbered-list nl-purple" style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
+      <li><span class="body-text" style="font-size:1.18rem;line-height:1.6;"><strong>Sekolah dan Pendidik:</strong> Diharapkan dapat melembagakan ruang berkarya bagi peserta untuk melanjutkan kreasi berbasis bahasa, budaya lokal, dan teknologi setelah periode program berakhir.</span></li>
+      <li><span class="body-text" style="font-size:1.18rem;line-height:1.6;"><strong>Pelaku Budaya dan Tokoh Adat:</strong> Diharapkan terus terlibat aktif dalam pendampingan agar digitalisasi dan ekspresi kreatif generasi muda senantiasa berakar pada konteks faktual dan etika kesopanan adat.</span></li>
+      <li><span class="body-text" style="font-size:1.18rem;line-height:1.6;"><strong>Mitra Teknologi:</strong> Diharapkan konsisten memelihara infrastruktur platform terbuka dan repositori karya agar portofolio budaya pemuda dapat diakses permanen lintas generasi.</span></li>
+      <li><span class="body-text" style="font-size:1.18rem;line-height:1.6;"><strong>Pemerintah Daerah (Disdikbud &amp; Diskominfo):</strong> Diharapkan membuka ruang sinergi lanjutan melalui adopsi karya pemuda ke kanal informasi publik daerah serta fasilitasi agenda kebudayaan berkala.</span></li>
+      <li><span class="body-text" style="font-size:1.18rem;line-height:1.6;"><strong>Komunitas Kepemudaan:</strong> Diharapkan mengadaptasi modul pembelajaran Aksara Muda ke wilayah atau bahasa daerah lain di Pulau Sulawesi sebagai model gerakan literasi berbasis generasi muda.</span></li>
+    </ul>
+
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">20</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:8px;">
+      <h2>Daftar Pustaka</h2>
+    </div>
+    <p class="body-text" style="font-size:0.98rem;line-height:1.5;margin-bottom:8px;">Dokumen kebijakan resmi, instrumen perundang-undangan, dokumen perencanaan daerah, serta literatur rujukan dalam penyusunan proposal program:</p>
+    <ul class="numbered-list nl-teal daftar-pustaka-list" style="display:flex;flex-direction:column;gap:0;margin-top:4px;font-size:0.94rem;line-height:1.42;">
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Republik Indonesia. (2017). <em>Undang-Undang Republik Indonesia Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan</em>. Lembaran Negara Republik Indonesia Tahun 2017 Nomor 99. Jakarta: Sekretariat Negara.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Cabinet Office, Government of Japan &amp; Kementerian Pemuda dan Olahraga Republik Indonesia. (2024). <em>The Ship for Southeast Asian and Japanese Youth Program (SSEAYP) — Discussion Program Guidelines: Quality Education, Digital Society and AI</em>. Tokyo &amp; Jakarta.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Pemerintah Kabupaten Polewali Mandar. (2023). <em>Rencana Pembangunan Daerah (RPD) Kabupaten Polewali Mandar Tahun 2024–2026</em>. Polewali: Badan Perencanaan Pembangunan, Penelitian dan Pengembangan Daerah (Bappeda Litbang) Kabupaten Polewali Mandar.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Pemerintah Kabupaten Polewali Mandar. (2021). <em>Dokumen Pokok Pikiran Kebudayaan Daerah (PPKD) Kabupaten Polewali Mandar</em>. Polewali: Dinas Pendidikan dan Kebudayaan Kabupaten Polewali Mandar.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Dinas Pendidikan dan Kebudayaan Kabupaten Polewali Mandar. (2024). <em>Rencana Strategis (Renstra) Dinas Pendidikan dan Kebudayaan Kab. Polewali Mandar</em>. Fokus: Muatan Lokal Bahasa Mandar &amp; Karakter Budaya.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar. (2024). <em>Rencana Strategis (Renstra) Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar</em>. Fokus: Literasi Digital &amp; Konten Publik Daerah.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Badan Pusat Statistik Kabupaten Polewali Mandar. (2024). <em>Kabupaten Polewali Mandar Dalam Angka 2024</em>. BPS Kab. Polewali Mandar.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Balai Bahasa Provinsi Sulawesi Selatan, Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek. (2023). <em>Panduan Revitalisasi Bahasa Daerah di Wilayah Sulawesi Selatan dan Sulawesi Barat</em>. Makassar: Balai Bahasa Provinsi Sulawesi Selatan.</span></li>
+      <li style="padding:5px 0;"><span class="body-text" style="font-size:0.94rem;line-height:1.42;">Aksarahub.id. (2026). <em>Arsitektur Platform dan Roadmap Ekosistem Pelestarian Budaya Digital Generasi Muda</em>. Dokumen Teknis &amp; Inisiatif Sosial Mandiri Aksarahub.id.</span></li>
+    </ul>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">21</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:var(--space-md);">
+      <h2>Lampiran 1: Rancangan Alur Program</h2>
+    </div>
+    <p class="body-text" style="margin-bottom:var(--space-md);">Rancangan alur pedagogis dan metodologis program <strong>Aksara Muda: Mandar Edition</strong> terbagi ke dalam 4 (empat) tahapan utama yang terintegrasi secara sistematis selama 3 bulan pelaksanaan:</p>
+    
+    <div class="impact-flow" style="margin-bottom:20px;">
+      <div class="impact-flow-step ifs-input" style="max-width:100%;text-align:left;padding:18px 22px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+          <h4 style="font-size:1.28rem;color:var(--charcoal);margin:0;">Tahap 1: Mapping &amp; Collaboration</h4>
+          <span style="font-size:0.92rem;font-weight:700;color:var(--blue);background:var(--blue-light);padding:3px 10px;border-radius:4px;">Bulan ke-1 (Maret 2027)</span>
+        </div>
+        <p class="body-text-sm" style="color:var(--dark-gray);font-size:1.05rem;line-height:1.6;margin:0;">Konsolidasi pemangku kepentingan (Diskominfo Polman &amp; Aksarahub.id), pemetaan kebutuhan siswa SMA/SMK di Polewali Mandar, penyusunan kurikulum modular, penyiapan kelas digital di portal Aksarahub.id, serta sosialisasi dan seleksi terbuka bagi 100 calon peserta.</p>
+      </div>
+      <div class="impact-flow-arrow" style="font-size:1.4rem;margin:8px auto;">&darr;</div>
+      
+      <div class="impact-flow-step ifs-activity" style="max-width:100%;text-align:left;padding:18px 22px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+          <h4 style="font-size:1.28rem;color:var(--charcoal);margin:0;">Tahap 2: Learning &amp; Exploration</h4>
+          <span style="font-size:0.92rem;font-weight:700;color:var(--green);background:var(--green-light);padding:3px 10px;border-radius:4px;">Bulan ke-2 (April 2027)</span>
+        </div>
+        <p class="body-text-sm" style="color:var(--dark-gray);font-size:1.05rem;line-height:1.6;margin:0;">Pelaksanaan pembelajaran tatap muka dan mandiri: Kelas Dasar Bahasa Mandar (aksara &amp; kosakata harian), Kelas Kebudayaan &amp; Nilai Kearifan Lokal Mandar, Kelas Kreativitas Konten Digital, serta sesi <em>Project Ideation</em> di mana peserta merumuskan gagasan karya berbasis budaya lokal.</p>
+      </div>
+      <div class="impact-flow-arrow" style="font-size:1.4rem;margin:8px auto;">&darr;</div>
+      
+      <div class="impact-flow-step ifs-output" style="max-width:100%;text-align:left;padding:18px 22px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+          <h4 style="font-size:1.28rem;color:var(--charcoal);margin:0;">Tahap 3: Creation &amp; Expression</h4>
+          <span style="font-size:0.92rem;font-weight:700;color:var(--orange);background:var(--yellow-light);padding:3px 10px;border-radius:4px;">Bulan ke-3 (Mei 2027)</span>
+        </div>
+        <p class="body-text-sm" style="color:var(--dark-gray);font-size:1.05rem;line-height:1.6;margin:0;">Workshop produksi intensif karya digital budaya Mandar terbagi dalam 2 fokus output utama (<strong>Gambar</strong> dan <strong>Video</strong>). Dilanjutkan pendampingan intensif mentor (Mentoring I, II, dan III) untuk pematangan teknis visual, penyelarasan konteks budaya, dan penerapan prinsip AI beretika.</p>
+      </div>
+      <div class="impact-flow-arrow" style="font-size:1.4rem;margin:8px auto;">&darr;</div>
+      
+      <div class="impact-flow-step ifs-outcome" style="max-width:100%;text-align:left;padding:18px 22px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+          <h4 style="font-size:1.28rem;color:var(--charcoal);margin:0;">Tahap 4: Mentoring, Publication &amp; Sustainability</h4>
+          <span style="font-size:0.92rem;font-weight:700;color:var(--purple);background:var(--purple-light);padding:3px 10px;border-radius:4px;">Akhir Mei 2027 &amp; Berkelanjutan</span>
+        </div>
+        <p class="body-text-sm" style="color:var(--dark-gray);font-size:1.05rem;line-height:1.6;margin:0;">Kurasi karya final oleh tim fasilitator, penerbitan sertifikat kompetensi, pameran publik <em>Aksara Muda Showcase</em> di Polewali Mandar, diseminasi digital lintas platform (Aksarahub.id &amp; kanal Pemda), serta aktivasi komunitas alumni kreator muda penjaga budaya Mandar.</p>
+      </div>
+    </div>
+
+    <div class="info-card al-blue" style="padding:18px 22px;margin-top:16px;">
+      <div class="info-label" style="color:var(--blue);font-size:1.05rem;margin-bottom:4px;">Catatan Alur Pelaksanaan</div>
+      <div style="font-size:1.05rem;color:var(--dark-gray);line-height:1.6;">
+        Setiap peserta bergerak melalui siklus <strong>Learn &rarr; Explore &rarr; Create &rarr; Share</strong>, memastikan bahwa penguasaan teknologi digital berjalan selaras dengan pemahaman nilai luhur adat dan bahasa Mandar.
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">22</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:var(--space-md);">
+      <h2>Lampiran 2: Contoh Bentuk Karya Peserta (Gambar &amp; Video)</h2>
+    </div>
+    <p class="body-text" style="margin-bottom:var(--space-md);">Seluruh karya akhir peserta berfokus secara eksklusif pada 2 (dua) kategori output digital utama yang dapat diakses, dinikmati, dan disebarluaskan secara luas:</p>
+    
+    <div class="benefit-grid" style="grid-template-columns:1fr 1fr;gap:var(--space-md);margin-bottom:var(--space-md);">
+      <!-- KATEGORI GAMBAR -->
+      <div class="benefit-card bc-green" style="padding:16px 18px;">
+        <h4 style="display:flex;align-items:center;font-size:1.25rem;color:var(--green);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg> Kategori Gambar (Visual &amp; Infografis)</h4>
+        <p class="body-text-sm" style="margin-top:6px;color:var(--medium-gray);line-height:1.5;">Karya visual statis digital yang menggabungkan estetika desain modern dengan substansi kearifan lokal Mandar:</p>
+        <ul class="numbered-list nl-green" style="margin-top:10px;font-size:1rem;line-height:1.6;">
+          <li><div><strong>Poster Edukasi &amp; Infografis:</strong> Visualisasi kosakata Bahasa Mandar, pedoman adab kesopanan lokal (<em>siri'</em>), dan makna falsafah hidup Mandar.</div></li>
+          <li><div><strong>Foto Cerita (Photo Story):</strong> Seri 3&ndash;5 foto naratif yang mendokumentasikan objek warisan budaya, tradisi pelaut Sandeq, dan tenun Sa'be Mandar.</div></li>
+          <li><div><strong>Ilustrasi Digital &amp; Tipografi Aksara:</strong> Desain grafis kontemporer yang mengeksplorasi keindahan aksara Lontara Mandar dan folklor lokal.</div></li>
+        </ul>
+        <div style="margin-top:10px;padding:8px 12px;background:var(--off-white);border-radius:6px;font-size:0.9rem;color:var(--dark-gray);border-left:3px solid var(--green);">
+          <strong>Spesifikasi Teknis:</strong> Format PNG/JPG, resolusi minimal 1080&times;1080 px (1:1) atau 1080&times;1350 px (4:5), memuat identitas peserta &amp; teks Mandar.
+        </div>
+      </div>
+
+      <!-- KATEGORI VIDEO -->
+      <div class="benefit-card bc-blue" style="padding:16px 18px;">
+        <h4 style="display:flex;align-items:center;font-size:1.25rem;color:var(--blue);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;display:inline-block;"><rect width="18" height="14" x="2" y="5" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="var(--blue)"/></svg> Kategori Video (Dokumenter &amp; Video Kreatif)</h4>
+        <p class="body-text-sm" style="margin-top:6px;color:var(--medium-gray);line-height:1.5;">Karya audio-visual dinamis yang mengangkat narasi budaya lokal dalam gaya penyampaian komunikatif bagi pemuda:</p>
+        <ul class="numbered-list" style="margin-top:10px;font-size:1rem;line-height:1.6;">
+          <li><div><strong>Video Dokumenter Mikro (1&ndash;3 Menit):</strong> Liputan tematik mendalam seputar maritim Mandar, ritual Sayyang Pattudu, kuliner khas Jipang, atau profil budayawan.</div></li>
+          <li><div><strong>Reels / TikTok Edukasi (Vertikal 9:16):</strong> Konten kreatif pendek berdurasi 30&ndash;60 detik mengenai pelafalan bahasa, kosakata gaul Mandar, dan kuis interaktif.</div></li>
+          <li><div><strong>Wawancara Naratif Tetua / Tokoh Adat:</strong> Rekaman percakapan bermakna bersama penutur asli untuk mendokumentasikan memori kolektif lokal.</div></li>
+        </ul>
+        <div style="margin-top:10px;padding:8px 12px;background:var(--off-white);border-radius:6px;font-size:0.9rem;color:var(--dark-gray);border-left:3px solid var(--blue);">
+          <strong>Spesifikasi Teknis:</strong> Format MP4, resolusi Full HD 1080p, audio jernih, wajib dilengkapi teks/subtitle dwibahasa (Mandar &amp; Bahasa Indonesia).
+        </div>
+      </div>
+    </div>
+
+    <!-- PREVIEW ARTIFACT IMAGES -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:var(--space-xs);">
+      <div class="doc-photo-box">
+        <img src="images/a1_instagram_aksarahub.png" alt="Diseminasi Kategori Gambar Aksarahub" style="width:100%;height:auto;display:block;">
+        <span class="fig-caption"><strong>Gambar 4.</strong> Diseminasi infografis edukasi dan poster visual bahasa Mandar di media sosial Aksarahub.id.</span>
+      </div>
+      <div class="doc-photo-box">
+        <img src="images/a1_tiktok_aksarahub.png" alt="Diseminasi Kategori Video Aksarahub" style="width:100%;height:auto;display:block;">
+        <span class="fig-caption"><strong>Gambar 5.</strong> Format video kreatif audio-visual di kanal digital generasi muda untuk jangkauan viralitas positif.</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">23</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:var(--space-md);">
+      <h2>Lampiran 3: Rubrik Penilaian dan Kurasi Karya</h2>
+    </div>
+    <p class="body-text" style="margin-bottom:var(--space-md);">Setiap karya peserta (baik kategori <strong>Gambar</strong> maupun <strong>Video</strong>) dinilai dan dikurasi secara objektif oleh Dewan Kurator menggunakan rubrik penilaian standar berikut:</p>
+    
+    <span class="tbl-caption" style="font-size:1.05rem;margin-bottom:8px;display:block;"><strong>Tabel 6.</strong> Rubrik Penilaian dan Kurasi Karya Peserta Program Aksara Muda.</span>
+    <table class="evidence-table" style="font-size:1.04rem;line-height:1.55;margin-bottom:20px;">
+      <thead>
+        <tr>
+          <th style="width:25%;padding:10px 14px;">Dimensi Penilaian</th>
+          <th style="width:10%;text-align:center;padding:10px 14px;">Bobot</th>
+          <th style="width:40%;padding:10px 14px;">Indikator Kinerja &amp; Capaian</th>
+          <th style="width:25%;padding:10px 14px;">Standar Keunggulan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:9px 14px;"><strong>Relevansi Nilai Budaya</strong></td>
+          <td style="text-align:center;font-weight:700;color:var(--blue);padding:9px 14px;">25%</td>
+          <td style="padding:9px 14px;">Kesesuaian substansi karya dengan nilai kearifan lokal, sejarah, atau falsafah hidup Mandar.</td>
+          <td style="padding:9px 14px;">Memuat pesan filosofis budaya yang mendalam dan kontekstual.</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 14px;"><strong>Akurasi Bahasa Mandar</strong></td>
+          <td style="text-align:center;font-weight:700;color:var(--blue);padding:9px 14px;">20%</td>
+          <td style="padding:9px 14px;">Kebenaran penulisan aksara Lontara Mandar, ejaan, tata bahasa, dan pelafalan lisan.</td>
+          <td style="padding:9px 14px;">Tervalidasi sesuai kaidah bahasa dan diverifikasi penutur asli.</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 14px;"><strong>Kreativitas &amp; Orisinalitas</strong></td>
+          <td style="text-align:center;font-weight:700;color:var(--blue);padding:9px 14px;">20%</td>
+          <td style="padding:9px 14px;">Kebaruan ide, sudut pandang (angle) unik, dan inovasi dalam membawakan narasi tradisi.</td>
+          <td style="padding:9px 14px;">Karya orisinal, segar, dan tidak menjiplak template umum.</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 14px;"><strong>Kualitas Teknis &amp; Estetika</strong></td>
+          <td style="text-align:center;font-weight:700;color:var(--blue);padding:9px 14px;">15%</td>
+          <td style="padding:9px 14px;">Komposisi visual, pemilihan tipografi, kualitas warna, kejernihan audio, dan ritme penyuntingan.</td>
+          <td style="padding:9px 14px;">Memenuhi standar teknis resolusi tinggi dan enak dinikmati.</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 14px;"><strong>Storytelling &amp; Komunikasi</strong></td>
+          <td style="text-align:center;font-weight:700;color:var(--blue);padding:9px 14px;">10%</td>
+          <td style="padding:9px 14px;">Kejelasan alur cerita, daya pikat emosional, dan kemudahan pemahaman bagi audiens muda.</td>
+          <td style="padding:9px 14px;">Mampu menggerakkan simpati dan kebanggaan budaya audiens.</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 14px;"><strong>Etika Digital &amp; Refleksi</strong></td>
+          <td style="text-align:center;font-weight:700;color:var(--blue);padding:9px 14px;">10%</td>
+          <td style="padding:9px 14px;">Kejujuran pemanfaatan alat bantu AI, orisinalitas aset, dan kepatuhan norma kesopanan digital.</td>
+          <td style="padding:9px 14px;">Menyertakan deklarasi alat &amp; bebas dari pelanggaran hak cipta.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+      <div class="info-card al-green" style="padding:18px 20px;">
+        <div class="info-label" style="color:var(--green);font-size:1.05rem;margin-bottom:6px;">Dewan Kurator &amp; Penilai</div>
+        <p style="font-size:1.04rem;color:var(--dark-gray);line-height:1.6;margin:0;">
+          Terdiri dari 3 unsur independen: <strong>Fasilitator Budaya Mandar</strong> (aspek substansi adat), <strong>Tim Mentor Kreatif Aksarahub.id</strong> (aspek estetika &amp; teknologi), serta <strong>Perwakilan Diskominfo Polman</strong> (aspek literasi digital daerah).
+        </p>
+      </div>
+      <div class="info-card al-purple" style="padding:18px 20px;">
+        <div class="info-label" style="color:var(--purple);font-size:1.05rem;margin-bottom:6px;">Kategori Apresiasi Karya</div>
+        <p style="font-size:1.04rem;color:var(--dark-gray);line-height:1.6;margin:0;">
+          Karya dengan nilai &ge; 85 mendapatkan penghargaan: <strong>Karya Edukasi Terbaik</strong>, <strong>Karya Visual Terinovatif</strong>, <strong>Video Narasi Terpilih</strong>, serta hak tayang permanen di portal utama Aksarahub.id dan media daerah.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">24</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:12px;">
+      <h2>Lampiran 4: Prinsip Penggunaan Teknologi dan AI Beretika</h2>
+    </div>
+    <p class="body-text" style="font-size:1.15rem;line-height:1.65;margin-bottom:14px;">Program <strong>Aksara Muda: Mandar Edition</strong> memposisikan Artificial Intelligence (AI) dan teknologi digital sebagai instrumen amplifikasi kreativitas pemuda, bukan pengganti pemikiran kritis ataupun komersialisasi identitas lokal. Prinsip utama yang diwajibkan meliputi:</p>
+    
+    <div style="display:flex;flex-direction:column;gap:15px;margin-bottom:18px;">
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--blue);border-radius:var(--radius-sm);padding:15px 18px;">
+        <h4 style="font-size:1.2rem;color:var(--blue);margin-bottom:6px;font-weight:700;">1. Human-in-the-Loop &amp; Orisinalitas Pemikiran</h4>
+        <p style="font-size:1.06rem;color:var(--dark-gray);line-height:1.6;margin:0;">Alat bantu kecerdasan buatan (seperti LLM atau text-to-image) hanya boleh digunakan untuk eksplorasi ide awal, pemetaan struktur kalimat, atau penyempurnaan komposisi. Substansi cerita, sudut pandang personal, dan jiwa karya harus murni berasal dari pemikiran dan penghayatan peserta sendiri.</p>
+      </div>
+
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--green);border-radius:var(--radius-sm);padding:15px 18px;">
+        <h4 style="font-size:1.2rem;color:var(--green);margin-bottom:6px;font-weight:700;">2. Verifikasi Faktual &amp; Validasi Sumber Sahih</h4>
+        <p style="font-size:1.06rem;color:var(--dark-gray);line-height:1.6;margin:0;">Peserta dilarang keras menganggap luaran teks AI sebagai kebenaran mutlak tanpa verifikasi. Setiap informasi sejarah, kosakata bahasa Mandar, nama tokoh, dan adat istiadat wajib dikonfirmasi silang ke kamus digital Aksarahub.id, literatur resmi, atau narasumber budayawan lokal.</p>
+      </div>
+
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--orange);border-radius:var(--radius-sm);padding:15px 18px;">
+        <h4 style="font-size:1.2rem;color:var(--orange);margin-bottom:6px;font-weight:700;">3. Transparansi &amp; Deklarasi Alat Digital</h4>
+        <p style="font-size:1.06rem;color:var(--dark-gray);line-height:1.6;margin:0;">Peserta wajib mencantumkan deklarasi pemanfaatan teknologi digital pada deskripsi karya akhir (misal: perangkat lunak desain grafis, aplikasi editing video, atau alat generatif yang digunakan). Kejujuran intelektual merupakan tolok ukur utama integritas peserta.</p>
+      </div>
+
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--purple);border-radius:var(--radius-sm);padding:15px 18px;">
+        <h4 style="font-size:1.2rem;color:var(--purple);margin-bottom:6px;font-weight:700;">4. Penghormatan Hak Cipta &amp; Warisan Komunal Lokal</h4>
+        <p style="font-size:1.06rem;color:var(--dark-gray);line-height:1.6;margin:0;">Penggunaan musik latar, elemen visual, dan cuplikan audio harus berlisensi bebas royalti (creative commons) atau karya mandiri. Motif tenun Sa'be dan ritual adat Mandar harus ditampilkan secara terhormat sesuai etika kesopanan adat tanpa distorsi negatif.</p>
+      </div>
+
+      <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--red);border-radius:var(--radius-sm);padding:15px 18px;">
+        <h4 style="font-size:1.2rem;color:var(--red);margin-bottom:6px;font-weight:700;">5. Perlindungan Privasi &amp; Internet Berkeadaban</h4>
+        <p style="font-size:1.06rem;color:var(--dark-gray);line-height:1.6;margin:0;">Dalam proses perekaman wawancara dan fotografi, peserta wajib meminta izin (informed consent) dari tetua atau subjek dokumentasi. Karya yang dihasilkan tidak boleh memuat ujaran kebencian, diskriminasi, maupun pelanggaran privasi perseorangan.</p>
+      </div>
+    </div>
+
+    <div class="highlight-quote" style="border-left-color:var(--teal);margin-top:18px;padding:16px 22px;font-size:1.15rem;line-height:1.65;">
+      &ldquo;Teknologi dan AI adalah kanvas dan kuas modern; jiwa dan filosofi yang terkandung di dalamnya tetaplah keluhuran budaya Mandar.&rdquo;
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">25</div></div>
+</div>
+<div class="page page-break">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:12px;">
+      <h2>Lampiran 5: Kerangka Logika Program (Logframe)</h2>
+    </div>
+    <p class="body-text" style="margin-bottom:6px;font-size:1.15rem;">Matriks Kerangka Logika (<em>Logical Framework Matrix</em>) yang merangkum hierarki tujuan, indikator capaian, alat verifikasi, dan asumsi kritis pelaksanaan program:</p>
+    
+    <span class="tbl-caption" style="font-size:1.05rem;margin-bottom:8px;display:block;"><strong>Tabel 7.</strong> Matriks Kerangka Logika (Logical Framework Matrix) Program Aksara Muda.</span>
+    <table class="evidence-table" style="font-size:0.96rem;line-height:1.48;margin-bottom:14px;">
+      <thead>
+        <tr>
+          <th style="width:18%;padding:7px 10px;">Tingkat Hasil</th>
+          <th style="width:32%;padding:7px 10px;">Indikator Kinerja (KPIs)</th>
+          <th style="width:25%;padding:7px 10px;">Sumber Verifikasi</th>
+          <th style="width:25%;padding:7px 10px;">Asumsi &amp; Mitigasi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:7px 10px;"><strong>Impact (Dampak Panjang)</strong></td>
+          <td style="padding:7px 10px;">Generasi muda Polman memiliki kebanggaan identitas budaya dan kecakapan digital tangguh mencegah kepunahan bahasa.</td>
+          <td style="padding:7px 10px;">Survei persepsi pemuda pascaprogram; partisipasi pemuda pada agenda budaya daerah.</td>
+          <td style="padding:7px 10px;"><strong>Asumsi:</strong> Dukungan berkelanjutan Pemkab Polman dan sekolah terhadap muatan lokal.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;"><strong>Outcome (Hasil Antara)</strong></td>
+          <td style="padding:7px 10px;">100 siswa mengalami peningkatan kompetensi bahasa Mandar (&ge;75%) dan memproduksi karya digital bermutu.</td>
+          <td style="padding:7px 10px;">Komparasi <em>pre-test</em> &amp; <em>post-test</em>; analitik jangkauan karya digital (&gt;15.000 tayangan).</td>
+          <td style="padding:7px 10px;"><strong>Asumsi:</strong> Peserta disiplin mengikuti rangkaian inkubasi Maret&ndash;Mei 2027.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;"><strong>Outputs (Keluaran)</strong></td>
+          <td style="padding:7px 10px;">1. Terlatihnya 100 siswa.<br>2. &ge;50 karya digital terkurasi.<br>3. Pameran fisik &amp; Global Exchange SSEAYP.<br>4. Integrasi Aksarahub &amp; rekognisi P5.</td>
+          <td style="padding:7px 10px;">Database registrasi; galeri digital portofolio; dokumentasi acara <em>Showcase</em>; e-sertifikat kelulusan.</td>
+          <td style="padding:7px 10px;"><strong>Mitigasi:</strong> Pendampingan intensif mentor bagi peserta yang terkendala teknis perangkat.</td>
+        </tr>
+        <tr>
+          <td style="padding:7px 10px;"><strong>Activities (Aktivitas)</strong></td>
+          <td style="padding:7px 10px;">Pelaksanaan 4 Tahap program (Mapping, Learning, Creation, Publication) tepat waktu selama 3 bulan.</td>
+          <td style="padding:7px 10px;">Notula koordinasi mitra; modul kurikulum; absensi kehadiran kelas; laporan pertanggungjawaban RAB.</td>
+          <td style="padding:7px 10px;"><strong>Mitigasi:</strong> Model pembelajaran hybrid (tatap muka &amp; modular via Aksarahub.id).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="info-card al-green" style="padding:14px 18px;margin-bottom:14px;">
+      <div class="info-label" style="color:var(--green);font-size:0.98rem;margin-bottom:4px;">Keselarasan dengan Nilai SSEAYP</div>
+      <p style="font-size:1rem;color:var(--dark-gray);line-height:1.55;margin:0;">
+        Logframe ini mengadopsi standar <em>Results-Based Management</em> yang merefleksikan pilar kepemimpinan pemuda, dampak sosial nyata bagi masyarakat lokal, dan kolaborasi multipihak yang berkesinambungan.
+      </p>
+    </div>
+
+    <!-- DOKUMENTASI MEDIA PUBLIKASI KEGIATAN -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+      <div class="doc-photo-box" style="margin:0;border:1px solid var(--light-gray);border-radius:4px;overflow:hidden;background:#fff;">
+        <img src="images/berita_sman17_goes_to_school.png" alt="Publikasi Berita Kegiatan" style="width:100%;max-height:120px;object-fit:cover;display:block;">
+        <span class="fig-caption" style="font-size:0.95rem;"><strong>Gambar 6.</strong> Liputan media berita resmi inisiatif edukasi kebudayaan generasi muda.</span>
+      </div>
+      <div class="doc-photo-box" style="margin:0;border:1px solid var(--light-gray);border-radius:4px;overflow:hidden;background:#fff;">
+        <img src="images/berita_museum_la_galigo.png" alt="Publikasi Media Kolaborasi" style="width:100%;max-height:120px;object-fit:cover;display:block;">
+        <span class="fig-caption" style="font-size:0.95rem;"><strong>Gambar 7.</strong> Liputan media sinergi pemajuan warisan budaya dan literasi digital daerah.</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">26</div></div>
+</div>
+<div class="page">
+  
+  <div class="content-section">
+    <div class="section-header" style="margin-bottom:var(--space-md);">
+      <h2>Lampiran 6: Rekomendasi Mitra Pendukung</h2>
+    </div>
+    <p class="body-text" style="margin-bottom:var(--space-md);">Program <strong>Aksara Muda: Mandar Edition</strong> didukung secara resmi oleh institusi mitra strategis yang menjamin kesiapan teknologi digital, legalitas satuan pendidikan SMA/SMK, dan integrasi kebijakan daerah:</p>
+    
+    <!-- MITRA 1: AKSARAHUB.ID -->
+    <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--green);border-radius:var(--radius-sm);padding:16px 20px;margin-bottom:var(--space-md);">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px;">
+        <div style="width:110px;height:52px;border-radius:6px;background:var(--white);border:1px solid var(--lighter-gray);display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:4px 8px;">
+          <img src="images/logo_aksarahub.png" alt="Aksarahub.id" style="max-width:100%;max-height:100%;object-fit:contain;">
+        </div>
+        <div>
+          <div style="font-size:0.88rem;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;color:var(--green);margin-bottom:2px;">Mitra 1 &bull; Platform Digital &amp; Teknologi Pembelajaran</div>
+          <div style="font-size:1.4rem;font-weight:800;color:var(--charcoal);">Aksarahub.id</div>
+        </div>
+      </div>
+      <div style="font-size:1.06rem;color:var(--dark-gray);line-height:1.65;">
+        <p style="margin-bottom:6px;"><strong>Bentuk Dukungan &amp; Komitmen Kemitraan:</strong></p>
+        <ul class="numbered-list nl-green" style="margin-top:6px;font-size:1.04rem;line-height:1.6;display:flex;flex-direction:column;gap:6px;">
+          <li><div>Menyediakan infrastruktur platform pembelajaran <em>asynchronous</em>, manajemen kurikulum digital, dan portofolio bagi 100 peserta siswa SMA/SMK.</div></li>
+          <li><div>Memfasilitasi penayangan, kurasi, dan pengarsipan permanen karya <strong>Gambar</strong> dan <strong>Video</strong> budaya Mandar di kanal <em>Galery Aksara</em>.</div></li>
+          <li><div>Menyediakan pendampingan teknis mentor konten kreatif, pemanfaatan AI secara etis, dan penerbitan e-certificate resmi bagi peserta.</div></li>
+        </ul>
+        <div style="background:var(--off-white);border-radius:6px;padding:10px 14px;margin-top:12px;font-size:0.98rem;line-height:1.55;font-style:italic;color:var(--medium-gray);border-left:3px solid var(--green);">
+          &ldquo;Aksarahub.id berkomitmen penuh mendukung pelaksanaan Aksara Muda: Mandar Edition sebagai wujud dedikasi kami dalam memfasilitasi generasi muda melestarikan bahasa dan kebudayaan lokal melalui pemanfaatan teknologi digital terpadu.&rdquo;
+        </div>
+      </div>
+    </div>
+
+    <!-- MITRA 2: DINAS KOMUNIKASI, INFORMATIKA, STATISTIK DAN PERSANDIAN KABUPATEN POLEWALI MANDAR -->
+    <div style="background:var(--white);border:1px solid var(--light-gray);border-left:4px solid var(--blue);border-radius:var(--radius-sm);padding:16px 20px;">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px;">
+        <div style="width:110px;height:52px;border-radius:6px;background:var(--white);border:1px solid var(--lighter-gray);display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:2px 8px;">
+          <img src="images/logo_kominfo_polman.png" alt="Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar" style="max-width:100%;max-height:100%;object-fit:contain;">
+        </div>
+        <div>
+          <div style="font-size:0.88rem;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;color:var(--blue);margin-bottom:2px;">Mitra 2 &bull; Pemerintah Daerah &amp; Pembina Satuan Pendidikan</div>
+          <div style="font-size:1.1rem;font-weight:800;color:var(--charcoal);line-height:1.3;">Cabang Dinas Pendidikan Wil. I Sulbar &amp; Diskominfo-SP Polman</div>
+        </div>
+      </div>
+      <div style="font-size:1.06rem;color:var(--dark-gray);line-height:1.65;">
+        <p style="margin-bottom:6px;"><strong>Bentuk Dukungan &amp; Komitmen Kemitraan:</strong></p>
+        <ul class="numbered-list" style="margin-top:6px;font-size:1.04rem;line-height:1.6;display:flex;flex-direction:column;gap:6px;">
+          <li><div>Legitimasi perizinan dan integrasi program dengan Projek Penguatan Profil Pelajar Pancasila (P5) Kurikulum Merdeka serta pembinaan talenta digital muda.</div></li>
+          <li><div>Fasilitasi publikasi dan diseminasi karya terbaik peserta (kategori <strong>Gambar</strong> dan <strong>Video</strong>) melalui jaringan media komunikasi publik pemerintah daerah.</div></li>
+          <li><div>Dukungan koordinasi kelembagaan daerah dan sarana teknis kegiatan lokakarya maupun acara puncak pameran karya (Showcase).</div></li>
+        </ul>
+        <div style="background:var(--off-white);border-radius:6px;padding:10px 14px;margin-top:12px;font-size:0.98rem;line-height:1.55;font-style:italic;color:var(--medium-gray);border-left:3px solid var(--blue);">
+          &ldquo;Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Polewali Mandar memberikan rekomendasi penuh terhadap inisiatif Aksara Muda: Mandar Edition dalam memberdayakan pemuda daerah agar cakap digital dan bangga atas identitas budaya Mandar.&rdquo;
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer" style="justify-content: flex-end;"><div class="page-footer-right">27</div></div>
+</div>
+</div>
+</body>
+</html>

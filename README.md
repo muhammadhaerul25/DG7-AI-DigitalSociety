@@ -59,10 +59,10 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `Guide - Paper 1 Review Comprehensive Explanation.md` & `.pdf` — Plain-English study guide explaining Habuka & Socol de la Osa (2025), all 3 slides, HAIP/HCOC 2.0 terms, Task 3 connections, and Q&A.
   - `Guide - Paper 2 Review Comprehensive Explanation.md` & `.pdf` — Plain-English study guide explaining Walter G. Johnson (2023), all 3 slides, regulatory sandbox traps, Task 3 connections, and Q&A.
   - `Notes - Task 3 Critical Analysis & Review.md` — Guideline audit, evidence check, and mentor review notes.
-- **`Task 4 - Final PPA Presentation/`** *(Deadline: 12 Dec 2026)*
-  - *(Ready for final PPA presentation slides and speaking notes.)*
+- **`Task 4 - DG Result Presentation/`** *(Deck Deadline: 10 Dec 2026 · Presentation Day: 12 Dec 2026)*
+  - `00 - Task 4 Assignment Brief.md` — Official Task 4 prompt (*Discussion Group Result Presentation*; max 10 slides in English summarizing Tasks 1–3 & Online PDT DG sessions; submit via `https://bit.ly/4BexShy`).
 - **`PPA Reading Assignment/`** *(Deadline: 12 Dec 2026, 6PM WIB)*
-  - `00 - PPA Reading Assignment Brief.png` — Pre-Departure Reading Assignment by DG (*Post Program Activity (PPA)* — SMART & MAPIS framework; PDF max 2 pages each in EN & ID).
+  - `00 - PPA Reading Assignment Brief.png` & `.md` — Pre-Departure Reading Assignment by DG (*Post Program Activity (PPA)* — SMART & MAPIS framework; PDF max 2 pages each in EN & ID).
 
 ### `04 Research/`
 - **`Papers/`**
@@ -74,6 +74,12 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `02 - Summary - Regulatory Sandboxes (Johnson, 2023).pdf`
 - **`Notes/`**
   - `Article Review - Personalized AI Tutors (Wharton).docx`
+
+### `07 References/`
+- **`PPA Initial Plan (Aksara Muda)/`** *(Reference copied from [`Laporan-Pengembangan-Masyarakat-SSEAYP-2027`](https://github.com/muhammadhaerul25/Laporan-Pengembangan-Masyarakat-SSEAYP-2027))*
+  - `Proposal_PPA.pdf` — 27-page searchable PDF of the initial PPA proposal (*Aksara Muda: Mandar Edition*).
+  - `Proposal_PPA.html` — Offline-ready HTML source of the PPA proposal (with its 9 referenced assets in `images/`).
+  - `README.md` — Provenance notes and list of included/excluded files from the source repo.
 
 ---
 
