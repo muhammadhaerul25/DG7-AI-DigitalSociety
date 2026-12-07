@@ -32,7 +32,8 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 
 ### `02 Pre-Assignments/` *(Due: 18 Dec 2026, 11:59 PM)*
 - `00 - DG7 Pre-Assignment Instructions.pdf` — Official instructions for Mission 1 & Mission 2.
-- `Mission 1 - Video Essay (AI Boon or Bane).docx` — Draft for 2-minute selfie video essay (`#50SSEAYPDG7AI`).
+- `Mission 1 - Video Essay (AI Boon or Bane).docx` — Final 286-word production script (16-shot A/V table, pre-production checklist, CapCut workflow, caption, and sources; `#50SSEAYPDG7AI`).
+- `Guide - Mission 1 Shooting & Production Deck.pdf` — 11-slide illustrated YouTube-style cinematic shooting guide tailored to **Perpustakaan Daerah Kab. Polewali Mandar** (5 real building zones, 60/40 Anchor + Voiceover formula, 9:16 safe zones, public-library lighting/acoustics, scene-by-scene visual blocking, B-roll & 08.00–09.30 WITA field schedule).
 - `Mission 2 - Written Essay (Spot the Bot).docx` — Draft for 200–300 word written essay on two real-world AI applications.
 
 ### `03 PDT Tasks/`
