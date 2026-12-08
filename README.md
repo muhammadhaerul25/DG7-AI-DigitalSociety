@@ -34,6 +34,7 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 - `00 - DG7 Pre-Assignment Instructions.pdf` — Official instructions for Mission 1 & Mission 2.
 - `Mission 1 - Video Essay (AI Boon or Bane).docx` — Final 286-word production script (16-shot A/V table, pre-production checklist, CapCut workflow, caption, and sources; `#50SSEAYPDG7AI`).
 - `Guide - Mission 1 Shooting & Production Deck.pdf` — 11-slide illustrated YouTube-style cinematic shooting guide tailored to **Perpustakaan Daerah Kab. Polewali Mandar** (5 real building zones, 60/40 Anchor + Voiceover formula, 9:16 safe zones, public-library lighting/acoustics, scene-by-scene visual blocking, B-roll & 08.00–09.30 WITA field schedule).
+- `Reference - Mission 1 Video Animatic (9x16).mp4` — 2:04 vertical 9:16 playable reference animatic video (286-word timed English voiceover, lo-fi BGM with Shot #09 music dip & Shot #14 0.5s beat drop, SFX, animated 16-shot blocking, stat cards, kinetic subtitles, and live Director Cue HUD).
 - `Mission 2 - Written Essay (Spot the Bot).docx` — Draft for 200–300 word written essay on two real-world AI applications.
 
 ### `03 PDT Tasks/`
@@ -60,8 +61,9 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `Guide - Paper 1 Review Comprehensive Explanation.md` & `.pdf` — Plain-English study guide explaining Habuka & Socol de la Osa (2025), all 3 slides, HAIP/HCOC 2.0 terms, Task 3 connections, and Q&A.
   - `Guide - Paper 2 Review Comprehensive Explanation.md` & `.pdf` — Plain-English study guide explaining Walter G. Johnson (2023), all 3 slides, regulatory sandbox traps, Task 3 connections, and Q&A.
   - `Notes - Task 3 Critical Analysis & Review.md` — Guideline audit, evidence check, and mentor review notes.
-- **`Task 4 - DG Result Presentation/`** *(Deck Deadline: 10 Dec 2026 · Presentation Day: 12 Dec 2026)*
-  - `00 - Task 4 Assignment Brief.md` — Official Task 4 prompt (*Discussion Group Result Presentation*; max 10 slides in English summarizing Tasks 1–3 & Online PDT DG sessions; submit via `https://bit.ly/4BexShy`).
+- **`Task 4 - DG Result Presentation/`** *(Deck Deadline: 10 Dec 2026 · Presentation Day: 12 Dec 2026, 18:30–21:30 WIB · DG7 Slot: 20:10–20:25)*
+  - `00 - Task 4 Assignment Brief.md` — Official Task 4 prompt (*Discussion Group Result Presentation*; max 10 slides in English; submit via `https://bit.ly/4BexShy`).
+  - `00 - Task 4 Technical Guidelines & Rundown.md` — Committee technical rules, rundown, dresscode (`Jas hitam & kemeja putih`), 10-slide mandatory checklist (incl. Member Profiles with formal photo + SG), max 8-min presentation rule, and Haerul's **Operator** committee role.
 - **`PPA Reading Assignment/`** *(Deadline: 12 Dec 2026, 6PM WIB)*
   - `00 - PPA Reading Assignment Brief.png` & `.md` — Pre-Departure Reading Assignment by DG (*Post Program Activity (PPA)* — SMART & MAPIS framework; PDF max 2 pages each in EN & ID).
 
