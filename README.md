@@ -2,7 +2,8 @@
 
 **Program:** 50th SSEAYP (2027) — Discussion Group 7  
 **Members (Indonesia PDT):** Muhammad Haerul (Sulawesi Barat), Awrel Chendion Harianja (Kepulauan Riau)  
-**Facilitator:** Mr. Roy Joseph Roberto  
+**Facilitator (SSEAYP DG7):** Roy Joseph Roberto  
+**Mentor (PDT DG7):** Ilham Hatmawan  
 
 This workspace is organized as an offline-ready library for Pre-Departure Training (PDT) and onboard SSEAYP 2027 sessions.
 
@@ -69,7 +70,11 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
   - `Task 4 - Presentation Script - DG7.docx` & `.pdf` — Simple bullet-point slide-by-slide presentation script in English (~1,108 spoken words / ~8:20–8:45, max 10 min; 50/50 split for Haerul & Awrel).
   - `Notes - Task 4 Script Analysis & Verified Data.md` — Critical compliance audit of the uploaded Task 4 draft, verified research/citation bank (Microsoft & CMU CHI 2025, Gerlich Zurich 2025/2026, Harvard/Cornell, UNESCO-UNEVOC 2025, ILO 2026, Komdigi IMDI 2025, PwC ID 2026, OECD Japan 2025, Indonesia-based AI policies/programs), answers to the 3 open questions, and 9-slide / 8-min timing blueprint.
 - **`PPA Reading Assignment/`** *(Deadline: 12 Dec 2026, 6PM WIB)*
-  - `00 - PPA Reading Assignment Brief.png` & `.md` — Pre-Departure Reading Assignment by DG (*Post Program Activity (PPA)* — SMART & MAPIS framework; PDF max 2 pages each in EN & ID).
+  - `00 - PPA Reading Assignment Brief.png` & `.md` — Pre-Departure Reading Assignment (*Post Program Activity (PPA)* — SMART & MAPIS framework; PDF max 2 pages each in EN & ID).
+  - `PPA Reading Assignment - Muhammad Haerul (EN).pdf` & `.md` — 2-page minimalist English individual submission (DG 7 onboard reflection + *Co-Thinker AI* SMART & MAPIS PPA plan aligned with Task 4 DG 7).
+  - `PPA Reading Assignment - Muhammad Haerul (ID).pdf` & `.md` — 2-page minimalist Indonesian individual submission (refleksi aktivitas DG 7 + gagasan PPA *Co-Thinker AI* berbasis SMART & MAPIS yang selaras dengan Task 4 DG 7).
+  - `Reference - OBSC & PPA 2027 Presentation Deck.pdf` — Offline copy of Mandatory Reading 1 (26 slides, SSEAYP International Indonesia, optimized from 72 MB to 6.0 MB).
+  - `Reference - Step-by-Step Guide to Creating a Remarkable PPA.pdf` — Offline copy of Mandatory Reading 2 (5 pages, SMART, MAPIS, 3-level evaluation & checklist).
 
 ### `04 Research/`
 - **`Papers/`**
