@@ -14,7 +14,7 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 | Folder | Purpose |
 | :--- | :--- |
 | `01 Official Documents/` | Official SSEAYP 2027 DG7 information paper and PDT session slides |
-| `02 Pre-Assignments/` | Official onboard facilitator pre-assignment instructions and drafts (Due: 18 Dec 2026) |
+| `02 Pre-Assignments/` | Official onboard facilitator pre-assignment instructions, final submissions & proof (Submitted: 17 Dec 2026) |
 | `03 PDT Tasks/` | Pre-Departure Training assignments (`Task 1`–`Task 4` and `PPA Reading Assignment`) |
 | `04 Research/` | Academic papers (`Papers/`), dual-layer summary decks (`Summaries/`), and review notes (`Notes/`) |
 | `05 Data/` | Statistics, datasets, and empirical data (BPS, Komdigi, ILO, OECD, UNESCO, etc.) |
@@ -31,12 +31,14 @@ This workspace is organized as an offline-ready library for Pre-Departure Traini
 - **`SSEAYP/`**
   - `DG7 - Group Theme Information Paper.pdf` — Official 50th SSEAYP 2027 group theme objectives, competencies, and onboard session schedule (8–23 Jan 2027).
 
-### `02 Pre-Assignments/` *(Due: 18 Dec 2026, 11:59 PM)*
+### `02 Pre-Assignments/` *(Submitted: 17 Dec 2026 · Due: 18 Dec 2026, 11:59 PM)*
 - `00 - DG7 Pre-Assignment Instructions.pdf` — Official instructions for Mission 1 & Mission 2.
-- `Mission 1 - Video Essay (AI Boon or Bane).docx` — Final 286-word production script (16-shot A/V table, pre-production checklist, CapCut workflow, caption, and sources; `#50SSEAYPDG7AI`).
+- `Mission 1 - Video Essay (AI Boon or Bane).docx` — Final 286-word production script (16-shot A/V table, pre-production checklist, CapCut workflow, caption, sources, and published Reels link `https://www.instagram.com/reel/DhAInoRA5n1/`; `#50SSEAYPDG7AI`).
+- `Mission 2 - Written Essay (Spot the Bot).docx` — Final 272-word reflective written essay (*"Beyond the Tool: AI in Education and Office Work"*) + combined plain-text submission email archive (`IPY15`).
 - `Guide - Mission 1 Shooting & Production Deck.pdf` — 11-slide illustrated YouTube-style cinematic shooting guide tailored to **Perpustakaan Daerah Kab. Polewali Mandar** (5 real building zones, 60/40 Anchor + Voiceover formula, 9:16 safe zones, public-library lighting/acoustics, scene-by-scene visual blocking, B-roll & 08.00–09.30 WITA field schedule).
 - `Reference - Mission 1 Video Animatic (9x16).mp4` — 2:04 vertical 9:16 playable reference animatic video (286-word timed English voiceover, lo-fi BGM with Shot #09 music dip & Shot #14 0.5s beat drop, SFX, animated 16-shot blocking, stat cards, kinetic subtitles, and live Director Cue HUD).
-- `Mission 2 - Written Essay (Spot the Bot).docx` — Draft for 200–300 word written essay on two real-world AI applications.
+- **`Video_Edited/`** — Final edited Mission 1 submission videos (`Mission1_FINAL_Email_Under20MB.mp4`, 17.74 MB / 02:25; final cinematic scene cuts V26/V18/V8/V19; and final IG Story visual `V5_Final`).
+- **`Submission Proof/`** — Archived submission record (`Submission Summary - DG7 Pre-Assignments (Mission 1 & 2).md`) and 3 full-view email submission proof screenshots (`Part 1`–`Part 3`).
 
 ### `03 PDT Tasks/`
 - **`Task 1 - Individual Case Brief/`** *(Deadline: 8 Nov 2026)*
